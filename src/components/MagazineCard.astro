@@ -13,7 +13,7 @@ interface Props {
   variant?: 'lead' | 'overlay' | 'card';
 }
 const { post, variant = 'card' } = Astro.props;
-const Heading = variant === 'lead' ? 'h1' : variant === 'overlay' ? 'h2' : 'h3';
+const Heading = variant === 'lead' ? 'h1' : 'h3';
 const href = getPostUrl(post.slug);
 const minutes = post.data.readingTime ?? calculateReadingTime(post.body);
 const sizes =
