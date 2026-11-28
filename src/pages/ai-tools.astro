@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import NewsletterCTA from '../components/NewsletterCTA.astro';
 
 const lastUpdated = '6 Oktober 2026';
 
@@ -734,7 +733,5 @@ const faqSchema = {
         set:html={JSON.stringify(faqSchema).replace(/</g, '\\u003c')}
       />
     </div>
-
-    <NewsletterCTA />
   </main>
 </Layout>
