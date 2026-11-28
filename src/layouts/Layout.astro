@@ -70,13 +70,13 @@ const {
   <body class="bg-paper text-ink">
     <a
       href="#main-content"
-      class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-paper-light focus:p-4 focus:text-cobalt"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-paper-light focus:p-4 focus:text-cobalt"
     >
       Lewati ke konten utama
     </a>
     <Header />
     {showBreadcrumbs && <Breadcrumbs postCategory={postCategory} postTitle={postTitle} />}
-    <div id="main-content" tabindex="-1">
+    <div id="main-content" tabindex="-1" class="scroll-mt-28 md:scroll-mt-16">
       <slot />
     </div>
     <Footer />

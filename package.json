@@ -28,6 +28,7 @@
     "test:consent": "tsx scripts/test-consent.mjs",
     "test:guides": "tsx scripts/test-guides-pipeline.mjs",
     "test:search": "node --test scripts/test-search.mjs",
+    "test:skip-link": "node --test scripts/test-skip-link.mjs",
     "postbuild": "pagefind --site dist --output-path dist/pagefind",
     "curate": "tsx scripts/curate.ts",
     "draft:guide": "tsx scripts/draft-guide.ts",
