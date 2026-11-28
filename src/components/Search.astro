@@ -55,7 +55,9 @@
       }
     })();
 
+    let latestRequest = 0;
     searchInput.addEventListener('input', async (event) => {
+      const request = ++latestRequest;
       const query = (event.target as HTMLInputElement).value.trim();
 
       if (query.length < 2) {
@@ -66,6 +68,7 @@
       }
 
       await pagefindReady;
+      if (request !== latestRequest) return;
       if (!pagefind) {
         setStatus('Indeks pencarian belum termuat. Coba muat ulang halaman.');
         return;
@@ -75,6 +78,7 @@
 
       try {
         const search = await pagefind.search(query);
+        if (request !== latestRequest) return;
 
         if (search.results.length === 0) {
           searchResults.innerHTML = '';
@@ -85,6 +89,7 @@
         searchResults.innerHTML = '';
         for (const result of search.results) {
           const data = await result.data();
+          if (request !== latestRequest) return;
 
           const link = document.createElement('a');
           link.href = data.url;
@@ -102,6 +107,7 @@
 
         setStatus(`${search.results.length} hasil untuk “${query}”.`);
       } catch {
+        if (request !== latestRequest) return;
         setStatus('Pencarian gagal dimuat. Coba muat ulang halaman.');
       }
     });
