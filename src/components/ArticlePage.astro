@@ -92,12 +92,14 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
           </p>
 
           <h1
+            data-pagefind-body
             class="headline-balance mt-3 max-w-5xl font-serif text-[clamp(2.4rem,5.6vw,4.6rem)] font-semibold leading-[0.94] tracking-headline"
           >
             {post.data.title}
           </h1>
 
           <p
+            data-pagefind-body
             class="mt-5 max-w-3xl font-serif text-xl italic leading-snug text-ink-soft sm:text-2xl"
           >
             {description}
