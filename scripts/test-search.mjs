@@ -126,6 +126,21 @@ test('prefill searches the value the search field actually displays', async (t) 
   assert.ok(results.length > 0, 'The displayed query should return real results');
 });
 
+test('immediate reload after several quick edits keeps the latest query', async (t) => {
+  const page = await openSearch(t, new URL('?q=Pamer', searchUrl));
+  await page.evaluate(() => {
+    const input = globalThis.document.querySelector('#search-input');
+    for (const query of ['C', 'Cla', 'Claude']) {
+      input.value = query;
+      input.dispatchEvent(new globalThis.Event('input'));
+    }
+  });
+
+  await page.reload();
+  assert.equal(await page.locator('#search-input').inputValue(), 'Claude');
+  await waitForSearch(page, 'Claude');
+});
+
 test('rapid edits keep the latest query within the browser history write quota', async (t) => {
   const page = await openSearch(t, new URL('?q=Pamer', searchUrl));
   await waitForSearch(page, 'Pamer');
@@ -149,8 +164,8 @@ test('rapid edits keep the latest query within the browser history write quota',
     input.dispatchEvent(new globalThis.Event('input'));
   });
 
-  await page.waitForURL(new URL('?q=Claude', searchUrl).href, { timeout: 3000 });
   await waitForSearch(page, 'Claude');
+  assert.equal(page.url(), new URL('?q=Claude', searchUrl).href);
   assert.ok((await searchState(page)).results.length > 0, 'The latest query should find results');
 });
 

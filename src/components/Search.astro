@@ -56,8 +56,14 @@
     })();
 
     let latestRequest = 0;
-    const runSearch = async (query: string) => {
+    const runSearch = async (query: string, urlReady?: Promise<void>) => {
       const request = ++latestRequest;
+
+      if (urlReady) {
+        setStatus('Mencari…');
+        await urlReady;
+        if (request !== latestRequest) return;
+      }
 
       if (query.length < 2) {
         searchResults.innerHTML =
@@ -111,36 +117,43 @@
       }
     };
 
-    let lastUrlWrite = -Infinity;
-    let urlWriteTimer: number | undefined;
-    const syncSearchUrl = () => {
-      urlWriteTimer = undefined;
-      // Safari allows at most 100 history writes per 30 seconds.
-      const delay = lastUrlWrite + 350 - performance.now();
-      if (delay > 0) {
-        urlWriteTimer = window.setTimeout(syncSearchUrl, Math.ceil(delay));
-        return;
-      }
-
+    // Allow eight immediate writes, then one per 350 ms (under Safari's 100 per 30 s).
+    const urlWriteInterval = 350;
+    let nextUrlWrite = 0;
+    let pendingUrlWrite: Promise<void> | undefined;
+    const syncSearchUrl = (): Promise<void> | undefined => {
       const query = searchInput.value.trim();
       const url = new URL(window.location.href);
+      if (url.searchParams.get('q') === (query || null)) return;
 
-      if (url.searchParams.get('q') !== (query || null)) {
-        if (query) {
-          url.searchParams.set('q', query);
-        } else {
-          url.searchParams.delete('q');
-        }
+      const now = performance.now();
+      const delay = nextUrlWrite - 7 * urlWriteInterval - now;
+      if (delay > 0) {
+        pendingUrlWrite ??= new Promise((resolve) => {
+          window.setTimeout(() => {
+            pendingUrlWrite = undefined;
+            resolve(syncSearchUrl());
+          }, Math.ceil(delay));
+        });
+        return pendingUrlWrite;
+      }
+
+      if (query) {
+        url.searchParams.set('q', query);
+      } else {
+        url.searchParams.delete('q');
+      }
+      nextUrlWrite = Math.max(nextUrlWrite, now) + urlWriteInterval;
+      try {
         window.history.replaceState(window.history.state, '', url);
-        lastUrlWrite = performance.now();
+      } catch (error) {
+        if (!(error instanceof DOMException) || error.name !== 'SecurityError') throw error;
       }
     };
 
-    searchInput.addEventListener('input', () => {
-      const search = runSearch(searchInput.value.trim());
-      if (urlWriteTimer === undefined) syncSearchUrl();
-      return search;
-    });
+    searchInput.addEventListener('input', () =>
+      runSearch(searchInput.value.trim(), syncSearchUrl())
+    );
 
     // Prefill dari param ?q= — target SearchAction di JSON-LD WebSite.
     const q = new URLSearchParams(window.location.search).get('q');
