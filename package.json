@@ -29,6 +29,7 @@
     "test:feed": "tsx --test scripts/test-feed.mjs",
     "test:guides": "tsx scripts/test-guides-pipeline.mjs",
     "test:search": "node --test scripts/test-search.mjs",
+    "test:mobile-overflow": "node scripts/test-article-mobile-overflow.mjs",
     "check:anchors": "node scripts/check-anchors.mjs",
     "postbuild": "pagefind --site dist --output-path dist/pagefind",
     "curate": "tsx scripts/curate.ts",
