@@ -30,6 +30,7 @@ const sizes =
     href={href}
     class="magazine-card__image"
     tabindex="-1"
+    aria-label={variant === 'lead' ? post.data.title : undefined}
     aria-hidden={variant === 'lead' ? undefined : true}
   >
     {
