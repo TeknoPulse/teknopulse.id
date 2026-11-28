@@ -26,6 +26,7 @@
     "post:new": "node scripts/new-post.js",
     "test:preservation": "node scripts/test-preservation-baseline.mjs",
     "test:consent": "tsx scripts/test-consent.mjs",
+    "test:feed": "node --test scripts/test-feed.mjs",
     "test:guides": "tsx scripts/test-guides-pipeline.mjs",
     "postbuild": "pagefind --site dist --output-path dist/pagefind",
     "curate": "tsx scripts/curate.ts",
