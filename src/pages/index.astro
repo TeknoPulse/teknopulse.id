@@ -338,7 +338,7 @@ const leadMinutes = lead.data.readingTime ?? calculateReadingTime(lead.body);
             aria-controls="recent-index"
           >
             Semua
-            <span class="ml-1 text-ink-muted">{recent.length}</span>
+            <span class="filter-chip-count">{recent.length}</span>
           </button>
           {
             recentCategories.map((category) => (
@@ -350,7 +350,7 @@ const leadMinutes = lead.data.readingTime ?? calculateReadingTime(lead.body);
                 aria-controls="recent-index"
               >
                 {category.name}
-                <span class="ml-1 text-ink-muted">{category.count}</span>
+                <span class="filter-chip-count">{category.count}</span>
               </button>
             ))
           }
