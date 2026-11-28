@@ -172,6 +172,14 @@
     @apply border-ink bg-ink text-paper-light;
   }
 
+  .filter-chip-count {
+    @apply ml-1 text-ink-muted;
+  }
+
+  .filter-chip[aria-pressed='true'] .filter-chip-count {
+    color: inherit;
+  }
+
   /* Category badges stay available for legacy article routes. */
   .category-badge {
     @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-medium;

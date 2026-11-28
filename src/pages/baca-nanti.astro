@@ -1,27 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
-import { getCategoryLabel } from '../utils/categories';
-import { calculateReadingTime } from '../utils/readingTime';
-import { formatShortDate } from '../utils/dates';
-import { getPostUrl } from '../utils/urls.mjs';
-
-const posts = (await getCollection('posts'))
-  .filter((post) => !post.data.draft)
-  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
-
-const index = posts.map((post) => ({
-  id: post.slug,
-  title: post.data.title,
-  dek: post.data.summary,
-  topicLabel: getCategoryLabel(post.data.category),
-  author: post.data.author,
-  date: formatShortDate(post.data.publishedAt),
-  readingTime: post.data.readingTime ?? calculateReadingTime(post.body),
-  url: getPostUrl(post.slug),
-}));
-
-const payload = JSON.stringify(index).replace(/</g, '\\u003c');
 ---
 
 <Layout
@@ -139,10 +117,14 @@ const payload = JSON.stringify(index).replace(/</g, '\\u003c');
   </main>
 </Layout>
 
-<script type="application/json" id="saved-index" set:html={payload} is:inline />
-
 <script>
-  import { initReadLater, readLaterIds, removeSaved, clearSaved } from '../scripts/read-later';
+  import {
+    READ_LATER_KEY,
+    initReadLater,
+    readLaterIds,
+    removeSaved,
+    clearSaved,
+  } from '../scripts/read-later';
 
   interface SavedItem {
     id: string;
@@ -155,12 +137,25 @@ const payload = JSON.stringify(index).replace(/</g, '\\u003c');
     url: string;
   }
 
-  const dataElement = document.getElementById('saved-index');
-  const items: SavedItem[] = dataElement?.textContent ? JSON.parse(dataElement.textContent) : [];
   const list = document.getElementById('saved-list');
   const empty = document.getElementById('saved-empty');
   const status = document.getElementById('saved-status');
   const clearButton = document.getElementById('clear-saved');
+
+  let indexRequest: Promise<Map<string, SavedItem>> | undefined;
+
+  function loadIndex() {
+    return (indexRequest ??= fetch('/baca-nanti/index.json')
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const items: SavedItem[] = await response.json();
+        return new Map(items.map((item) => [item.id, item]));
+      })
+      .catch((error) => {
+        indexRequest = undefined;
+        throw error;
+      }));
+  }
 
   const escapeHtml = (value: string): string =>
     value.replace(/[&<>"']/g, (character) => {
@@ -174,12 +169,26 @@ const payload = JSON.stringify(index).replace(/</g, '\\u003c');
       return entities[character] ?? character;
     });
 
-  const render = (): void => {
-    const byId = new Map(items.map((item) => [item.id, item]));
-    const saved = readLaterIds()
-      .map((id) => byId.get(id))
-      .filter((item): item is SavedItem => Boolean(item))
-      .reverse();
+  const render = async (): Promise<void> => {
+    let saved: SavedItem[] = [];
+
+    if (readLaterIds().length > 0) {
+      empty?.classList.add('hidden');
+      if (status && !indexRequest) status.textContent = 'Memuat artikel tersimpan…';
+
+      try {
+        const byId = await loadIndex();
+        saved = readLaterIds()
+          .map((id) => byId.get(id))
+          .filter((item): item is SavedItem => Boolean(item))
+          .reverse();
+      } catch {
+        if (readLaterIds().length > 0) {
+          if (status) status.textContent = 'Gagal memuat artikel tersimpan. Muat ulang halaman.';
+          return;
+        }
+      }
+    }
 
     if (list) {
       list.innerHTML = saved
@@ -227,8 +236,10 @@ const payload = JSON.stringify(index).replace(/</g, '\\u003c');
   });
 
   document.addEventListener('readlater:change', render);
-  window.addEventListener('storage', render);
+  window.addEventListener('storage', (event) => {
+    if (event.key === READ_LATER_KEY || event.key === null) void render();
+  });
 
-  render();
+  void render();
   initReadLater();
 </script>

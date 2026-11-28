@@ -77,6 +77,9 @@ importers:
       pagefind:
         specifier: ^1.3.0
         version: 1.3.0
+      playwright-core:
+        specifier: ^1.65.1
+        version: 1.65.1
       prettier:
         specifier: ^3.6.2
         version: 3.6.2
@@ -4170,6 +4173,14 @@ packages:
       }
     engines: { node: '>=12' }
 
+  playwright-core@1.65.1:
+    resolution:
+      {
+        integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==,
+      }
+    engines: { node: '>=20' }
+    hasBin: true
+
   postcss-js@4.0.1:
     resolution:
       {
@@ -7894,6 +7905,8 @@ snapshots:
   picomatch@2.3.1: {}
 
   picomatch@4.0.3: {}
+
+  playwright-core@1.65.1: {}
 
   postcss-js@4.0.1(postcss@8.5.6):
     dependencies:
