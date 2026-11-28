@@ -9,7 +9,7 @@ const latestQuery = 'XPeng';
 const emptyStatus = 'Ketik minimal dua huruf untuk mulai mencari.';
 const articleTitle = 'NVIDIA Pamer Arsitektur AI Baru, Model Claude Melesat dari 30% ke 100%';
 
-async function openSearch(t) {
+async function openSearch(t, url = searchUrl) {
   const browser = await chromium.launch();
   t.after(() => browser.close());
   const page = await browser.newPage({
@@ -34,7 +34,7 @@ async function openSearch(t) {
       return addEventListener.call(this, type, listener, options);
     };
   });
-  await page.goto(searchUrl.href);
+  await page.goto(url.href);
   return page;
 }
 
@@ -66,10 +66,54 @@ async function delayFirstFragment(page) {
 
 async function searchState(page) {
   return {
-    status: await page.locator('#search-status').textContent(),
+    status: (await page.locator('#search-status').textContent())?.trim(),
     results: await page.locator('#search-results a').allTextContents(),
   };
 }
+
+async function waitForSearch(page, query) {
+  await page.waitForFunction((query) => {
+    const status = globalThis.document.querySelector('#search-status')?.textContent;
+    return status?.endsWith(`hasil untuk “${query}”.`);
+  }, query);
+}
+
+test('editing a prefilled search preserves the query and results on reload', async (t) => {
+  const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
+  const query = 'Claude';
+  const page = await openSearch(t, url);
+  const input = page.locator('#search-input');
+  await waitForSearch(page, 'Pamer');
+  assert.equal(await input.inputValue(), 'Pamer');
+  const historyLength = await page.evaluate(() => globalThis.history.length);
+
+  await input.fill(`  ${query}  `);
+  await waitForSearch(page, query);
+  const edited = await searchState(page);
+  assert.ok(edited.results.length > 0, 'The edited query should return real results');
+
+  await page.reload();
+  assert.equal(await input.inputValue(), query, 'Reload should restore the edited search');
+  await waitForSearch(page, query);
+  assert.deepEqual(await searchState(page), edited);
+  url.searchParams.set('q', query);
+  assert.equal(page.url(), url.href, 'The URL should preserve other parameters and the hash');
+  assert.equal(await page.evaluate(() => globalThis.history.length), historyLength);
+});
+
+test('clearing the search removes only its query parameter', async (t) => {
+  const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
+  const page = await openSearch(t, url);
+  await waitForSearch(page, 'Pamer');
+  const input = page.locator('#search-input');
+
+  await input.clear();
+  url.searchParams.delete('q');
+  assert.equal(page.url(), url.href);
+  await page.reload();
+  assert.equal(await input.inputValue(), '');
+  assert.deepEqual(await searchState(page), { status: emptyStatus, results: [] });
+});
 
 test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) => {
   const page = await openSearch(t);

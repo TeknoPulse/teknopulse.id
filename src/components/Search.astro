@@ -56,9 +56,8 @@
     })();
 
     let latestRequest = 0;
-    searchInput.addEventListener('input', async (event) => {
+    const runSearch = async (query: string) => {
       const request = ++latestRequest;
-      const query = (event.target as HTMLInputElement).value.trim();
 
       if (query.length < 2) {
         searchResults.innerHTML =
@@ -110,19 +109,29 @@
         if (request !== latestRequest) return;
         setStatus('Pencarian gagal dimuat. Coba muat ulang halaman.');
       }
-    });
-  }
-</script>
+    };
 
-<!-- Prefill dari param ?q= — target SearchAction di JSON-LD WebSite
-     (TEKAA-3 P1-9) mendarat sebagai pencarian yang benar-benar jalan. -->
-<script is:inline>
-  window.addEventListener('DOMContentLoaded', () => {
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.trim();
+      const url = new URL(window.location.href);
+
+      if (url.searchParams.get('q') !== (query || null)) {
+        if (query) {
+          url.searchParams.set('q', query);
+        } else {
+          url.searchParams.delete('q');
+        }
+        window.history.replaceState(window.history.state, '', url);
+      }
+
+      return runSearch(query);
+    });
+
+    // Prefill dari param ?q= — target SearchAction di JSON-LD WebSite.
     const q = new URLSearchParams(window.location.search).get('q');
-    const input = document.getElementById('search-input');
-    if (q && input) {
-      input.value = q;
-      input.dispatchEvent(new Event('input'));
+    if (q) {
+      searchInput.value = q;
+      void runSearch(q.trim());
     }
-  });
+  }
 </script>
