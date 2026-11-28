@@ -126,6 +126,34 @@ test('prefill searches the value the search field actually displays', async (t) 
   assert.ok(results.length > 0, 'The displayed query should return real results');
 });
 
+test('rapid edits keep the latest query within the browser history write quota', async (t) => {
+  const page = await openSearch(t, new URL('?q=Pamer', searchUrl));
+  await waitForSearch(page, 'Pamer');
+  await page.evaluate(() => {
+    const history = globalThis.history;
+    const { replaceState } = history;
+    let writes = 0;
+    history.replaceState = function (...args) {
+      if (++writes > 100) {
+        throw new globalThis.DOMException('History write quota exceeded', 'SecurityError');
+      }
+      return replaceState.apply(this, args);
+    };
+
+    const input = globalThis.document.querySelector('#search-input');
+    for (let i = 0; i <= 105; i++) {
+      input.value = `Claude ${i}`;
+      input.dispatchEvent(new globalThis.Event('input'));
+    }
+    input.value = 'Claude';
+    input.dispatchEvent(new globalThis.Event('input'));
+  });
+
+  await page.waitForURL(new URL('?q=Claude', searchUrl).href, { timeout: 3000 });
+  await waitForSearch(page, 'Claude');
+  assert.ok((await searchState(page)).results.length > 0, 'The latest query should find results');
+});
+
 test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) => {
   const page = await openSearch(t);
   await page.locator('#search-input').fill(oldQuery);
