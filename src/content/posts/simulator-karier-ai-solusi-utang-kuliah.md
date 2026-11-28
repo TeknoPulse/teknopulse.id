@@ -112,8 +112,6 @@ Kedua gagasan itu mengulang pola yang sudah kita bahas di artikel IdeaBrowser la
 
 Untuk pembaca di Indonesia, ada dua penyesuaian yang masuk akal. Pertama, sumber konteks lokal lebih cepat bernilai daripada sumber global: grup kerja alumni, komite profesi, dan grup Telegram profesi sudah menjadi sumber materi yang kaya, dan belum banyak yang mengolahnya. Kedua, katalog [boringfunnels.com](https://boringfunnels.com/start) yang dirujuk buletin sebagai kumpulan contoh corong penjualan bisa dibaca sebagai peta format, bukan daftar produk untuk ditiru mentah.
 
-Kami juga sudah membahas sisi IdeaBrowser yang lain dalam artikel terpisah: [Runtuhnya Parit Bisnis SaaS Replika Software](/posts/runtuhnya-parit-bisnis-saas-replika-software-ideabrowser/). Dua artikel itu membaca buletin yang sama dari arah berbeda: satu melihat celah produk, satu melihat cara agen dipakai.
-
 ## Status verifikasi
 
 - **Terverifikasi dari sumber primer (buletin IdeaBrowser, 18 Oktober 2026):** judul ide "The Job Simulator: Try Before You Buy", kalimat pembuka "Make the G2 crowd review site for professions", sumber materi (grup industri, Reddit, sesi daring), tiga penerima manfaat, tiga langkah funnel swipe file, nama Grokbot, instruksi agen apa adanya, dan disclaimer penutup.
@@ -127,4 +125,3 @@ Kami juga sudah membahas sisi IdeaBrowser yang lain dalam artikel terpisah: [Run
 - [IdeaBrowser — Career simulations written by working professionals](https://www.ideabrowser.com/hub/ideas/career-simulations-written-by-working-professionals-90c6b937) — halaman peluang yang ditautkan buletin, tidak dapat dimuat pada 20 Oktober 2026 (HTTP 429)
 - [ZipRecruiter — Graduate Survey 2026](https://www.ziprecruiter-research.org/economic-insights-research/grad-survey-2026) — sumber primer angka 66,8 persen (rintangan terbesar), n = 3.000, kerja lapangan 30 Januari sampai 16 Maret 2026, bersama PureSpectrum; diperiksa 20 Oktober 2026 (HTTP 200)
 - [Boring Funnels](https://boringfunnels.com/start) — katalog corong penjualan yang dirujuk buletin, dapat diakses pada 20 Oktober 2026
-- [Liputan TeknoPulse: Runtuhnya Parit Bisnis SaaS Replika Software](/posts/runtuhnya-parit-bisnis-saas-replika-software-ideabrowser/)
