@@ -180,7 +180,7 @@ import Layout from '../layouts/Layout.astro';
 
   // Session-cleanup signal only — do not remove.
   // GA4_ID is internal to consent.ts for injection; this copy is needed only for
-  // the ga-disable-<ID> property and gtag reconfiguration on opt-out.
+  // the ga-disable-<ID> property and gtag reconfiguration.
   const GA4_ID = 'G-79X7QWV977';
 
   (() => {
@@ -214,6 +214,7 @@ import Layout from '../layouts/Layout.astro';
     toggle.addEventListener('click', () => {
       const currentlyEnabled = toggle.getAttribute('aria-checked') === 'true';
       const today = new Date().toISOString().slice(0, 10);
+      const win = window as unknown as Record<string, unknown>;
 
       if (!currentlyEnabled) {
         // Turn ON: grant consent and load GA4 immediately.
@@ -223,8 +224,10 @@ import Layout from '../layouts/Layout.astro';
           return; // storage blocked — leave UI unchanged
         }
         setUI(true);
+        document.getElementById('ga4-reload-notice')?.remove();
         const banner = document.getElementById('cookie-consent');
         if (banner) banner.hidden = true;
+        win['ga-disable-' + GA4_ID] = false;
         loadGa4();
       } else {
         // Turn OFF: deny consent. GA4 cookies require a reload to clear fully.
@@ -253,7 +256,6 @@ import Layout from '../layouts/Layout.astro';
         // deleted client-side; a full cleanup still requires clearing browser
         // site data manually.
         // Signal resmi GA4: hit tidak dikirim lagi pada halaman/sesi ini.
-        const win = window as unknown as Record<string, unknown>;
         win['ga-disable-' + GA4_ID] = true;
         if (win['gtag']) {
           (win['gtag'] as (cmd: string, ...args: unknown[]) => void)('config', GA4_ID, {
