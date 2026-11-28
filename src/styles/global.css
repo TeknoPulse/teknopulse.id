@@ -27,6 +27,8 @@
 
 @layer base {
   html {
+    /* Keeps anchored headings clear of the sticky header (two rows below md). */
+    @apply scroll-pt-32 md:scroll-pt-20;
     scroll-behavior: smooth;
     font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
   }

@@ -27,6 +27,7 @@
     "test:preservation": "node scripts/test-preservation-baseline.mjs",
     "test:consent": "tsx scripts/test-consent.mjs",
     "test:guides": "tsx scripts/test-guides-pipeline.mjs",
+    "check:anchors": "node scripts/check-anchors.mjs",
     "postbuild": "pagefind --site dist --output-path dist/pagefind",
     "curate": "tsx scripts/curate.ts",
     "draft:guide": "tsx scripts/draft-guide.ts",
