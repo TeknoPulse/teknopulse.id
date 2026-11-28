@@ -115,6 +115,17 @@ test('clearing the search removes only its query parameter', async (t) => {
   assert.deepEqual(await searchState(page), { status: emptyStatus, results: [] });
 });
 
+test('prefill searches the value the search field actually displays', async (t) => {
+  const page = await openSearch(t, new URL('?q=Cla%0Aude', searchUrl));
+  assert.equal(await page.locator('#search-input').inputValue(), 'Claude');
+  await page.waitForFunction(() =>
+    globalThis.document.querySelector('#search-status')?.textContent?.includes('“')
+  );
+  const { status, results } = await searchState(page);
+  assert.ok(status.endsWith('hasil untuk “Claude”.'), status);
+  assert.ok(results.length > 0, 'The displayed query should return real results');
+});
+
 test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) => {
   const page = await openSearch(t);
   await page.locator('#search-input').fill(oldQuery);

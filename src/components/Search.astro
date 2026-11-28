@@ -131,7 +131,7 @@
     const q = new URLSearchParams(window.location.search).get('q');
     if (q) {
       searchInput.value = q;
-      void runSearch(q.trim());
+      void runSearch(searchInput.value.trim());
     }
   }
 </script>
