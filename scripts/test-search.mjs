@@ -7,6 +7,7 @@ const fragment = '**/pagefind/fragment/*.pf_fragment';
 const oldQuery = 'xuanjie';
 const latestQuery = 'XPeng';
 const emptyStatus = 'Ketik minimal dua huruf untuk mulai mencari.';
+const articleTitle = 'NVIDIA Pamer Arsitektur AI Baru, Model Claude Melesat dari 30% ke 100%';
 
 async function openSearch(t) {
   const browser = await chromium.launch();
@@ -79,6 +80,23 @@ test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) 
   assert.ok(status.endsWith(`hasil untuk “${oldQuery}”.`), status);
   assert.ok(results.length > 0, 'The query should return real results');
 });
+
+for (const [part, query] of [
+  ['headline', 'Pamer'],
+  ['description', 'kekang'],
+  ['body', 'FlashAttention'],
+]) {
+  test(`a word only in an article's ${part} finds that article`, async (t) => {
+    const page = await openSearch(t);
+    await page.locator('#search-input').fill(query);
+    await page.evaluate(() => globalThis.searchComplete);
+    const { results } = await searchState(page);
+    assert.ok(
+      results.some((result) => result.includes(articleTitle)),
+      `“${query}” should find “${articleTitle}”; got ${JSON.stringify(results)}`
+    );
+  });
+}
 
 test(
   'clearing while a Pagefind fragment is pending keeps the clear state',
