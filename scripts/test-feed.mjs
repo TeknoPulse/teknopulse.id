@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { absolutizeFeedHtml } from '../src/utils/feed-html.ts';
 
 const preview = process.env.PREVIEW_URL ?? 'http://127.0.0.1:4321';
 const response = await fetch(new URL('/feed.json', preview));
@@ -15,6 +16,35 @@ test('content_html contains rendered article markup', () => {
       `Expected rendered HTML: ${item.id}`
     );
   }
+});
+
+test('content_html does not use root-relative href or src URLs', () => {
+  for (const { id, content_html } of items) {
+    const relative = content_html.match(/\s(?:href|src)="\/(?!\/)[^"]*"/);
+    assert.ok(!relative, `${id} contains ${relative?.[0].trim()}`);
+  }
+});
+
+test('feed HTML rebases URL attributes without changing anchors or other URL types', () => {
+  const html = [
+    '<a href="/post/?one=1&amp;two=2">Post</a>',
+    '<a href="#section">Section</a>',
+    '<img src="//cdn.example/cover.png">',
+    '<img src="/cover.png" srcset="/one.png, /two.png 2x,//cdn.example/three.png 3x">',
+    '<img src="cover.png" srcset="data:image/png;base64,AAAA 1x,/four.png 2x">',
+    '<code>&lt;img src="/example.png"&gt;</code>',
+  ].join('');
+  assert.equal(
+    absolutizeFeedHtml(html, 'https://example.com'),
+    [
+      '<a href="https://example.com/post/?one=1&amp;two=2">Post</a>',
+      '<a href="#section">Section</a>',
+      '<img src="//cdn.example/cover.png">',
+      '<img src="https://example.com/cover.png" srcset="https://example.com/one.png, https://example.com/two.png 2x,//cdn.example/three.png 3x">',
+      '<img src="cover.png" srcset="data:image/png;base64,AAAA 1x,https://example.com/four.png 2x">',
+      '<code>&lt;img src="/example.png"&gt;</code>',
+    ].join('')
+  );
 });
 
 test('image fields contain absolute URLs and the first cover is served by preview', async () => {

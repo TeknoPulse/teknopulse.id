@@ -1,6 +1,7 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { getCollection } from 'astro:content';
 import { site } from '../config';
+import { absolutizeFeedHtml } from '../utils/feed-html';
 
 export async function GET() {
   const posts = (await getCollection('posts'))
@@ -18,7 +19,7 @@ export async function GET() {
         id: url,
         url,
         title: post.data.title,
-        content_html: await container.renderToString(Content),
+        content_html: absolutizeFeedHtml(await container.renderToString(Content), site.url),
         summary: post.data.summary,
         date_published: post.data.publishedAt.toISOString(),
         date_modified: post.data.updatedAt?.toISOString() || post.data.publishedAt.toISOString(),
