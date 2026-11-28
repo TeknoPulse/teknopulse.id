@@ -4,24 +4,24 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Newspaper palette — off-white paper, near-black ink, cobalt accents.
-        paper: '#f4f0e6',
-        'paper-deep': '#e9e2d2',
-        'paper-light': '#fbf8f1',
-        ink: '#171614',
-        'ink-soft': '#3b3831',
-        'ink-muted': '#6c6659',
-        rule: '#cec6b4',
-        'rule-strong': '#1d1c19',
+        // Shared Neoton palette; legacy token names keep existing routes compatible.
+        paper: '#ffffff',
+        'paper-deep': '#f2f6f8',
+        'paper-light': '#ffffff',
+        ink: '#101820',
+        'ink-soft': '#34424e',
+        'ink-muted': '#5e6b75',
+        rule: '#e1e7eb',
+        'rule-strong': '#101820',
         cobalt: {
-          DEFAULT: '#1d3fbf',
-          dark: '#142f96',
-          tint: '#e5e9fa',
+          DEFAULT: '#006fa6',
+          dark: '#00547e',
+          tint: '#edf7fc',
         },
 
-        // Brand tokens remapped to cobalt so older routes inherit the redesign.
+        // Accessible blue derived from Neoton's #0088cb accent.
         primary: {
-          DEFAULT: '#1d3fbf',
+          DEFAULT: '#006fa6',
           50: '#eef1fc',
           100: '#dfe4fa',
           200: '#c3cdf6',
@@ -33,8 +33,8 @@ module.exports = {
           800: '#142a7e',
           900: '#101f5c',
         },
-        'primary-hover': '#142f96',
-        'primary-light': '#e9edfb',
+        'primary-hover': '#00547e',
+        'primary-light': '#edf7fc',
         secondary: {
           DEFAULT: '#2b3f7d',
           50: '#eef0f7',
@@ -70,14 +70,14 @@ module.exports = {
         'category-experiments': 'hsl(335, 65%, 48%)',
         'category-insights': 'hsl(185, 60%, 32%)',
 
-        background: '#f4f0e6',
+        background: '#ffffff',
         'background-dark': '#141310',
-        surface: '#fbf8f1',
+        surface: '#ffffff',
         'surface-dark': '#1c1b18',
 
-        'text-primary': '#171614',
-        'text-secondary': '#3b3831',
-        'text-muted': '#6c6659',
+        'text-primary': '#101820',
+        'text-secondary': '#34424e',
+        'text-muted': '#5e6b75',
 
         gray: {
           50: '#f9f6ee',
@@ -95,24 +95,8 @@ module.exports = {
       fontFamily: {
         sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
         primary: ['Inter', 'sans-serif'],
-        serif: [
-          'Newsreader Variable',
-          'Newsreader',
-          'Iowan Old Style',
-          'Charter',
-          'Palatino Linotype',
-          'Georgia',
-          'serif',
-        ],
-        display: [
-          'Newsreader Variable',
-          'Newsreader',
-          'Iowan Old Style',
-          'Charter',
-          'Palatino Linotype',
-          'Georgia',
-          'serif',
-        ],
+        serif: ['Spartan', 'Inter', 'sans-serif'],
+        display: ['Spartan', 'Inter', 'sans-serif'],
       },
       fontWeight: {
         normal: 400,

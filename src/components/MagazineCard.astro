@@ -1,0 +1,68 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+import { coverAlt } from '../utils/coverAlt';
+import { getCategoryLabel, getCategorySlug, getCategoryUrl } from '../utils/categories';
+import { getPostUrl } from '../utils/urls.mjs';
+import { formatShortDate } from '../utils/dates';
+import { calculateReadingTime } from '../utils/readingTime';
+import ReadLaterButton from './ReadLaterButton.astro';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+  variant?: 'lead' | 'overlay' | 'card';
+}
+const { post, variant = 'card' } = Astro.props;
+const Heading = variant === 'lead' ? 'h1' : 'h3';
+const href = getPostUrl(post.slug);
+const minutes = post.data.readingTime ?? calculateReadingTime(post.body);
+const sizes =
+  variant === 'lead'
+    ? '(min-width: 1240px) 768px, (min-width: 1024px) 64vw, (min-width: 640px) calc(100vw - 4rem), calc(100vw - 2.5rem)'
+    : '(min-width: 1240px) 370px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)';
+---
+
+<article
+  class:list={['magazine-card', `magazine-card--${variant}`]}
+  data-article-topic={variant === 'card' ? getCategorySlug(post.data.category) : undefined}
+>
+  <a href={href} class="magazine-card__image" tabindex="-1" aria-hidden="true">
+    {
+      post.data.coverImage && (
+        <Image
+          src={post.data.coverImage}
+          alt={coverAlt(post)}
+          width={variant === 'lead' ? 1200 : 740}
+          height={variant === 'lead' ? 800 : 480}
+          widths={variant === 'lead' ? [400, 640, 800, 1200] : [400, 640, 740]}
+          sizes={sizes}
+          loading={variant === 'lead' ? 'eager' : 'lazy'}
+          fetchpriority={variant === 'lead' ? 'high' : 'auto'}
+        />
+      )
+    }
+  </a>
+  <div class="magazine-card__content">
+    <a href={getCategoryUrl(post.data.category)} class="news-badge"
+      >{getCategoryLabel(post.data.category)}</a
+    >
+    <Heading class="magazine-card__title"><a href={href}>{post.data.title}</a></Heading>
+    {variant === 'card' && <p class="magazine-card__summary">{post.data.summary}</p>}
+    <div class="magazine-card__meta">
+      <time datetime={post.data.publishedAt.toISOString()}
+        >{formatShortDate(post.data.publishedAt)}</time
+      >
+      <span aria-hidden="true">·</span><span>{minutes} menit baca</span>
+    </div>
+    {
+      variant === 'card' && (
+        <div class="magazine-card__actions">
+          <a href={href} class="news-text-link">
+            Baca artikel <span aria-hidden="true">↗</span>
+          </a>
+          <ReadLaterButton id={post.slug} title={post.data.title} compact iconOnly />
+        </div>
+      )
+    }
+  </div>
+</article>

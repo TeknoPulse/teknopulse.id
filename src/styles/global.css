@@ -1,28 +1,40 @@
-/* Inter untuk teks, Newsreader untuk judul — keduanya self-host via @fontsource. */
+/* Neoton's Spartan headings; readable Inter body. All fonts are self-hosted. */
 @import '@fontsource/inter/400.css';
 @import '@fontsource/inter/500.css';
 @import '@fontsource/inter/600.css';
 @import '@fontsource/inter/700.css';
-@import '@fontsource-variable/newsreader/wght.css';
-@import '@fontsource-variable/newsreader/wght-italic.css';
+
+@font-face {
+  font-family: 'Spartan';
+  src: url('/fonts/SpartanSemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spartan';
+  src: url('/fonts/SpartanBold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --paper: #f4f0e6;
-  --paper-deep: #e9e2d2;
-  --paper-light: #fbf8f1;
-  --ink: #171614;
-  --ink-soft: #3b3831;
-  --ink-muted: #6c6659;
-  --rule: #cec6b4;
-  --cobalt: #1d3fbf;
-  --cobalt-dark: #142f96;
-  --font-serif:
-    'Newsreader Variable', 'Newsreader', 'Iowan Old Style', Charter, 'Palatino Linotype', Georgia,
-    serif;
+  --paper: #ffffff;
+  --paper-deep: #f2f6f8;
+  --paper-light: #ffffff;
+  --ink: #101820;
+  --ink-soft: #34424e;
+  --ink-muted: #5e6b75;
+  --rule: #e1e7eb;
+  --cobalt: #006fa6;
+  --cobalt-dark: #00547e;
+  --font-heading: 'Spartan', 'Inter', sans-serif;
+  --font-serif: 'Inter', sans-serif;
 }
 
 @layer base {
@@ -57,10 +69,10 @@
   h4,
   h5,
   h6 {
-    font-family: var(--font-serif);
+    font-family: var(--font-heading);
     font-optical-sizing: auto;
     font-weight: 600;
-    line-height: 1.08;
+    line-height: 1.35;
     letter-spacing: -0.02em;
     color: var(--ink);
   }
@@ -234,7 +246,7 @@
   }
 }
 
-/* Article body — serif reading measure with a cobalt drop cap. */
+/* Article body keeps the existing reading measure, tables, and code scrolling. */
 .prose-news {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
@@ -256,17 +268,6 @@
   font-size: 1.28rem;
   line-height: 1.62;
   color: var(--ink);
-}
-
-.prose-news > p:first-of-type::first-letter {
-  float: left;
-  padding-right: 0.08em;
-  padding-top: 0.06em;
-  font-family: var(--font-serif);
-  font-size: 4.4em;
-  font-weight: 600;
-  line-height: 0.76;
-  color: var(--cobalt);
 }
 
 .prose-news h2 {
