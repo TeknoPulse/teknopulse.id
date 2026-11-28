@@ -26,7 +26,12 @@ const sizes =
   class:list={['magazine-card', `magazine-card--${variant}`]}
   data-article-topic={variant === 'card' ? getCategorySlug(post.data.category) : undefined}
 >
-  <a href={href} class="magazine-card__image" tabindex="-1" aria-hidden="true">
+  <a
+    href={href}
+    class="magazine-card__image"
+    tabindex="-1"
+    aria-hidden={variant === 'lead' ? undefined : true}
+  >
     {
       post.data.coverImage && (
         <Image
