@@ -365,11 +365,14 @@
   overflow-wrap: normal;
 }
 
-.prose-news table {
-  display: block;
+.prose-news .prose-table-wrap {
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+}
+
+.prose-news table {
+  width: 100%;
   border-collapse: collapse;
   font-size: 0.9375rem;
   line-height: 1.5;
