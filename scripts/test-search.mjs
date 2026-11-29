@@ -79,6 +79,29 @@ async function waitForSearch(page, query) {
   }, query);
 }
 
+test('prefilled search results render as padded block links with dividers', async (t) => {
+  const query = 'Claude';
+  const page = await openSearch(t, new URL(`?q=${query}`, searchUrl));
+  await waitForSearch(page, query);
+
+  const rows = page.locator('#search-results > a');
+  const { display, paddingTop, paddingBottom } = await rows.first().evaluate((row) => {
+    const style = globalThis.getComputedStyle(row);
+    return {
+      display: style.display,
+      paddingTop: style.paddingTop,
+      paddingBottom: style.paddingBottom,
+    };
+  });
+  assert.equal(display, 'block');
+  assert.ok(Number.parseFloat(paddingTop) > 0);
+  assert.ok(Number.parseFloat(paddingBottom) > 0);
+  assert.equal(
+    await rows.nth(1).evaluate((row) => globalThis.getComputedStyle(row).borderTopWidth),
+    '1px'
+  );
+});
+
 test('editing a prefilled search preserves the query and results on reload', async (t) => {
   const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
   const query = 'Claude';
