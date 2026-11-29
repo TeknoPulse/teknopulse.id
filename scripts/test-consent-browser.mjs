@@ -6,6 +6,7 @@ const privacyUrl = new URL('/privacy-policy/', 'http://127.0.0.1:4321');
 const analyticsHosts =
   /\.(?:googletagmanager\.com|google-analytics\.com|analytics\.google\.com|cloudflareinsights\.com)$/;
 const disableKey = 'ga-disable-G-79X7QWV977';
+const revocationTimeoutMs = 5000;
 
 test('re-enabling GA4 on the same page resumes it without reinjecting the script', async (t) => {
   const browser = await chromium.launch();
@@ -100,7 +101,19 @@ test('revoking GA4 disables it in other tabs without reloading or showing the ba
 
   const results = await Promise.all(
     openTabs.map(async (tab) => ({
-      decision: await tab.evaluate(() => globalThis.revocation),
+      decision: await tab.evaluate(
+        (timeoutMs) =>
+          Promise.race([
+            globalThis.revocation,
+            new Promise((_, reject) =>
+              setTimeout(
+                () => reject(new Error(`No consent storage event within ${timeoutMs}ms`)),
+                timeoutMs
+              )
+            ),
+          ]),
+        revocationTimeoutMs
+      ),
       disabled: (await tab.evaluate((key) => globalThis[key], disableKey)) ?? 'unset',
       scriptCount: await tab.locator('script[data-ga4]').count(),
       bannerVisible: await tab.locator('#cookie-consent').isVisible(),
