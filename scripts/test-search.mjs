@@ -102,6 +102,24 @@ test('prefilled search results render as padded block links with dividers', asyn
   );
 });
 
+test('matched words use white text on a cobalt highlight', async (t) => {
+  const query = 'Claude';
+  const page = await openSearch(t, new URL(`?q=${query}`, searchUrl));
+  await waitForSearch(page, query);
+
+  const colors = await page
+    .locator('#search-results mark')
+    .first()
+    .evaluate((mark) => {
+      const { color, backgroundColor } = globalThis.getComputedStyle(mark);
+      return { color, backgroundColor };
+    });
+  assert.deepEqual(colors, {
+    color: 'rgb(255, 255, 255)',
+    backgroundColor: 'rgb(0, 111, 166)',
+  });
+});
+
 test('editing a prefilled search preserves the query and results on reload', async (t) => {
   const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
   const query = 'Claude';
