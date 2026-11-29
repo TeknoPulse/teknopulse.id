@@ -82,6 +82,20 @@ test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) 
   assert.ok(results.length > 0, 'The query should return real results');
 });
 
+for (const query of ['melesat', 'berharga', 'menembus']) {
+  test(`a first search for “${query}” finds Indonesian results`, async (t) => {
+    const page = await openSearch(t);
+    await page.locator('#search-input').fill(query);
+    await page.evaluate(() => globalThis.searchComplete);
+
+    const { status, results } = await searchState(page);
+    assert.ok(results.length > 0, status);
+    if (query === 'melesat') {
+      assert.ok(results.some((result) => result.includes(articleTitle)));
+    }
+  });
+}
+
 for (const [part, query] of [
   ['headline', 'Pamer'],
   ['description', 'kekang'],
