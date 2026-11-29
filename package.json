@@ -25,6 +25,7 @@
     "covers:publish": "node scripts/covers.mjs publish",
     "post:new": "node scripts/new-post.js",
     "test:preservation": "node scripts/test-preservation-baseline.mjs",
+    "test:baca-nanti-focus": "node --test scripts/test-baca-nanti-focus.mjs",
     "test:consent": "tsx scripts/test-consent.mjs",
     "test:consent:browser": "node --test scripts/test-consent-browser.mjs",
     "test:feed": "tsx --test scripts/test-feed.mjs",
