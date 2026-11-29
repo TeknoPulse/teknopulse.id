@@ -49,3 +49,17 @@ test('ignores lookalike markup and reports genuinely missing targets', (t) => {
     stderr: 'BROKEN fixture: #comment\nBROKEN fixture: #script\nBROKEN fixture: #data\n',
   });
 });
+
+test('checks malformed percent escapes as literal fragments without aborting', (t) => {
+  const result = checkFixture(
+    t,
+    `<a href="#a&#37;b">Link</a><h2 id="a%b">Target</h2>
+     <a href="#50%">Link</a><h2 id="50%">Target</h2>
+     <a href="#missing%">Link</a>`
+  );
+  assert.deepEqual(result, {
+    status: 1,
+    stdout: '3 anchor link diperiksa, 1 rusak.\n',
+    stderr: 'BROKEN fixture: #missing%\n',
+  });
+});
