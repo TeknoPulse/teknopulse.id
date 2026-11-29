@@ -28,7 +28,7 @@ const startIndex = (page.currentPage - 1) * page.size;
 
 <Layout title={title} description={description} robots={robots} showBreadcrumbs={false}>
   <main>
-    <header class="border-b-2 border-rule-strong">
+    <header class="page-intro">
       <div class="wrap pt-8 pb-7 sm:pt-12">
         <p class="kicker text-cobalt">
           Arsip terbuka
@@ -58,7 +58,7 @@ const startIndex = (page.currentPage - 1) * page.size;
       <div>
         {
           page.data.map((post, index) => (
-            <PostRow post={post} index={startIndex + index + 1} thumbnail />
+            <PostRow post={post} index={startIndex + index + 1} thumbnail headingLevel={2} />
           ))
         }
       </div>

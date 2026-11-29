@@ -4,8 +4,8 @@
   "description": "Review dan analisis teknologi untuk pengguna Indonesia.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FDF8F3",
-  "theme_color": "#F47825",
+  "background_color": "#ffffff",
+  "theme_color": "#101820",
   "icons": [
     {
       "src": "/teknopulse-icon-192.png",

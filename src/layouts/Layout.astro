@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import '../styles/neoton.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Seo from '../components/Seo.astro';
@@ -51,10 +52,9 @@ const {
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <meta name="theme-color" content="#f4f0e6" />
+    <meta name="theme-color" content="#101820" />
     <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/rss.xml" />
-    <!-- Inter & Newsreader di-self-host via @fontsource (lihat src/styles/global.css) —
-         link & preconnect Google Fonts dihapus karena render-blocking. -->
+    <!-- Neoton's Spartan headings and Inter body fonts are served locally. -->
     <meta name="generator" content={Astro.generator} />
     <Seo
       title={title}
