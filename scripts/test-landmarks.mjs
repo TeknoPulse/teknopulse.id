@@ -32,6 +32,20 @@ test('listing page landmarks', async (t) => {
         1,
         'Expected the page heading inside main'
       );
+      if (path === '/') {
+        const leadHref = await main
+          .getByRole('heading', { level: 1 })
+          .getByRole('link')
+          .getAttribute('href');
+        const latest = main.locator('#recent-index');
+        const latestHrefs = await latest
+          .getByRole('heading', { level: 3 })
+          .getByRole('link')
+          .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
+        assert.ok(leadHref);
+        assert.ok(latestHrefs.length > 0);
+        assert.ok(!latestHrefs.includes(leadHref), 'Artikel terbaru should not repeat the lead');
+      }
     });
   }
 });
