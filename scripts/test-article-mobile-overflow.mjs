@@ -1,8 +1,9 @@
 /**
  * Automated regression check: article pages must not overflow horizontally at 390px.
  *
- * Requires a prior `pnpm build` (reads `dist/`) and a local Chrome/Chromium binary
- * (override via CHROME_PATH). Zero external npm dependencies — drives Chromium via CDP.
+ * Requires Node.js 22+ for the built-in WebSocket client, a prior `pnpm build`
+ * (reads `dist/`), and a local Chrome/Chromium binary (override via CHROME_PATH).
+ * Zero external npm dependencies — drives Chromium via CDP.
  *
  * Usage:
  *   node scripts/test-article-mobile-overflow.mjs         # key articles (lead, table, long URL/token)
@@ -22,6 +23,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const VIEWPORT_WIDTH = 390;
 const VIEWPORT_HEIGHT = 844;
+const CDP_TIMEOUT_MS = 15_000;
 
 const DEFAULT_SLUGS = [
   'keamanan-perangkat-lunak-ai-cve-panduan',
@@ -152,56 +154,98 @@ function launchChrome(chromePath) {
 }
 
 async function createCdpClient(port) {
-  const targets = await fetch(`http://127.0.0.1:${port}/json/list`).then((r) => r.json());
+  const targets = await fetch(`http://127.0.0.1:${port}/json/list`, {
+    signal: AbortSignal.timeout(CDP_TIMEOUT_MS),
+  }).then((r) => r.json());
   const pageTarget = targets.find((t) => t.type === 'page');
   assert.ok(pageTarget?.webSocketDebuggerUrl, 'No page target found in Chrome DevTools');
 
   const ws = new WebSocket(pageTarget.webSocketDebuggerUrl);
-  await new Promise((resolve, reject) => {
-    ws.addEventListener('open', resolve, { once: true });
-    ws.addEventListener('error', reject, { once: true });
-  });
-
   let nextId = 1;
+  let transportError;
   const pending = new Map();
-  const listeners = new Map();
 
+  function fail(error) {
+    transportError ??= error;
+    for (const { reject } of pending.values()) reject(transportError);
+  }
+
+  function waitFor(key, label) {
+    if (transportError) return Promise.reject(transportError);
+    return new Promise((resolve, reject) => {
+      function settle(callback, value) {
+        clearTimeout(timer);
+        pending.delete(key);
+        callback(value);
+      }
+
+      const timer = setTimeout(() => {
+        settle(reject, new Error(`Timed out waiting for Chrome DevTools: ${label}`));
+      }, CDP_TIMEOUT_MS);
+
+      pending.set(key, {
+        resolve: (value) => settle(resolve, value),
+        reject: (error) => settle(reject, error),
+      });
+    });
+  }
+
+  ws.addEventListener('open', () => pending.get('open')?.resolve(), { once: true });
+  ws.addEventListener('close', (event) => {
+    fail(new Error(`Chrome DevTools WebSocket closed (code ${event.code})`));
+  });
+  ws.addEventListener('error', (event) => {
+    fail(new Error('Chrome DevTools WebSocket error', { cause: event.error }));
+  });
   ws.addEventListener('message', (event) => {
     const msg = JSON.parse(String(event.data));
-    if (msg.id && pending.has(msg.id)) {
-      const { resolve, reject } = pending.get(msg.id);
-      pending.delete(msg.id);
-      if (msg.error) reject(new Error(msg.error.message));
-      else resolve(msg.result);
-    } else if (msg.method && listeners.has(msg.method)) {
-      for (const fn of listeners.get(msg.method)) fn(msg.params);
-    }
+    const waiter = pending.get(msg.id ?? msg.method);
+    if (!waiter) return;
+    if (msg.error) waiter.reject(new Error(msg.error.message));
+    else waiter.resolve(msg.result ?? msg.params);
   });
 
   function send(method, params = {}) {
+    if (transportError) return Promise.reject(transportError);
     const id = nextId++;
-    return new Promise((resolve, reject) => {
-      pending.set(id, { resolve, reject });
+    const result = waitFor(id, method);
+    try {
       ws.send(JSON.stringify({ id, method, params }));
-    });
+    } catch (error) {
+      fail(error);
+    }
+    return result;
   }
 
-  function once(method) {
-    return new Promise((resolve) => {
-      const set = listeners.get(method) || new Set();
-      const handler = (params) => {
-        set.delete(handler);
-        resolve(params);
-      };
-      set.add(handler);
-      listeners.set(method, set);
+  async function navigate(url) {
+    const loaded = waitFor('Page.loadEventFired', `Page.loadEventFired for ${url}`);
+    const requested = send('Page.navigate', { url }).then(({ errorText }) => {
+      if (errorText) throw new Error(`Chrome DevTools could not navigate to ${url}: ${errorText}`);
     });
+    await Promise.all([loaded, requested]);
   }
 
-  return { send, once, close: () => ws.close() };
+  function close() {
+    fail(new Error('Chrome DevTools WebSocket closed'));
+    ws.close();
+  }
+
+  try {
+    await waitFor('open', 'WebSocket connection');
+  } catch (error) {
+    close();
+    throw error;
+  }
+  return { send, navigate, close };
 }
 
 async function main() {
+  if (Number(process.versions.node.split('.')[0]) < 22 || typeof WebSocket !== 'function') {
+    throw new Error(
+      'The mobile overflow test requires Node.js 22+ with the built-in WebSocket enabled.'
+    );
+  }
+
   assert.ok(fs.existsSync(path.join(DIST, 'posts')), 'dist/posts missing — run `pnpm build` first');
 
   const checkAll = process.argv.includes('--all');
@@ -216,8 +260,9 @@ async function main() {
   const { server, baseUrl } = await startStaticServer(DIST);
   const { proc, port } = await launchChrome(chromePath);
 
+  let cdp;
   try {
-    const cdp = await createCdpClient(port);
+    cdp = await createCdpClient(port);
     await cdp.send('Page.enable');
     await cdp.send('Runtime.enable');
     await cdp.send('Emulation.setDeviceMetricsOverride', {
@@ -229,9 +274,7 @@ async function main() {
 
     const failures = [];
     for (const slug of slugs) {
-      const loaded = cdp.once('Page.loadEventFired');
-      await cdp.send('Page.navigate', { url: `${baseUrl}/posts/${slug}/` });
-      await loaded;
+      await cdp.navigate(`${baseUrl}/posts/${slug}/`);
 
       const { result } = await cdp.send('Runtime.evaluate', {
         expression: `(() => ({
@@ -254,8 +297,6 @@ async function main() {
       }
     }
 
-    cdp.close();
-
     if (failures.length > 0) {
       console.error(
         `\n${failures.length}/${slugs.length} article(s) overflowed at ${VIEWPORT_WIDTH}px.`
@@ -267,6 +308,7 @@ async function main() {
       );
     }
   } finally {
+    cdp?.close();
     proc.kill('SIGTERM');
     server.close();
   }
