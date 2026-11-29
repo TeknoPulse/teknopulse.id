@@ -28,7 +28,7 @@ TeknoPulse — a production Tech & AI news site (Indonesian locale, `id-ID`) bui
 
 There is **no test framework** and **no separate typecheck script** — type errors surface via `astro check`/`astro build`. `pnpm build` is the canonical correctness gate. The two `test:*` scripts are plain-Node assertion runners (see `scripts/test-consent.mjs` for the pattern), not a framework.
 
-Build pipeline: `astro build` → `postbuild` runs `pagefind --site dist --output-path dist/pagefind` to generate the client-side search index. Do not remove `pagefind` from `vite.optimizeDeps.exclude` in `astro.config.mjs` — it must stay unbundled.
+Build pipeline: `astro build` → `postbuild` runs `pagefind --site dist --output-path dist/pagefind-v1` to generate the client-side search index. Do not remove `pagefind` from `vite.optimizeDeps.exclude` in `astro.config.mjs` — it must stay unbundled.
 
 ## Architecture & critical constraints
 

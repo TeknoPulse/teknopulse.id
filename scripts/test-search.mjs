@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { chromium } from 'playwright-core';
 
 const searchUrl = new URL('/search/', process.env.SEARCH_BASE_URL ?? 'http://127.0.0.1:4321');
-const fragment = '**/pagefind/fragment/*.pf_fragment';
+const bundlePath = '/pagefind-v1';
+const fragment = `**${bundlePath}/fragment/*.pf_fragment`;
 const oldQuery = 'xuanjie';
 const latestQuery = 'XPeng';
 const emptyStatus = 'Ketik minimal dua huruf untuk mulai mencari.';
@@ -71,6 +73,59 @@ async function searchState(page) {
     results: await page.locator('#search-results a').allTextContents(),
   };
 }
+
+test('Pagefind revalidates stable URLs and caches only hashed files immutably', async () => {
+  const headers = await readFile(new URL('../public/_headers', import.meta.url), 'utf8');
+  const rules = headers
+    .replace(/^#.*\n/gm, '')
+    .trim()
+    .split(/\n\s*\n/);
+  const cacheControl = (path) => {
+    let values = [];
+    for (const rule of rules) {
+      const [pattern, ...directives] = rule.split('\n');
+      const regex = pattern
+        .split('*')
+        .map((part) => part.replace(/[^a-z0-9/_-]/gi, '\\$&'))
+        .join('.*');
+      if (!new RegExp(`^${regex}$`).test(`${bundlePath}/${path}`)) continue;
+      for (const directive of directives.map((line) => line.trim())) {
+        if (directive === '! Cache-Control') values = [];
+        if (directive.startsWith('Cache-Control: ')) {
+          values.push(directive.slice('Cache-Control: '.length));
+        }
+      }
+    }
+    return values;
+  };
+
+  for (const path of [
+    'pagefind.js',
+    'pagefind-worker.js',
+    'pagefind-component-ui.css',
+    'pagefind-entry.json',
+    'wasm.id.pagefind',
+    'wasm.unknown.pagefind',
+  ]) {
+    assert.deepEqual(cacheControl(path), ['public, max-age=0, must-revalidate'], path);
+  }
+  for (const path of [
+    'pagefind.id_f8fdbfa1a8.pf_meta',
+    'index/id_c317e19.pf_index',
+    'fragment/id_432d2d3.pf_fragment',
+    'filter/id_432d2d3.pf_filter',
+  ]) {
+    assert.deepEqual(cacheControl(path), ['public, max-age=31536000, immutable'], path);
+  }
+});
+
+test('the legacy Pagefind bundle URLs are no longer served', async (t) => {
+  const page = await openSearch(t);
+  for (const path of ['/pagefind/pagefind.js', '/pagefind/pagefind-entry.json']) {
+    const response = await page.request.get(new URL(path, searchUrl).href);
+    assert.equal(response.status(), 404, path);
+  }
+});
 
 async function waitForSearch(page, query) {
   await page.waitForFunction((query) => {
@@ -184,6 +239,20 @@ test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) 
   assert.ok(results.length > 0, 'The query should return real results');
 });
 
+for (const query of ['melesat', 'berharga', 'menembus']) {
+  test(`a first search for “${query}” finds Indonesian results`, async (t) => {
+    const page = await openSearch(t);
+    await page.locator('#search-input').fill(query);
+    await page.evaluate(() => globalThis.searchComplete);
+
+    const { status, results } = await searchState(page);
+    assert.ok(results.length > 0, status);
+    if (query === 'melesat') {
+      assert.ok(results.some((result) => result.includes(articleTitle)));
+    }
+  });
+}
+
 for (const [part, query] of [
   ['headline', 'Pamer'],
   ['description', 'kekang'],
@@ -262,12 +331,12 @@ test(
 
     assert.equal(await status.textContent(), `${total} hasil untuk “AI”.`);
     assert.equal(await more.isVisible(), false);
-    const rankedUrls = await page.evaluate(async () => {
-      const pagefind = await import('/pagefind/pagefind.js');
+    const rankedUrls = await page.evaluate(async (url) => {
+      const pagefind = await import(url);
       const { results } = await pagefind.search('AI');
       const data = await Promise.all(results.map((result) => result.data()));
       return data.map(({ url }) => url);
-    });
+    }, `${bundlePath}/pagefind.js`);
     assert.deepEqual(
       await links.evaluateAll((rows) => rows.map((row) => row.getAttribute('href'))),
       rankedUrls
