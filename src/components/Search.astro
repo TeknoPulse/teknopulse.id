@@ -75,7 +75,7 @@
     let pagefind: PagefindModule | null = null;
     const pagefindReady = (async () => {
       try {
-        const url = '/pagefind/pagefind.js';
+        const url = '/pagefind-v1/pagefind.js';
         pagefind = (await import(/* @vite-ignore */ url)) as PagefindModule;
       } catch {
         pagefind = null;

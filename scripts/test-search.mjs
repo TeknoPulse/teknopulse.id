@@ -4,7 +4,8 @@ import { test } from 'node:test';
 import { chromium } from 'playwright-core';
 
 const searchUrl = new URL('/search/', process.env.SEARCH_BASE_URL ?? 'http://127.0.0.1:4321');
-const fragment = '**/pagefind/fragment/*.pf_fragment';
+const bundlePath = '/pagefind-v1';
+const fragment = `**${bundlePath}/fragment/*.pf_fragment`;
 const oldQuery = 'xuanjie';
 const latestQuery = 'XPeng';
 const emptyStatus = 'Ketik minimal dua huruf untuk mulai mencari.';
@@ -87,7 +88,7 @@ test('Pagefind revalidates stable URLs and caches only hashed files immutably', 
         .split('*')
         .map((part) => part.replace(/[^a-z0-9/_-]/gi, '\\$&'))
         .join('.*');
-      if (!new RegExp(`^${regex}$`).test(`/pagefind/${path}`)) continue;
+      if (!new RegExp(`^${regex}$`).test(`${bundlePath}/${path}`)) continue;
       for (const directive of directives.map((line) => line.trim())) {
         if (directive === '! Cache-Control') values = [];
         if (directive.startsWith('Cache-Control: ')) {
@@ -115,6 +116,14 @@ test('Pagefind revalidates stable URLs and caches only hashed files immutably', 
     'filter/id_432d2d3.pf_filter',
   ]) {
     assert.deepEqual(cacheControl(path), ['public, max-age=31536000, immutable'], path);
+  }
+});
+
+test('the legacy Pagefind bundle URLs are no longer served', async (t) => {
+  const page = await openSearch(t);
+  for (const path of ['/pagefind/pagefind.js', '/pagefind/pagefind-entry.json']) {
+    const response = await page.request.get(new URL(path, searchUrl).href);
+    assert.equal(response.status(), 404, path);
   }
 });
 
@@ -220,12 +229,12 @@ test(
 
     assert.equal(await status.textContent(), `${total} hasil untuk “AI”.`);
     assert.equal(await more.isVisible(), false);
-    const rankedUrls = await page.evaluate(async () => {
-      const pagefind = await import('/pagefind/pagefind.js');
+    const rankedUrls = await page.evaluate(async (url) => {
+      const pagefind = await import(url);
       const { results } = await pagefind.search('AI');
       const data = await Promise.all(results.map((result) => result.data()));
       return data.map(({ url }) => url);
-    });
+    }, `${bundlePath}/pagefind.js`);
     assert.deepEqual(
       await links.evaluateAll((rows) => rows.map((row) => row.getAttribute('href'))),
       rankedUrls

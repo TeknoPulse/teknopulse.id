@@ -34,7 +34,7 @@
     "test:skip-link": "node --test scripts/test-skip-link.mjs",
     "test:mobile-overflow": "node scripts/test-article-mobile-overflow.mjs",
     "check:anchors": "node scripts/check-anchors.mjs",
-    "postbuild": "pagefind --site dist --output-path dist/pagefind",
+    "postbuild": "pagefind --site dist --output-path dist/pagefind-v1",
     "curate": "tsx scripts/curate.ts",
     "draft:guide": "tsx scripts/draft-guide.ts",
     "publish:guide": "tsx scripts/publish-guide.ts"

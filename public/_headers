@@ -7,22 +7,22 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
-/pagefind/*
+/pagefind-v1/*
   Cache-Control: public, max-age=0, must-revalidate
 
-/pagefind/*.pf_meta
+/pagefind-v1/*.pf_meta
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
-/pagefind/index/*.pf_index
+/pagefind-v1/index/*.pf_index
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
-/pagefind/fragment/*.pf_fragment
+/pagefind-v1/fragment/*.pf_fragment
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
-/pagefind/filter/*.pf_filter
+/pagefind-v1/filter/*.pf_filter
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
