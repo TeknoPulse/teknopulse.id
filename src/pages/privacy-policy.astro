@@ -176,12 +176,7 @@ import Layout from '../layouts/Layout.astro';
 </Layout>
 
 <script>
-  import { read, next, isEnabled, loadGa4, saveStored } from '../utils/consent';
-
-  // Session-cleanup signal only — do not remove.
-  // GA4_ID is internal to consent.ts for injection; this copy is needed only for
-  // the ga-disable-<ID> property and gtag reconfiguration.
-  const GA4_ID = 'G-79X7QWV977';
+  import { read, next, isEnabled, loadGa4, saveStored, disableGa4, GA4_ID } from '../utils/consent';
 
   (() => {
     const toggle = document.getElementById('ga4-toggle');
@@ -255,14 +250,7 @@ import Layout from '../layouts/Layout.astro';
         // Note: httpOnly cookies and cookies set on parent domains cannot be
         // deleted client-side; a full cleanup still requires clearing browser
         // site data manually.
-        // Signal resmi GA4: hit tidak dikirim lagi pada halaman/sesi ini.
-        win['ga-disable-' + GA4_ID] = true;
-        if (win['gtag']) {
-          (win['gtag'] as (cmd: string, ...args: unknown[]) => void)('config', GA4_ID, {
-            storage: 'none',
-            send_page_view: false,
-          });
-        }
+        disableGa4();
         const cookiesToClear = [
           '_ga',
           '_gid',
