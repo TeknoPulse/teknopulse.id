@@ -18,6 +18,7 @@ async function openSearch(t, url = searchUrl) {
   });
   page.setDefaultTimeout(10_000);
   await page.addInitScript(() => {
+    globalThis.localStorage.setItem('teknopulse-consent-ga4', 'denied');
     // Track completion of the real input handler without a timing-based assertion.
     const { addEventListener } = globalThis.HTMLInputElement.prototype;
     globalThis.HTMLInputElement.prototype.addEventListener = function (type, listener, options) {
@@ -98,6 +99,10 @@ test('editing a prefilled search preserves the query and results on reload', asy
   assert.deepEqual(await searchState(page), edited);
   url.searchParams.set('q', query);
   assert.equal(page.url(), url.href, 'The URL should preserve other parameters and the hash');
+
+  await page.getByRole('button', { name: 'Muat hasil lainnya' }).click();
+  await page.locator('#search-results a').nth(edited.results.length).waitFor();
+  assert.equal(page.url(), url.href, 'Loading another batch should keep the search URL');
   assert.equal(await page.evaluate(() => globalThis.history.length), historyLength);
 });
 
@@ -197,6 +202,80 @@ for (const [part, query] of [
 }
 
 test(
+  'broad queries fetch one parallel batch at a time in Pagefind order',
+  { timeout: 25_000 },
+  async (t) => {
+    const page = await openSearch(t);
+    const pageSize = 10;
+    const links = page.locator('#search-results a');
+    const more = page.getByRole('button', { name: 'Muat hasil lainnya' });
+    let fragments = 0;
+    let release;
+    let releaseLast;
+    const gate = new Promise((resolve) => {
+      release = resolve;
+    });
+    const last = new Promise((resolve) => {
+      releaseLast = resolve;
+    });
+
+    await page.route(fragment, async (route) => {
+      const position = ++fragments;
+      await gate;
+      if (position === pageSize) await last;
+      await route.continue();
+    });
+    let requested = 0;
+    const firstBatch = page.waitForRequest(
+      (request) => request.url().endsWith('.pf_fragment') && ++requested === pageSize
+    );
+    try {
+      await Promise.all([page.locator('#search-input').fill('AI'), firstBatch]);
+      assert.equal(await links.count(), 0, 'All ten requests start before any response');
+      release();
+      await links.first().waitFor();
+      assert.equal(await links.count(), 1, 'The top result renders before the last fragment');
+    } finally {
+      release();
+      releaseLast();
+    }
+    await page.evaluate(() => globalThis.searchComplete);
+
+    const status = page.locator('#search-status');
+    const match = (await status.textContent()).match(/^10 dari (\d+) hasil untuk “AI”\.$/);
+    assert.ok(match && Number(match[1]) > pageSize, 'The first page announces the total hit count');
+    const total = Number(match[1]);
+    assert.equal(fragments, pageSize, 'Later fragments are not prefetched');
+    assert.equal(await links.count(), pageSize);
+
+    for (let shown = pageSize; shown < total; shown += pageSize) {
+      await more.press('Enter');
+      const nextCount = Math.min(shown + pageSize, total);
+      await links.nth(nextCount - 1).waitFor();
+      assert.equal(fragments, nextCount);
+      assert.equal(await links.count(), nextCount);
+      assert.equal(
+        await links.nth(shown).evaluate((link) => link === globalThis.document.activeElement),
+        true
+      );
+    }
+
+    assert.equal(await status.textContent(), `${total} hasil untuk “AI”.`);
+    assert.equal(await more.isVisible(), false);
+    const rankedUrls = await page.evaluate(async () => {
+      const pagefind = await import('/pagefind/pagefind.js');
+      const { results } = await pagefind.search('AI');
+      const data = await Promise.all(results.map((result) => result.data()));
+      return data.map(({ url }) => url);
+    });
+    assert.deepEqual(
+      await links.evaluateAll((rows) => rows.map((row) => row.getAttribute('href'))),
+      rankedUrls
+    );
+  }
+);
+
+test(
   'clearing while a Pagefind fragment is pending keeps the clear state',
   { timeout: 25_000 },
   async (t) => {
@@ -235,3 +314,38 @@ test(
     assert.deepEqual(await searchState(page), latest);
   }
 );
+
+test('a superseded load-more batch cannot append results', { timeout: 25_000 }, async (t) => {
+  const page = await openSearch(t);
+  const input = page.locator('#search-input');
+  await input.fill('AI');
+  await page.evaluate(() => globalThis.searchComplete);
+
+  const more = page.locator('#search-load-more');
+  await more.evaluate((button) => {
+    const loadNext = button.onclick;
+    button.onclick = (event) => {
+      globalThis.moreComplete = loadNext.call(button, event);
+    };
+  });
+  let release;
+  const gate = new Promise((resolve) => {
+    release = resolve;
+  });
+  await page.route(fragment, async (route) => {
+    await gate;
+    await route.continue();
+  });
+
+  const started = page.waitForRequest(fragment);
+  try {
+    await Promise.all([more.click(), started]);
+    await input.clear();
+    await page.evaluate(() => globalThis.searchComplete);
+  } finally {
+    release();
+  }
+  await page.evaluate(() => globalThis.moreComplete);
+  assert.deepEqual(await searchState(page), { status: emptyStatus, results: [] });
+  assert.equal(await more.isVisible(), false);
+});

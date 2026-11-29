@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { chromium } from 'playwright-core';
+
+const baseUrl = process.env.LANDMARKS_BASE_URL ?? 'http://127.0.0.1:4321';
+const paths = [
+  '/',
+  '/posts/',
+  '/baca-nanti/',
+  '/category/',
+  '/category/ai/',
+  '/tags/',
+  '/tags/openai/',
+  '/authors/',
+  '/authors/redaksi-teknopulse/',
+];
+
+test('listing page landmarks', async (t) => {
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const page = await browser.newPage();
+
+  for (const path of paths) {
+    await t.test(path, { timeout: 15_000 }, async () => {
+      const response = await page.goto(new URL(path, baseUrl).href);
+      assert.equal(response?.status(), 200);
+      assert.equal(await page.getByRole('banner').count(), 1, 'Expected one banner landmark');
+      const main = page.getByRole('main');
+      assert.equal(await main.count(), 1, 'Expected one main landmark');
+      assert.equal(
+        await main.getByRole('heading', { level: 1 }).count(),
+        1,
+        'Expected the page heading inside main'
+      );
+    });
+  }
+});

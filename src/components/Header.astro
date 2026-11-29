@@ -1,6 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
+import { getPostUrl } from '../utils/urls.mjs';
 const pathname = Astro.url.pathname;
-
+const latest = (await getCollection('posts'))
+  .filter((post) => !post.data.draft)
+  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())[0];
 const links = [
   { href: '/', label: 'Beranda' },
   { href: '/posts/', label: 'Artikel' },
@@ -9,114 +13,75 @@ const links = [
   { href: '/search/', label: 'Cari' },
   { href: '/about/', label: 'Tentang' },
 ];
-
 const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
 ---
 
-<header class="sticky top-0 z-50 border-b border-rule bg-paper/95 backdrop-blur">
-  <div class="wrap flex h-14 items-center justify-between gap-4">
-    <a
-      href="/"
-      class="font-display text-[1.35rem] font-semibold leading-none tracking-headline text-ink"
-      aria-label="TeknoPulse — beranda"
+<div class="site-masthead">
+  <div class="news-ticker">
+    <div class="wrap news-ticker__inner">
+      <span class="news-ticker__label">TERKINI <span aria-hidden="true">↗</span></span>
+      {latest && <a href={getPostUrl(latest.slug)}>{latest.data.title}</a>}
+      <a href="/rss.xml" class="news-ticker__rss">RSS Feed <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="wrap masthead-inner">
+    <a href="/" class="brand" aria-label="TeknoPulse — beranda"
+      >Tekno<span>Pulse</span><i aria-hidden="true">.</i></a
     >
-      TeknoPulse<span class="text-cobalt">.</span>
-    </a>
-
-    <nav class="hidden items-center gap-5 md:flex lg:gap-7" aria-label="Navigasi utama">
-      {
-        links.map((link) => (
-          <a
-            href={link.href}
-            class:list={[
-              'kicker transition-colors hover:text-cobalt',
-              isActive(link.href) ? 'text-cobalt' : 'text-ink-soft',
-            ]}
-            aria-current={isActive(link.href) ? 'page' : undefined}
-          >
-            {link.label}
-          </a>
-        ))
-      }
-      <span class="h-4 w-px bg-rule" aria-hidden="true"></span>
-      <a
-        href="/baca-nanti/"
-        class:list={[
-          'kicker inline-flex items-center gap-1.5 transition-colors hover:text-cobalt',
-          isActive('/baca-nanti/') ? 'text-cobalt' : 'text-ink-soft',
-        ]}
-        aria-current={isActive('/baca-nanti/') ? 'page' : undefined}
-      >
-        <svg
-          class="h-4 w-4"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          aria-hidden="true"
-        >
-          <path d="M6 4.5h12v15l-6-3.8-6 3.8z" stroke-linejoin="round"></path>
-        </svg>
-        Baca nanti
-        <span
-          data-readlater-count
-          hidden
-          class="min-w-5 ml-0.5 inline-flex items-center justify-center bg-cobalt px-1.5 py-0.5 text-[0.625rem] leading-none text-paper-light"
-        >
-          0
-        </span>
-      </a>
-    </nav>
-
-    <a
-      href="/baca-nanti/"
-      class="kicker inline-flex items-center gap-1.5 text-ink-soft hover:text-cobalt md:hidden"
-      aria-label="Baca nanti"
+    <p>Teknologi hari ini.<br /><strong>Perspektif untuk esok.</strong></p>
+    <a href="/category/ai/" class="masthead-feature"
+      ><span>JELAJAHI DUNIA AI</span>Riset, tools, dan ide baru <span aria-hidden="true">↗</span
+      ></a
     >
+  </div>
+</div>
+<header class="site-navigation">
+  <div class="wrap mobile-brand-row">
+    <a href="/" class="brand" aria-label="TeknoPulse — beranda"
+      >Tekno<span>Pulse</span><i aria-hidden="true">.</i></a
+    >
+    <a href="/baca-nanti/" class="saved-link" aria-label="Baca nanti">
       <svg
-        class="h-4 w-4"
+        width="20"
+        height="20"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
         stroke-width="1.8"
-        aria-hidden="true"
+        aria-hidden="true"><path d="M6 4.5h12v15l-6-3.8-6 3.8z" stroke-linejoin="round"></path></svg
       >
-        <path d="M6 4.5h12v15l-6-3.8-6 3.8z" stroke-linejoin="round"></path>
-      </svg>
-      <span
-        data-readlater-count
-        hidden
-        class="min-w-5 inline-flex items-center justify-center bg-cobalt px-1.5 py-0.5 text-[0.625rem] leading-none text-paper-light"
-      >
-        0
-      </span>
+      <span data-readlater-count hidden>0</span>
     </a>
   </div>
-
-  <nav class="border-t border-rule/70 md:hidden" aria-label="Navigasi utama seluler">
-    <div class="wrap flex snap-x items-center gap-0.5 py-1.5">
+  <div class="wrap navigation-inner">
+    <nav aria-label="Navigasi utama" class="main-links">
       {
-        links
-          .filter((link) => link.href !== '/about/')
-          .map((link) => (
-            <a
-              href={link.href}
-              class:list={[
-                'kicker shrink-0 snap-start px-2 py-2 transition-colors hover:text-cobalt',
-                isActive(link.href) ? 'text-cobalt' : 'text-ink-soft',
-              ]}
-              aria-current={isActive(link.href) ? 'page' : undefined}
-            >
-              {link.label}
-            </a>
-          ))
+        links.map((link) => (
+          <a href={link.href} aria-current={isActive(link.href) ? 'page' : undefined}>
+            {link.label}
+          </a>
+        ))
       }
-    </div>
-  </nav>
+    </nav>
+    <a
+      href="/baca-nanti/"
+      class="saved-link desktop-saved"
+      aria-current={isActive('/baca-nanti/') ? 'page' : undefined}
+    >
+      <svg
+        width="17"
+        height="17"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        aria-hidden="true"><path d="M6 4.5h12v15l-6-3.8-6 3.8z" stroke-linejoin="round"></path></svg
+      >
+      Baca nanti <span data-readlater-count hidden>0</span>
+    </a>
+  </div>
 </header>
-
 <script>
   import { initReadLater } from '../scripts/read-later';
-
   initReadLater();
 </script>
