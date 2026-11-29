@@ -539,6 +539,7 @@
   color: #d0d8de;
   border-top: 4px solid var(--cobalt);
   margin-top: 0;
+  padding-bottom: var(--consent-banner-height, 0px);
 }
 .site-footer a:hover {
   color: #8dd8ff;

@@ -79,6 +79,11 @@ for (const viewport of [
         JSON.parse(globalThis.localStorage.getItem('teknopulse-consent-ga4'))
       );
       assert.equal(stored.decision, 'granted');
+      await page.waitForFunction(
+        () =>
+          globalThis.getComputedStyle(globalThis.document.querySelector('footer')).paddingBottom ===
+          '0px'
+      );
       await page.reload();
       assert.equal(await banner.isVisible(), false);
     });
