@@ -9,7 +9,7 @@ const latestQuery = 'XPeng';
 const emptyStatus = 'Ketik minimal dua huruf untuk mulai mencari.';
 const articleTitle = 'NVIDIA Pamer Arsitektur AI Baru, Model Claude Melesat dari 30% ke 100%';
 
-async function openSearch(t) {
+async function openSearch(t, url = searchUrl) {
   const browser = await chromium.launch();
   t.after(() => browser.close());
   const page = await browser.newPage({
@@ -35,7 +35,7 @@ async function openSearch(t) {
       return addEventListener.call(this, type, listener, options);
     };
   });
-  await page.goto(searchUrl.href);
+  await page.goto(url.href);
   return page;
 }
 
@@ -67,10 +67,112 @@ async function delayFirstFragment(page) {
 
 async function searchState(page) {
   return {
-    status: await page.locator('#search-status').textContent(),
+    status: (await page.locator('#search-status').textContent())?.trim(),
     results: await page.locator('#search-results a').allTextContents(),
   };
 }
+
+async function waitForSearch(page, query) {
+  await page.waitForFunction((query) => {
+    const status = globalThis.document.querySelector('#search-status')?.textContent;
+    return status?.endsWith(`hasil untuk “${query}”.`);
+  }, query);
+}
+
+test('editing a prefilled search preserves the query and results on reload', async (t) => {
+  const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
+  const query = 'Claude';
+  const page = await openSearch(t, url);
+  const input = page.locator('#search-input');
+  await waitForSearch(page, 'Pamer');
+  assert.equal(await input.inputValue(), 'Pamer');
+  const historyLength = await page.evaluate(() => globalThis.history.length);
+
+  await input.fill(`  ${query}  `);
+  await waitForSearch(page, query);
+  const edited = await searchState(page);
+  assert.ok(edited.results.length > 0, 'The edited query should return real results');
+
+  await page.reload();
+  assert.equal(await input.inputValue(), query, 'Reload should restore the edited search');
+  await waitForSearch(page, query);
+  assert.deepEqual(await searchState(page), edited);
+  url.searchParams.set('q', query);
+  assert.equal(page.url(), url.href, 'The URL should preserve other parameters and the hash');
+
+  await page.getByRole('button', { name: 'Muat hasil lainnya' }).click();
+  await page.locator('#search-results a').nth(edited.results.length).waitFor();
+  assert.equal(page.url(), url.href, 'Loading another batch should keep the search URL');
+  assert.equal(await page.evaluate(() => globalThis.history.length), historyLength);
+});
+
+test('clearing the search removes only its query parameter', async (t) => {
+  const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
+  const page = await openSearch(t, url);
+  await waitForSearch(page, 'Pamer');
+  const input = page.locator('#search-input');
+
+  await input.clear();
+  url.searchParams.delete('q');
+  assert.equal(page.url(), url.href);
+  await page.reload();
+  assert.equal(await input.inputValue(), '');
+  assert.deepEqual(await searchState(page), { status: emptyStatus, results: [] });
+});
+
+test('prefill searches the value the search field actually displays', async (t) => {
+  const page = await openSearch(t, new URL('?q=Cla%0Aude', searchUrl));
+  assert.equal(await page.locator('#search-input').inputValue(), 'Claude');
+  await page.waitForFunction(() =>
+    globalThis.document.querySelector('#search-status')?.textContent?.includes('“')
+  );
+  const { status, results } = await searchState(page);
+  assert.ok(status.endsWith('hasil untuk “Claude”.'), status);
+  assert.ok(results.length > 0, 'The displayed query should return real results');
+});
+
+test('immediate reload after several quick edits keeps the latest query', async (t) => {
+  const page = await openSearch(t, new URL('?q=Pamer', searchUrl));
+  await page.evaluate(() => {
+    const input = globalThis.document.querySelector('#search-input');
+    for (const query of ['C', 'Cla', 'Claude']) {
+      input.value = query;
+      input.dispatchEvent(new globalThis.Event('input'));
+    }
+  });
+
+  await page.reload();
+  assert.equal(await page.locator('#search-input').inputValue(), 'Claude');
+  await waitForSearch(page, 'Claude');
+});
+
+test('rapid edits keep the latest query within the browser history write quota', async (t) => {
+  const page = await openSearch(t, new URL('?q=Pamer', searchUrl));
+  await waitForSearch(page, 'Pamer');
+  await page.evaluate(() => {
+    const history = globalThis.history;
+    const { replaceState } = history;
+    let writes = 0;
+    history.replaceState = function (...args) {
+      if (++writes > 100) {
+        throw new globalThis.DOMException('History write quota exceeded', 'SecurityError');
+      }
+      return replaceState.apply(this, args);
+    };
+
+    const input = globalThis.document.querySelector('#search-input');
+    for (let i = 0; i <= 105; i++) {
+      input.value = `Claude ${i}`;
+      input.dispatchEvent(new globalThis.Event('input'));
+    }
+    input.value = 'Claude';
+    input.dispatchEvent(new globalThis.Event('input'));
+  });
+
+  await waitForSearch(page, 'Claude');
+  assert.equal(page.url(), new URL('?q=Claude', searchUrl).href);
+  assert.ok((await searchState(page)).results.length > 0, 'The latest query should find results');
+});
 
 test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) => {
   const page = await openSearch(t);
