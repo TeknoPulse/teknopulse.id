@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { chromium } from 'playwright-core';
 
@@ -71,6 +72,51 @@ async function searchState(page) {
     results: await page.locator('#search-results a').allTextContents(),
   };
 }
+
+test('Pagefind revalidates stable URLs and caches only hashed files immutably', async () => {
+  const headers = await readFile(new URL('../public/_headers', import.meta.url), 'utf8');
+  const rules = headers
+    .replace(/^#.*\n/gm, '')
+    .trim()
+    .split(/\n\s*\n/);
+  const cacheControl = (path) => {
+    let values = [];
+    for (const rule of rules) {
+      const [pattern, ...directives] = rule.split('\n');
+      const regex = pattern
+        .split('*')
+        .map((part) => part.replace(/[^a-z0-9/_-]/gi, '\\$&'))
+        .join('.*');
+      if (!new RegExp(`^${regex}$`).test(`/pagefind/${path}`)) continue;
+      for (const directive of directives.map((line) => line.trim())) {
+        if (directive === '! Cache-Control') values = [];
+        if (directive.startsWith('Cache-Control: ')) {
+          values.push(directive.slice('Cache-Control: '.length));
+        }
+      }
+    }
+    return values;
+  };
+
+  for (const path of [
+    'pagefind.js',
+    'pagefind-worker.js',
+    'pagefind-component-ui.css',
+    'pagefind-entry.json',
+    'wasm.id.pagefind',
+    'wasm.unknown.pagefind',
+  ]) {
+    assert.deepEqual(cacheControl(path), ['public, max-age=0, must-revalidate'], path);
+  }
+  for (const path of [
+    'pagefind.id_f8fdbfa1a8.pf_meta',
+    'index/id_c317e19.pf_index',
+    'fragment/id_432d2d3.pf_fragment',
+    'filter/id_432d2d3.pf_filter',
+  ]) {
+    assert.deepEqual(cacheControl(path), ['public, max-age=31536000, immutable'], path);
+  }
+});
 
 test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) => {
   const page = await openSearch(t);
