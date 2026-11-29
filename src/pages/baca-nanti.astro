@@ -144,6 +144,7 @@ import Layout from '../layouts/Layout.astro';
   const empty = document.getElementById('saved-empty');
   const status = document.getElementById('saved-status');
   const clearButton = document.getElementById('clear-saved');
+  const removeSelector = '[data-remove-saved]';
 
   let indexRequest: Promise<Map<string, SavedItem>> | undefined;
 
@@ -172,7 +173,7 @@ import Layout from '../layouts/Layout.astro';
       return entities[character] ?? character;
     });
 
-  const render = async (): Promise<void> => {
+  const render = async (removedId?: string | null): Promise<void> => {
     let saved: SavedItem[] = [];
     const hasSavedIds = readLaterIds().length > 0;
     clearButton?.classList.toggle('hidden', !hasSavedIds);
@@ -194,6 +195,12 @@ import Layout from '../layouts/Layout.astro';
         }
       }
     }
+
+    const removedIndex = removedId
+      ? Array.from(list?.querySelectorAll<HTMLButtonElement>(removeSelector) ?? []).findIndex(
+          (button) => button === document.activeElement && button.dataset.removeSaved === removedId
+        )
+      : -1;
 
     if (list) {
       list.innerHTML = saved
@@ -224,10 +231,18 @@ import Layout from '../layouts/Layout.astro';
     if (status) {
       status.textContent = `${saved.length} artikel tersimpan`;
     }
+
+    if (removedIndex !== -1) {
+      const buttons = list?.querySelectorAll<HTMLButtonElement>(removeSelector);
+      const target = buttons?.length
+        ? buttons[Math.min(removedIndex, buttons.length - 1)]
+        : empty?.querySelector<HTMLAnchorElement>('a[href="/posts/"]');
+      target?.focus();
+    }
   };
 
   list?.addEventListener('click', (event) => {
-    const button = (event.target as Element).closest<HTMLButtonElement>('[data-remove-saved]');
+    const button = (event.target as Element).closest<HTMLButtonElement>(removeSelector);
     if (!button) return;
     const id = button.dataset.removeSaved;
     if (id) removeSaved(id);
@@ -239,7 +254,10 @@ import Layout from '../layouts/Layout.astro';
     }
   });
 
-  document.addEventListener('readlater:change', render);
+  document.addEventListener('readlater:change', (event) => {
+    const change = (event as CustomEvent<{ id: string | null; saved: boolean }>).detail;
+    void render(change?.saved === false ? change.id : undefined);
+  });
   window.addEventListener('storage', (event) => {
     if (event.key === READ_LATER_KEY || event.key === null) void render();
   });
