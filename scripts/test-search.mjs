@@ -74,22 +74,49 @@ async function searchState(page) {
   };
 }
 
+function parseHeaderRules(headers) {
+  const rules = [];
+  for (const line of headers.split(/\r?\n/)) {
+    const value = line.trim();
+    if (!value || value.startsWith('#')) continue;
+    if (/^\S/.test(line)) rules.push({ pattern: value, directives: [] });
+    else rules.at(-1)?.directives.push(value);
+  }
+  return rules;
+}
+
+test('header rules do not require blank lines between URL patterns', () => {
+  const headers = [
+    '/pagefind-v1/*',
+    '  Cache-Control: public, max-age=0, must-revalidate',
+    '/pagefind-v1/*.pf_meta',
+    '  ! Cache-Control',
+    '  Cache-Control: public, max-age=31536000, immutable',
+  ].join('\n');
+  assert.deepEqual(parseHeaderRules(headers), [
+    {
+      pattern: '/pagefind-v1/*',
+      directives: ['Cache-Control: public, max-age=0, must-revalidate'],
+    },
+    {
+      pattern: '/pagefind-v1/*.pf_meta',
+      directives: ['! Cache-Control', 'Cache-Control: public, max-age=31536000, immutable'],
+    },
+  ]);
+});
+
 test('Pagefind revalidates stable URLs and caches only hashed files immutably', async () => {
   const headers = await readFile(new URL('../public/_headers', import.meta.url), 'utf8');
-  const rules = headers
-    .replace(/^#.*\n/gm, '')
-    .trim()
-    .split(/\n\s*\n/);
+  const rules = parseHeaderRules(headers);
   const cacheControl = (path) => {
     let values = [];
-    for (const rule of rules) {
-      const [pattern, ...directives] = rule.split('\n');
+    for (const { pattern, directives } of rules) {
       const regex = pattern
         .split('*')
         .map((part) => part.replace(/[^a-z0-9/_-]/gi, '\\$&'))
         .join('.*');
       if (!new RegExp(`^${regex}$`).test(`${bundlePath}/${path}`)) continue;
-      for (const directive of directives.map((line) => line.trim())) {
+      for (const directive of directives) {
         if (directive === '! Cache-Control') values = [];
         if (directive.startsWith('Cache-Control: ')) {
           values.push(directive.slice('Cache-Control: '.length));
