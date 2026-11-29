@@ -27,6 +27,7 @@
     "test:preservation": "node scripts/test-preservation-baseline.mjs",
     "test:consent": "tsx scripts/test-consent.mjs",
     "test:consent:browser": "node --test scripts/test-consent-browser.mjs",
+    "test:consent:footer": "node --test scripts/test-consent-footer.mjs",
     "test:feed": "tsx --test scripts/test-feed.mjs",
     "test:guides": "tsx scripts/test-guides-pipeline.mjs",
     "test:landmarks": "node --test scripts/test-landmarks.mjs",
