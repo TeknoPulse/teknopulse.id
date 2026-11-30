@@ -84,3 +84,12 @@ test('checks literal targets for fragments with mixed percent escapes', (t) => {
     stderr: '',
   });
 });
+
+test('checks the URL-serialized fragment rather than the href attribute text', (t) => {
+  const result = checkFixture(t, `<a href="#café%20x">Link</a><h2 id="café%20x">Target</h2>`);
+  assert.deepEqual(result, {
+    status: 1,
+    stdout: '1 anchor link diperiksa, 1 rusak.\n',
+    stderr: 'BROKEN fixture: #café%20x\n',
+  });
+});

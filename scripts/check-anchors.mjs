@@ -50,7 +50,8 @@ for (const slug of readdirSync(postsDir)) {
   collectAnchorAttributes(parse(readFileSync(file, 'utf8')), ids, fragments);
   for (const fragment of fragments) {
     checked++;
-    if (!ids.has(fragment) && !ids.has(decodeFragment(fragment))) {
+    const serializedFragment = new URL(`#${fragment}`, 'https://x/').hash.slice(1);
+    if (!ids.has(serializedFragment) && !ids.has(decodeFragment(serializedFragment))) {
       broken.push(`${slug}: #${fragment}`);
     }
   }
