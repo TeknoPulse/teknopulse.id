@@ -75,3 +75,12 @@ test('decodes valid percent escapes alongside literal percent signs', (t) => {
     stderr: '',
   });
 });
+
+test('checks literal targets for fragments with mixed percent escapes', (t) => {
+  const result = checkFixture(t, `<a href="#a%20b%">Link</a><h2 id="a%20b%">Target</h2>`);
+  assert.deepEqual(result, {
+    status: 0,
+    stdout: '1 anchor link diperiksa, 0 rusak.\n',
+    stderr: '',
+  });
+});

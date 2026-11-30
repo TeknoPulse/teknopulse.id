@@ -50,7 +50,9 @@ for (const slug of readdirSync(postsDir)) {
   collectAnchorAttributes(parse(readFileSync(file, 'utf8')), ids, fragments);
   for (const fragment of fragments) {
     checked++;
-    if (!ids.has(decodeFragment(fragment))) broken.push(`${slug}: #${fragment}`);
+    if (!ids.has(fragment) && !ids.has(decodeFragment(fragment))) {
+      broken.push(`${slug}: #${fragment}`);
+    }
   }
 }
 
