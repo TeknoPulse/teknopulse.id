@@ -4,10 +4,10 @@
 // ADR 0001. Imported by CookieConsent.astro and privacy-policy.astro.
 //
 // Pure functions (state machine, shouldShow, isEnabled, read) are safe to call
-// in any environment. Browser-effect functions (loadGa4, saveStored) must only
-// be called from client-side <script> contexts.
+// in any environment. Browser-effect functions must only be called from
+// client-side <script> contexts.
 
-const GA4_ID = 'G-79X7QWV977';
+export const GA4_ID = 'G-79X7QWV977';
 
 export interface ConsentState {
   decision: 'granted' | 'denied' | 'deferred';
@@ -132,6 +132,27 @@ export function loadGa4(): void {
   s.dataset.ga4 = GA4_ID;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_ID;
   document.head.appendChild(s);
+
+  window.addEventListener('storage', (event) => {
+    if (
+      event.key === STORAGE_KEY &&
+      event.storageArea === localStorage &&
+      read()?.decision === 'denied'
+    ) {
+      disableGa4();
+    }
+  });
+}
+
+export function disableGa4(): void {
+  const win = window as unknown as Record<string, unknown>;
+  win['ga-disable-' + GA4_ID] = true;
+  if (win['gtag']) {
+    (win['gtag'] as (cmd: string, ...args: unknown[]) => void)('config', GA4_ID, {
+      storage: 'none',
+      send_page_view: false,
+    });
+  }
 }
 
 /**

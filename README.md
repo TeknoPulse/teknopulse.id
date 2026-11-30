@@ -66,6 +66,7 @@ pnpm dev
 - `pnpm preview` - Preview production build
 - `pnpm lint` - Run ESLint and Prettier checks
 - `pnpm lint:fix` - Fix linting issues
+- `pnpm test:mobile-overflow` - Check articles at 390px after a build (requires Node.js 22+ and Chrome/Chromium)
 - `pnpm seo:check` - SEO pre-publish checklist (`seo:check:strict` untuk gate pra-terbit)
 - `pnpm post:new "Title"` - Create a new blog post
 

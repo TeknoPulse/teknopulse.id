@@ -8,7 +8,7 @@ import Layout from '../layouts/Layout.astro';
   showBreadcrumbs={false}
 >
   <main>
-    <header class="border-b-2 border-rule-strong">
+    <header class="page-intro">
       <div class="wrap pt-8 pb-7 sm:pt-12">
         <p class="kicker text-cobalt">Legal <span class="mx-1.5 text-rule">/</span> Privasi</p>
         <div class="mt-2 flex flex-wrap items-end justify-between gap-6">
@@ -176,12 +176,7 @@ import Layout from '../layouts/Layout.astro';
 </Layout>
 
 <script>
-  import { read, next, isEnabled, loadGa4, saveStored } from '../utils/consent';
-
-  // Session-cleanup signal only — do not remove.
-  // GA4_ID is internal to consent.ts for injection; this copy is needed only for
-  // the ga-disable-<ID> property and gtag reconfiguration on opt-out.
-  const GA4_ID = 'G-79X7QWV977';
+  import { read, next, isEnabled, loadGa4, saveStored, disableGa4, GA4_ID } from '../utils/consent';
 
   (() => {
     const toggle = document.getElementById('ga4-toggle');
@@ -214,6 +209,7 @@ import Layout from '../layouts/Layout.astro';
     toggle.addEventListener('click', () => {
       const currentlyEnabled = toggle.getAttribute('aria-checked') === 'true';
       const today = new Date().toISOString().slice(0, 10);
+      const win = window as unknown as Record<string, unknown>;
 
       if (!currentlyEnabled) {
         // Turn ON: grant consent and load GA4 immediately.
@@ -223,8 +219,10 @@ import Layout from '../layouts/Layout.astro';
           return; // storage blocked — leave UI unchanged
         }
         setUI(true);
+        document.getElementById('ga4-reload-notice')?.remove();
         const banner = document.getElementById('cookie-consent');
         if (banner) banner.hidden = true;
+        win['ga-disable-' + GA4_ID] = false;
         loadGa4();
       } else {
         // Turn OFF: deny consent. GA4 cookies require a reload to clear fully.
@@ -252,15 +250,7 @@ import Layout from '../layouts/Layout.astro';
         // Note: httpOnly cookies and cookies set on parent domains cannot be
         // deleted client-side; a full cleanup still requires clearing browser
         // site data manually.
-        // Signal resmi GA4: hit tidak dikirim lagi pada halaman/sesi ini.
-        const win = window as unknown as Record<string, unknown>;
-        win['ga-disable-' + GA4_ID] = true;
-        if (win['gtag']) {
-          (win['gtag'] as (cmd: string, ...args: unknown[]) => void)('config', GA4_ID, {
-            storage: 'none',
-            send_page_view: false,
-          });
-        }
+        disableGa4();
         const cookiesToClear = [
           '_ga',
           '_gid',
