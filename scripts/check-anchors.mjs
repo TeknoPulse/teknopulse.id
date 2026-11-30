@@ -24,7 +24,13 @@ function decodeFragment(fragment) {
   try {
     return decodeURIComponent(fragment);
   } catch {
-    return fragment;
+    return fragment.replace(/(?:%[0-9a-f]{2})+/gi, (escapes) => {
+      try {
+        return decodeURIComponent(escapes);
+      } catch {
+        return escapes;
+      }
+    });
   }
 }
 
@@ -44,7 +50,10 @@ for (const slug of readdirSync(postsDir)) {
   collectAnchorAttributes(parse(readFileSync(file, 'utf8')), ids, fragments);
   for (const fragment of fragments) {
     checked++;
-    if (!ids.has(decodeFragment(fragment))) broken.push(`${slug}: #${fragment}`);
+    const serializedFragment = new URL(`#${fragment}`, 'https://x/').hash.slice(1);
+    if (!ids.has(serializedFragment) && !ids.has(decodeFragment(serializedFragment))) {
+      broken.push(`${slug}: #${fragment}`);
+    }
   }
 }
 
