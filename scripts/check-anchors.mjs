@@ -24,7 +24,13 @@ function decodeFragment(fragment) {
   try {
     return decodeURIComponent(fragment);
   } catch {
-    return fragment;
+    return fragment.replace(/(?:%[0-9a-f]{2})+/gi, (escapes) => {
+      try {
+        return decodeURIComponent(escapes);
+      } catch {
+        return escapes;
+      }
+    });
   }
 }
 

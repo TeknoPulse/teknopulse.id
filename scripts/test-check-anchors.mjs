@@ -63,3 +63,15 @@ test('checks malformed percent escapes as literal fragments without aborting', (
     stderr: 'BROKEN fixture: #missing%\n',
   });
 });
+
+test('decodes valid percent escapes alongside literal percent signs', (t) => {
+  const result = checkFixture(
+    t,
+    `<a href="#caf%C3%A9%20off%">Link</a><h2 id="café off%">Target</h2>`
+  );
+  assert.deepEqual(result, {
+    status: 0,
+    stdout: '1 anchor link diperiksa, 0 rusak.\n',
+    stderr: '',
+  });
+});
