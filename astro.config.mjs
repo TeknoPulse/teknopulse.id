@@ -5,6 +5,7 @@ import react from '@astrojs/react';
 import { fileURLToPath } from 'node:url';
 import { rehypeUniqueH1 } from './src/utils/rehype-unique-h1.js';
 import { rehypeTableWrap } from './src/utils/rehype-table-wrap.js';
+import { rehypeTaskListLabels } from './src/utils/rehype-task-list-labels.js';
 import { createSitemapFilter } from './scripts/sitemap-exclusions.mjs';
 import { createLastmodSerializer } from './scripts/sitemap-lastmod.mjs';
 
@@ -45,7 +46,7 @@ export default defineConfig({
   markdown: {
     // Tepat satu <h1> per halaman artikel (TEKAA-5): H1 pertama di badan
     // Markdown dibuang bila duplikat judul, atau diturunkan ke H2 bila beda.
-    rehypePlugins: [rehypeUniqueH1, rehypeTableWrap],
+    rehypePlugins: [rehypeUniqueH1, rehypeTableWrap, rehypeTaskListLabels],
   },
   build: {
     inlineStylesheets: 'auto',
