@@ -75,7 +75,7 @@
     let pagefind: PagefindModule | null = null;
     const pagefindReady = (async () => {
       try {
-        const url = '/pagefind/pagefind.js';
+        const url = '/pagefind-v1/pagefind.js';
         pagefind = (await import(/* @vite-ignore */ url)) as PagefindModule;
       } catch {
         pagefind = null;
@@ -83,12 +83,17 @@
     })();
 
     let latestRequest = 0;
-    searchInput.addEventListener('input', async (event) => {
+    const runSearch = async (query: string, urlReady?: Promise<void>) => {
       const request = ++latestRequest;
-      const query = (event.target as HTMLInputElement).value.trim();
       loadMoreButton.hidden = true;
       loadMoreButton.onclick = null;
       loadMoreButton.removeAttribute('aria-disabled');
+
+      if (urlReady) {
+        setStatus('Mencari…');
+        await urlReady;
+        if (request !== latestRequest) return;
+      }
 
       if (query.length < 2) {
         searchResults.innerHTML =
@@ -165,19 +170,51 @@
         if (request !== latestRequest) return;
         setStatus('Pencarian gagal dimuat. Coba muat ulang halaman.');
       }
-    });
-  }
-</script>
+    };
 
-<!-- Prefill dari param ?q= — target SearchAction di JSON-LD WebSite
-     (TEKAA-3 P1-9) mendarat sebagai pencarian yang benar-benar jalan. -->
-<script is:inline>
-  window.addEventListener('DOMContentLoaded', () => {
+    // Allow eight immediate writes, then one per 350 ms (under Safari's 100 per 30 s).
+    const urlWriteInterval = 350;
+    let nextUrlWrite = 0;
+    let pendingUrlWrite: Promise<void> | undefined;
+    const syncSearchUrl = (): Promise<void> | undefined => {
+      const query = searchInput.value.trim();
+      const url = new URL(window.location.href);
+      if (url.searchParams.get('q') === (query || null)) return;
+
+      const now = performance.now();
+      const delay = nextUrlWrite - 7 * urlWriteInterval - now;
+      if (delay > 0) {
+        pendingUrlWrite ??= new Promise((resolve) => {
+          window.setTimeout(() => {
+            pendingUrlWrite = undefined;
+            resolve(syncSearchUrl());
+          }, Math.ceil(delay));
+        });
+        return pendingUrlWrite;
+      }
+
+      if (query) {
+        url.searchParams.set('q', query);
+      } else {
+        url.searchParams.delete('q');
+      }
+      nextUrlWrite = Math.max(nextUrlWrite, now) + urlWriteInterval;
+      try {
+        window.history.replaceState(window.history.state, '', url);
+      } catch (error) {
+        if (!(error instanceof DOMException) || error.name !== 'SecurityError') throw error;
+      }
+    };
+
+    searchInput.addEventListener('input', () =>
+      runSearch(searchInput.value.trim(), syncSearchUrl())
+    );
+
+    // Prefill dari param ?q= — target SearchAction di JSON-LD WebSite.
     const q = new URLSearchParams(window.location.search).get('q');
-    const input = document.getElementById('search-input');
-    if (q && input) {
-      input.value = q;
-      input.dispatchEvent(new Event('input'));
+    if (q) {
+      searchInput.value = q;
+      void runSearch(searchInput.value.trim());
     }
-  });
+  }
 </script>
