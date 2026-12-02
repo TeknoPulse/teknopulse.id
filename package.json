@@ -35,6 +35,7 @@
     "test:lead-save": "node --test scripts/test-lead-save.mjs",
     "test:read-later": "node --test scripts/test-read-later.mjs",
     "test:search": "node --test scripts/test-search.mjs",
+    "test:share-copy": "node --test scripts/test-share-copy.mjs",
     "test:skip-link": "node --test scripts/test-skip-link.mjs",
     "test:task-list-labels": "node --test scripts/test-task-list-labels.mjs",
     "test:mobile-overflow": "node scripts/test-article-mobile-overflow.mjs",

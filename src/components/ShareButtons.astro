@@ -62,8 +62,8 @@ const encodedUrl = encodeURIComponent(fullUrl);
   </a>
 
   <button
-    onclick="navigator.clipboard.writeText(this.dataset.url).then(() => { const s = this.querySelector('span'); clearTimeout(this.copyTimeout); s.innerText = 'Tersalin!'; this.copyTimeout = setTimeout(() => s.innerText = 'Salin tautan', 2000); })"
-    data-url={fullUrl}
+    type="button"
+    data-share-copy={fullUrl}
     aria-label="Salin tautan artikel"
     class="kicker inline-flex items-center gap-1.5 text-ink-soft transition-colors hover:text-cobalt"
   >
@@ -78,3 +78,30 @@ const encodedUrl = encodeURIComponent(fullUrl);
     <span aria-live="polite">Salin tautan</span>
   </button>
 </div>
+
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-share-copy]')) {
+    const url = button.dataset.shareCopy;
+    const status = button.querySelector('[aria-live]');
+    if (!url || !status) continue;
+
+    const idleLabel = status.textContent;
+    let resetTimeout: number;
+
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch {
+        window.clearTimeout(resetTimeout);
+        status.textContent = 'Gagal menyalin';
+        return;
+      }
+
+      window.clearTimeout(resetTimeout);
+      status.textContent = 'Tersalin!';
+      resetTimeout = window.setTimeout(() => {
+        status.textContent = idleLabel;
+      }, 2000);
+    });
+  }
+</script>
