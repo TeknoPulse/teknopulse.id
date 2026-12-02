@@ -43,8 +43,21 @@ const {
 
 // Judul yang sudah memuat nama situs (mis. judul homepage di site.homeTitle)
 // tidak diberi sufiks lagi — dulu menghasilkan "AI - TeknoPulse - TeknoPulse".
+//
+// Sufiks brand hanya ditempel kalau hasil akhirnya masih muat di SERP (±60
+// karakter). Judul artikel panjang + " - TeknoPulse" membuat Google memotong
+// ekor judul, sehingga kata kunci di belakang judul hilang dari hasil
+// pencarian. Tanpa sufiks, judul utuh tetap tampil dan brand tetap terbaca
+// dari domain.
+const BRAND_SUFFIX = ` - ${site.name}`;
+const SERP_TITLE_MAX = 60;
+const titleWithBrand = `${title}${BRAND_SUFFIX}`;
 const fullTitle =
-  title === site.name || title.includes(site.name) ? title : `${title} - ${site.name}`;
+  title === site.name || title.includes(site.name)
+    ? title
+    : titleWithBrand.length <= SERP_TITLE_MAX
+      ? titleWithBrand
+      : title;
 const canonicalUrl = canonical || new URL(Astro.url.pathname, site.url).href;
 
 let ogImage;

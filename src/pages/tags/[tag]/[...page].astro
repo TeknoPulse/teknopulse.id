@@ -42,9 +42,12 @@ const tagName = tagLabel ?? tag.replace(/-/g, ' ').replace(/\b\w/g, (l) => l.toU
 const isPaginated = page.currentPage > 1;
 const isThin = isThinTag(tagCount);
 const title = isPaginated ? `${tagName} — Halaman ${page.currentPage}` : tagName;
-const description = `Kumpulan artikel TeknoPulse dengan topik "${tagName}"${
-  isPaginated ? `, halaman ${page.currentPage}` : ''
-}.`;
+// Deskripsi arsip topik menyebut jumlah artikel + konteks situs, bukan cuma
+// mengulang nama tag: sebelumnya hanya ~50 karakter sehingga Google hampir
+// selalu menimpanya dengan cuplikan buatan sendiri.
+const description = isPaginated
+  ? `Halaman ${page.currentPage} dari arsip topik "${tagName}" di TeknoPulse — berita teknologi, AI, dan gadget untuk pembaca Indonesia.`
+  : `${tagCount} artikel bertopik "${tagName}" di TeknoPulse: berita teknologi, AI, gadget, dan panduan praktis untuk pembaca Indonesia.`;
 const robots = isPaginated || isThin ? 'noindex, follow' : 'index, follow';
 const startIndex = (page.currentPage - 1) * page.size;
 ---
