@@ -60,6 +60,7 @@ const sizes =
       >
       <span aria-hidden="true">·</span><span>{minutes} menit baca</span>
     </div>
+    {variant === 'lead' && <ReadLaterButton id={post.slug} title={post.data.title} />}
     {
       variant === 'card' && (
         <div class="magazine-card__actions">

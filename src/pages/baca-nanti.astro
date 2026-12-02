@@ -144,6 +144,7 @@ import Layout from '../layouts/Layout.astro';
   const empty = document.getElementById('saved-empty');
   const status = document.getElementById('saved-status');
   const clearButton = document.getElementById('clear-saved');
+  const archiveLink = empty?.querySelector<HTMLAnchorElement>('a[href="/posts/"]');
   const removeSelector = '[data-remove-saved]';
 
   let indexRequest: Promise<Map<string, SavedItem>> | undefined;
@@ -236,7 +237,7 @@ import Layout from '../layouts/Layout.astro';
       const buttons = list?.querySelectorAll<HTMLButtonElement>(removeSelector);
       const target = buttons?.length
         ? buttons[Math.min(removedIndex, buttons.length - 1)]
-        : empty?.querySelector<HTMLAnchorElement>('a[href="/posts/"]');
+        : archiveLink;
       target?.focus();
     }
   };
@@ -249,9 +250,11 @@ import Layout from '../layouts/Layout.astro';
   });
 
   clearButton?.addEventListener('click', () => {
-    if (window.confirm('Hapus semua artikel dari daftar Baca nanti?')) {
-      clearSaved();
-    }
+    if (!window.confirm('Hapus semua artikel dari daftar Baca nanti?')) return;
+    const hadFocus = document.activeElement === clearButton;
+    // With no saved IDs left, render() shows the empty state before clearSaved() returns.
+    clearSaved();
+    if (hadFocus) archiveLink?.focus();
   });
 
   document.addEventListener('readlater:change', (event) => {

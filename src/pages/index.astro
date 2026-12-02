@@ -13,7 +13,7 @@ const posts = (await getCollection('posts'))
 const [lead, ...rest] = posts;
 if (!lead) throw new Error('Tidak ada artikel terbit di src/content/posts.');
 const featured = rest.slice(0, 2);
-const recent = posts.slice(0, 12);
+const recent = rest.slice(0, 12);
 const picks = rest.slice(8, 12);
 const categories = getAllCategories().map((category) => ({
   ...category,
@@ -186,7 +186,7 @@ const topics = ['AI', 'Software', 'Developer'];
                             width={480}
                             height={270}
                             widths={[400, 480, 740]}
-                            sizes="(min-width: 1024px) 30vw, 90vw"
+                            sizes="(min-width: 1024px) calc((min(100vw, 1240px) - 4rem - 72px) / 3), (min-width: 640px) calc(100vw - 4rem), calc(100vw - 2.5rem)"
                             loading="lazy"
                           />
                         </a>

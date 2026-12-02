@@ -64,7 +64,7 @@ function paintButton(button: HTMLButtonElement, saved: boolean): void {
   button.setAttribute('aria-pressed', String(saved));
   button.setAttribute(
     'aria-label',
-    saved ? `Hapus ${title} dari Baca nanti` : `Simpan ${title} ke Baca nanti`
+    saved ? `Tersimpan. Hapus ${title} dari Baca nanti` : `Simpan ${title} ke Baca nanti`
   );
   const label = button.querySelector<HTMLElement>('[data-readlater-label]');
   if (label) label.textContent = saved ? 'Tersimpan' : 'Baca nanti';
