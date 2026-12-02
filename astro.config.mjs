@@ -43,6 +43,20 @@ export default defineConfig({
     react(),
   ],
   markdown: {
+    shikiConfig: {
+      transformers: [
+        {
+          name: 'github-dark-comment-contrast',
+          tokens(lines) {
+            for (const line of lines) {
+              for (const token of line) {
+                if (token.color === '#6A737D') token.color = '#8B949E';
+              }
+            }
+          },
+        },
+      ],
+    },
     // Tepat satu <h1> per halaman artikel (TEKAA-5): H1 pertama di badan
     // Markdown dibuang bila duplikat judul, atau diturunkan ke H2 bila beda.
     rehypePlugins: [rehypeUniqueH1, rehypeTableWrap],
