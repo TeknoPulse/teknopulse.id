@@ -217,6 +217,17 @@
   font-size: 11px;
   line-height: 1.6;
 }
+.magazine-card--lead .readlater-toggle {
+  margin-top: 14px;
+  min-height: 44px;
+  border-color: var(--paper-light);
+  background: var(--ink);
+  color: var(--paper-light);
+}
+.magazine-card--lead .readlater-toggle:is(:hover, .is-saved) {
+  border-color: var(--paper-light);
+  background: var(--cobalt);
+}
 .magazine-card--card .magazine-card__image {
   aspect-ratio: 16 / 10;
 }
