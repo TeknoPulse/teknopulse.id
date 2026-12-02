@@ -13,7 +13,10 @@ const encodedTitle = encodeURIComponent(title);
 const encodedUrl = encodeURIComponent(fullUrl);
 ---
 
-<div class="mt-9 flex flex-wrap items-center gap-x-5 gap-y-3 border-y border-rule py-4">
+<div
+  data-share-buttons
+  class="mt-9 flex flex-wrap items-center gap-x-5 gap-y-3 border-y border-rule py-4"
+>
   <span class="kicker text-ink-muted">Bagikan</span>
 
   <a
@@ -63,7 +66,7 @@ const encodedUrl = encodeURIComponent(fullUrl);
 
   <button
     type="button"
-    data-share-copy={fullUrl}
+    data-share-copy
     aria-label="Salin tautan artikel"
     class="kicker inline-flex items-center gap-1.5 text-ink-soft transition-colors hover:text-cobalt"
   >
@@ -77,27 +80,43 @@ const encodedUrl = encodeURIComponent(fullUrl);
     </svg>
     <span aria-live="polite">Salin tautan</span>
   </button>
+
+  <label hidden data-share-fallback class="w-full max-w-lg">
+    <span class="kicker block text-ink-muted">Tautan artikel · salin manual</span>
+    <input
+      type="text"
+      readonly
+      value={fullUrl}
+      class="mt-2 w-full border border-rule bg-transparent px-3 py-2 text-base text-ink focus:border-cobalt focus:outline-none focus:ring-1 focus:ring-cobalt"
+    />
+  </label>
 </div>
 
 <script>
-  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-share-copy]')) {
-    const url = button.dataset.shareCopy;
-    const status = button.querySelector('[aria-live]');
-    if (!url || !status) continue;
+  for (const share of document.querySelectorAll('[data-share-buttons]')) {
+    const button = share.querySelector<HTMLButtonElement>('[data-share-copy]');
+    const status = button?.querySelector('[aria-live]');
+    const fallback = share.querySelector<HTMLLabelElement>('[data-share-fallback]');
+    const input = fallback?.querySelector('input');
+    if (!button || !status || !fallback || !input) continue;
 
     const idleLabel = status.textContent;
     let resetTimeout: number;
 
     button.addEventListener('click', async () => {
       try {
-        await navigator.clipboard.writeText(url);
+        await navigator.clipboard.writeText(input.value);
       } catch {
         window.clearTimeout(resetTimeout);
         status.textContent = 'Gagal menyalin';
+        fallback.hidden = false;
+        input.focus();
+        input.select();
         return;
       }
 
       window.clearTimeout(resetTimeout);
+      fallback.hidden = true;
       status.textContent = 'Tersalin!';
       resetTimeout = window.setTimeout(() => {
         status.textContent = idleLabel;

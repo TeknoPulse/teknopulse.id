@@ -16,6 +16,7 @@ for (const [scenario, message] of [
     const page = await browser.newPage({
       permissions: ['clipboard-read', 'clipboard-write'],
       reducedMotion: 'reduce',
+      viewport: { width: 390, height: 844 },
     });
     page.setDefaultTimeout(5_000);
     await page.addInitScript((missingClipboard) => {
@@ -39,7 +40,11 @@ for (const [scenario, message] of [
     assert.equal((await page.goto(articleUrl))?.status(), 200);
     const button = page.getByRole('button', { name: 'Salin tautan artikel', exact: true });
     const status = button.locator('[aria-live="polite"]');
+    const manualCopy = page.getByLabel('Tautan artikel · salin manual');
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+    assert.ok(canonical);
     assert.equal(await status.textContent(), 'Salin tautan');
+    assert.equal(await manualCopy.isVisible(), false);
     const pageError = page.waitForEvent('pageerror');
     await button.click();
     await Promise.race([button.getByText(message, { exact: true }).waitFor(), pageError]);
@@ -49,10 +54,27 @@ for (const [scenario, message] of [
     );
 
     if (scenario === 'granted') {
-      const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
-      assert.ok(canonical);
       assert.equal(await page.evaluate(() => globalThis.navigator.clipboard.readText()), canonical);
+      assert.equal(await manualCopy.isVisible(), false);
       await button.getByText('Salin tautan', { exact: true }).waitFor();
+    } else {
+      assert.ok(await manualCopy.isVisible(), 'Expected a visible manual-copy field');
+      assert.equal(await manualCopy.inputValue(), canonical);
+      assert.deepEqual(
+        await manualCopy.evaluate((input) => ({
+          focused: input === input.ownerDocument.activeElement,
+          readOnly: input.readOnly,
+          start: input.selectionStart,
+          end: input.selectionEnd,
+        })),
+        { focused: true, readOnly: true, start: 0, end: canonical.length }
+      );
+      const { scrollWidth, clientWidth } = await page.locator('html').evaluate((element) => ({
+        scrollWidth: element.scrollWidth,
+        clientWidth: element.clientWidth,
+      }));
+      assert.equal(scrollWidth, clientWidth, 'The fallback must not overflow at 390px');
+      assert.deepEqual(errors, []);
     }
   });
 }
