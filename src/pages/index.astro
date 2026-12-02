@@ -13,7 +13,7 @@ const posts = (await getCollection('posts'))
 const [lead, ...rest] = posts;
 if (!lead) throw new Error('Tidak ada artikel terbit di src/content/posts.');
 const featured = rest.slice(0, 2);
-const recent = posts.slice(0, 12);
+const recent = rest.slice(0, 12);
 const picks = rest.slice(8, 12);
 const categories = getAllCategories().map((category) => ({
   ...category,
