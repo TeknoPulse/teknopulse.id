@@ -36,6 +36,7 @@
     "test:read-later": "node --test scripts/test-read-later.mjs",
     "test:search": "node --test scripts/test-search.mjs",
     "test:skip-link": "node --test scripts/test-skip-link.mjs",
+    "test:table-region-names": "node --test scripts/test-table-region-names.mjs",
     "test:task-list-labels": "node --test scripts/test-task-list-labels.mjs",
     "test:mobile-overflow": "node scripts/test-article-mobile-overflow.mjs",
     "check:anchors": "node scripts/check-anchors.mjs",
