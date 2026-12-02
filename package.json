@@ -32,6 +32,7 @@
     "test:guides": "tsx scripts/test-guides-pipeline.mjs",
     "test:landmarks": "node --test scripts/test-landmarks.mjs",
     "test:lead-save": "node --test scripts/test-lead-save.mjs",
+    "test:read-later": "node --test scripts/test-read-later.mjs",
     "test:search": "node --test scripts/test-search.mjs",
     "test:skip-link": "node --test scripts/test-skip-link.mjs",
     "test:mobile-overflow": "node scripts/test-article-mobile-overflow.mjs",
