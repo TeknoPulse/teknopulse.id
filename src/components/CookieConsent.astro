@@ -20,10 +20,10 @@
   hidden
   role="region"
   aria-label="Persetujuan cookie analitik"
-  class="fixed inset-x-0 bottom-0 z-50 p-4"
+  class="pointer-events-none fixed inset-x-0 bottom-0 z-50 p-4"
 >
   <div
-    class="relative mx-auto max-w-3xl rounded-xl border border-gray-200 bg-white p-4 shadow-lg dark:border-gray-700 dark:bg-gray-900"
+    class="pointer-events-auto relative mx-auto max-w-3xl rounded-xl border border-gray-200 bg-white p-4 shadow-lg dark:border-gray-700 dark:bg-gray-900"
   >
     <!-- Close button [×] — de-emphasized, top-right -->
     <button
@@ -102,6 +102,14 @@
 
     if (shouldShow(stored, getTodayString())) {
       banner.hidden = false;
+      // Footer menambah ruang setinggi banner agar tautan terakhirnya tidak tertutup.
+      // offsetHeight jadi 0 begitu banner disembunyikan dari mana pun.
+      new ResizeObserver(() => {
+        document.documentElement.style.setProperty(
+          '--consent-banner-height',
+          `${banner.offsetHeight}px`
+        );
+      }).observe(banner);
     }
 
     // "Setuju" → grant, load GA4, never show again.
