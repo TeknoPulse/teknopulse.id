@@ -12,6 +12,7 @@
 
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-train=no, use=reference
 
 # AI-training crawlers — blocked. Search/grounding crawlers (Googlebot,
 # OAI-SearchBot, PerplexityBot) are deliberately NOT listed, so AI answers can
