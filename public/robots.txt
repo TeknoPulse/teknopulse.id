@@ -1,18 +1,31 @@
 # TeknoPulse — https://teknopulse.id
 #
-# AI-crawler policy is MANAGED by Cloudflare AI Audit (Content-Signal:
-# search=yes, ai-train=no, use=reference). Cloudflare prepends a managed
-# robots.txt block at serve time that Disallows known AI-training crawlers
-# (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Bytespider,
-# meta-externalagent, Amazonbot). We intentionally do NOT re-allow those bots
-# here — that would contradict the policy, and by first-match precedence the
-# managed block wins regardless.
-#
+# AI-crawler policy (Content-Signal: search=yes, ai-train=no, use=reference).
 # Stance (founder decision 2026-07-04): allow AI search/grounding, block AI
 # training. Diverges from benihkode.web.id, which welcomes all AI crawlers.
+#
+# Enforcement note: this file used to rely on a Cloudflare AI Audit managed
+# block being prepended at serve time. On 2026-12-02 that block was absent from
+# the served response (verified by requesting /robots.txt with GPTBot's
+# user-agent), so the rules are declared here instead. Duplicates are harmless
+# if the managed block ever returns.
 
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-train=no, use=reference
+
+# AI-training crawlers — blocked. Search/grounding crawlers (Googlebot,
+# OAI-SearchBot, PerplexityBot) are deliberately NOT listed, so AI answers can
+# still cite TeknoPulse while model training cannot ingest it.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Amazonbot
+Disallow: /
 
 Sitemap: https://teknopulse.id/sitemap-index.xml
 Sitemap: https://teknopulse.id/news-sitemap.xml
