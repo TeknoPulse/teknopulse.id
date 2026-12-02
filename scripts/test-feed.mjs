@@ -61,3 +61,20 @@ test('image fields contain absolute URLs and the first cover is served by previe
   assert.match(cover.headers.get('content-type') ?? '', /^image\//);
   await cover.body.cancel();
 });
+
+test('RSS items use Dublin Core creators instead of email-only author elements', async () => {
+  const response = await fetch(new URL('/rss.xml', preview));
+  assert.ok(response.ok, `GET /rss.xml returned ${response.status}`);
+  const rss = await response.text();
+  const entries = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/g)];
+  assert.ok(entries.length > 0, 'Expected published posts in RSS');
+
+  const authorCount = entries.filter(([, entry]) => /<author\b/.test(entry)).length;
+  assert.equal(authorCount, 0, `${authorCount} RSS items use email-only <author> elements`);
+
+  assert.match(rss, /xmlns:dc="http:\/\/purl\.org\/dc\/elements\/1\.1\/"/);
+  const creatorCount = entries.filter(([, entry]) =>
+    /<dc:creator>\s*[^<\s][^<]*<\/dc:creator>/.test(entry)
+  ).length;
+  assert.equal(creatorCount, entries.length, 'Expected a non-empty creator for each RSS item');
+});

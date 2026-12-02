@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { chromium } from 'playwright-core';
 
 const searchUrl = new URL('/search/', process.env.SEARCH_BASE_URL ?? 'http://127.0.0.1:4321');
-const fragment = '**/pagefind/fragment/*.pf_fragment';
+const bundlePath = '/pagefind-v1';
+const fragment = `**${bundlePath}/fragment/*.pf_fragment`;
 const oldQuery = 'xuanjie';
 const latestQuery = 'XPeng';
 const emptyStatus = 'Ketik minimal dua huruf untuk mulai mencari.';
@@ -72,12 +74,133 @@ async function searchState(page) {
   };
 }
 
+function parseHeaderRules(headers) {
+  const rules = [];
+  for (const line of headers.split(/\r?\n/)) {
+    const value = line.trim();
+    if (!value || value.startsWith('#')) continue;
+    if (/^\S/.test(line)) rules.push({ pattern: value, directives: [] });
+    else rules.at(-1)?.directives.push(value);
+  }
+  return rules;
+}
+
+test('header rules do not require blank lines between URL patterns', () => {
+  const headers = [
+    '/pagefind-v1/*',
+    '  Cache-Control: public, max-age=0, must-revalidate',
+    '/pagefind-v1/*.pf_meta',
+    '  ! Cache-Control',
+    '  Cache-Control: public, max-age=31536000, immutable',
+  ].join('\n');
+  assert.deepEqual(parseHeaderRules(headers), [
+    {
+      pattern: '/pagefind-v1/*',
+      directives: ['Cache-Control: public, max-age=0, must-revalidate'],
+    },
+    {
+      pattern: '/pagefind-v1/*.pf_meta',
+      directives: ['! Cache-Control', 'Cache-Control: public, max-age=31536000, immutable'],
+    },
+  ]);
+});
+
+test('Pagefind revalidates stable URLs and caches only hashed files immutably', async () => {
+  const headers = await readFile(new URL('../public/_headers', import.meta.url), 'utf8');
+  const rules = parseHeaderRules(headers);
+  const cacheControl = (path) => {
+    let values = [];
+    for (const { pattern, directives } of rules) {
+      const regex = pattern
+        .split('*')
+        .map((part) => part.replace(/[^a-z0-9/_-]/gi, '\\$&'))
+        .join('.*');
+      if (!new RegExp(`^${regex}$`).test(`${bundlePath}/${path}`)) continue;
+      for (const directive of directives) {
+        if (directive === '! Cache-Control') values = [];
+        if (directive.startsWith('Cache-Control: ')) {
+          values.push(directive.slice('Cache-Control: '.length));
+        }
+      }
+    }
+    return values;
+  };
+
+  for (const path of [
+    'pagefind.js',
+    'pagefind-worker.js',
+    'pagefind-component-ui.css',
+    'pagefind-entry.json',
+    'wasm.id.pagefind',
+    'wasm.unknown.pagefind',
+  ]) {
+    assert.deepEqual(cacheControl(path), ['public, max-age=0, must-revalidate'], path);
+  }
+  for (const path of [
+    'pagefind.id_f8fdbfa1a8.pf_meta',
+    'index/id_c317e19.pf_index',
+    'fragment/id_432d2d3.pf_fragment',
+    'filter/id_432d2d3.pf_filter',
+  ]) {
+    assert.deepEqual(cacheControl(path), ['public, max-age=31536000, immutable'], path);
+  }
+});
+
+test('the legacy Pagefind bundle URLs are no longer served', async (t) => {
+  const page = await openSearch(t);
+  for (const path of ['/pagefind/pagefind.js', '/pagefind/pagefind-entry.json']) {
+    const response = await page.request.get(new URL(path, searchUrl).href);
+    assert.equal(response.status(), 404, path);
+  }
+});
+
 async function waitForSearch(page, query) {
   await page.waitForFunction((query) => {
     const status = globalThis.document.querySelector('#search-status')?.textContent;
     return status?.endsWith(`hasil untuk “${query}”.`);
   }, query);
 }
+
+test('prefilled search results render as padded block links with dividers', async (t) => {
+  const query = 'Claude';
+  const page = await openSearch(t, new URL(`?q=${query}`, searchUrl));
+  await waitForSearch(page, query);
+
+  const rows = page.locator('#search-results > a');
+  const { display, paddingTop, paddingBottom } = await rows.first().evaluate((row) => {
+    const style = globalThis.getComputedStyle(row);
+    return {
+      display: style.display,
+      paddingTop: style.paddingTop,
+      paddingBottom: style.paddingBottom,
+    };
+  });
+  assert.equal(display, 'block');
+  assert.ok(Number.parseFloat(paddingTop) > 0);
+  assert.ok(Number.parseFloat(paddingBottom) > 0);
+  assert.equal(
+    await rows.nth(1).evaluate((row) => globalThis.getComputedStyle(row).borderTopWidth),
+    '1px'
+  );
+});
+
+test('matched words use white text on a cobalt highlight', async (t) => {
+  const query = 'Claude';
+  const page = await openSearch(t, new URL(`?q=${query}`, searchUrl));
+  await waitForSearch(page, query);
+
+  const colors = await page
+    .locator('#search-results mark')
+    .first()
+    .evaluate((mark) => {
+      const { color, backgroundColor } = globalThis.getComputedStyle(mark);
+      return { color, backgroundColor };
+    });
+  assert.deepEqual(colors, {
+    color: 'rgb(255, 255, 255)',
+    backgroundColor: 'rgb(0, 111, 166)',
+  });
+});
 
 test('editing a prefilled search preserves the query and results on reload', async (t) => {
   const url = new URL('?q=Pamer&utm_source=test#search', searchUrl);
@@ -184,6 +307,20 @@ test('typing a query displays Pagefind results', { timeout: 25_000 }, async (t) 
   assert.ok(results.length > 0, 'The query should return real results');
 });
 
+for (const query of ['melesat', 'berharga', 'menembus']) {
+  test(`a first search for “${query}” finds Indonesian results`, async (t) => {
+    const page = await openSearch(t);
+    await page.locator('#search-input').fill(query);
+    await page.evaluate(() => globalThis.searchComplete);
+
+    const { status, results } = await searchState(page);
+    assert.ok(results.length > 0, status);
+    if (query === 'melesat') {
+      assert.ok(results.some((result) => result.includes(articleTitle)));
+    }
+  });
+}
+
 for (const [part, query] of [
   ['headline', 'Pamer'],
   ['description', 'kekang'],
@@ -262,12 +399,12 @@ test(
 
     assert.equal(await status.textContent(), `${total} hasil untuk “AI”.`);
     assert.equal(await more.isVisible(), false);
-    const rankedUrls = await page.evaluate(async () => {
-      const pagefind = await import('/pagefind/pagefind.js');
+    const rankedUrls = await page.evaluate(async (url) => {
+      const pagefind = await import(url);
       const { results } = await pagefind.search('AI');
       const data = await Promise.all(results.map((result) => result.data()));
       return data.map(({ url }) => url);
-    });
+    }, `${bundlePath}/pagefind.js`);
     assert.deepEqual(
       await links.evaluateAll((rows) => rows.map((row) => row.getAttribute('href'))),
       rankedUrls

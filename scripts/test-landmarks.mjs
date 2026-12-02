@@ -18,13 +18,14 @@ const paths = [
 test('listing page landmarks', async (t) => {
   const browser = await chromium.launch();
   t.after(() => browser.close());
-  const page = await browser.newPage();
+  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
 
   for (const path of paths) {
     await t.test(path, { timeout: 15_000 }, async () => {
       const response = await page.goto(new URL(path, baseUrl).href);
       assert.equal(response?.status(), 200);
-      assert.equal(await page.getByRole('banner').count(), 1, 'Expected one banner landmark');
+      const banner = page.getByRole('banner');
+      assert.equal(await banner.count(), 1, 'Expected one banner landmark');
       const main = page.getByRole('main');
       assert.equal(await main.count(), 1, 'Expected one main landmark');
       assert.equal(
@@ -32,6 +33,30 @@ test('listing page landmarks', async (t) => {
         1,
         'Expected the page heading inside main'
       );
+      assert.equal(
+        await banner.getByRole('link', { name: 'RSS Feed', exact: true }).count(),
+        1,
+        'Expected the desktop masthead RSS link inside the banner'
+      );
+      assert.equal(
+        await banner.getByRole('link', { name: 'TeknoPulse — beranda', exact: true }).count(),
+        1,
+        'Expected the desktop masthead brand inside the banner'
+      );
+      if (path === '/') {
+        const leadHref = await main
+          .getByRole('heading', { level: 1 })
+          .getByRole('link')
+          .getAttribute('href');
+        const latest = main.locator('#recent-index');
+        const latestHrefs = await latest
+          .getByRole('heading', { level: 3 })
+          .getByRole('link')
+          .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
+        assert.ok(leadHref);
+        assert.ok(latestHrefs.length > 0);
+        assert.ok(!latestHrefs.includes(leadHref), 'Artikel terbaru should not repeat the lead');
+      }
     });
   }
 });

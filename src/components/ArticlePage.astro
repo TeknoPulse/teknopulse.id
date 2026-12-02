@@ -95,13 +95,7 @@ const heroCover = post.data.coverImage
             <span class="hidden text-ink-soft sm:inline">{post.data.title}</span>
           </nav>
 
-          <p class="kicker mt-7 text-cobalt">
-            {category}
-            <span class="mx-2 text-rule">/</span>
-            <time datetime={post.data.publishedAt.toISOString()}>
-              {formatDate(post.data.publishedAt)}
-            </time>
-          </p>
+          <p class="kicker mt-7 text-cobalt">{category}</p>
 
           <h1
             data-pagefind-body
@@ -253,14 +247,6 @@ const heroCover = post.data.coverImage
                           post.data.author
                         )
                       }
-                    </dd>
-                  </div>
-                  <div class="flex items-baseline justify-between gap-4 py-3">
-                    <dt class="kicker text-ink-muted">Terbit</dt>
-                    <dd class="text-right text-ink">
-                      <time datetime={post.data.publishedAt.toISOString()}>
-                        {formatDate(post.data.publishedAt)}
-                      </time>
                     </dd>
                   </div>
                   {
