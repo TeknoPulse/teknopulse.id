@@ -13,6 +13,7 @@
 //      /category/<slug>/n/. Halaman ini hanya mengulang kartu halaman 1.
 //   2. Tag dengan artikel ≤ THIN_TAG_MAX_POSTS (halaman tipis).
 //   3. Kategori tanpa artikel.
+//   4. Halaman utilitas yang selalu `noindex` — /search/ dan /404.
 //
 // Setiap aturan di sini WAJIB punya pasangan `noindex` di route-nya;
 // keduanya memakai helper yang sama supaya tidak bisa berbeda lagi.
@@ -90,6 +91,8 @@ export function createSitemapFilter({ site, postsDir }) {
     // 3. Kategori kosong.
     const categoryMatch = pathname.match(/^\/category\/([^/]+)\/$/);
     if (categoryMatch && emptyCategories.has(decodeURIComponent(categoryMatch[1]))) return false;
+    // 4. Halaman utilitas — selalu `noindex`, jadi tidak boleh ada di sitemap.
+    if (pathname === '/search/' || pathname === '/404' || pathname === '/404/') return false;
     return true;
   };
 }

@@ -23,6 +23,7 @@
     "covers:apply": "node scripts/covers.mjs apply",
     "covers:verify": "node scripts/covers.mjs verify",
     "covers:publish": "node scripts/covers.mjs publish",
+    "indexnow": "node scripts/indexnow.mjs",
     "post:new": "node scripts/new-post.js",
     "test:preservation": "node scripts/test-preservation-baseline.mjs",
     "test:baca-nanti-focus": "node --test scripts/test-baca-nanti-focus.mjs",
