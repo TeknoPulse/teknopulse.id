@@ -58,24 +58,28 @@ export function thinTagSlugs(postsDir) {
   );
 }
 
+/** Slug rubrik terdaftar, dibaca dari src/utils/categories.ts. */
+export function categorySlugs(categoriesFile) {
+  if (!categoriesFile) return new Set();
+  const raw = readFileSync(categoriesFile, 'utf8');
+  return new Set([...raw.matchAll(/^\s*slug:\s*'([^']+)'/gm)].map((m) => m[1]));
+}
+
 /** Kategori tanpa artikel terbit → halaman `noindex`. */
-export function emptyCategorySlugs(postsDir) {
+export function emptyCategorySlugs(postsDir, categoriesFile) {
   const used = new Set(
     readPublishedPosts(postsDir)
       .map((post) => post.category)
       .filter(Boolean)
   );
-  return new Set(
-    ['ai', 'developer', 'software', 'automation', 'experiments', 'insights'].filter(
-      (slug) => !used.has(slug)
-    )
-  );
+  return new Set([...categorySlugs(categoriesFile)].filter((slug) => !used.has(slug)));
 }
 
 /** Buat predicate `filter` untuk integrasi @astrojs/sitemap. */
-export function createSitemapFilter({ site, postsDir }) {
+export function createSitemapFilter({ site, postsDir, categoriesFile }) {
   const thin = thinTagSlugs(postsDir);
-  const emptyCategories = emptyCategorySlugs(postsDir);
+  const emptyCategories = emptyCategorySlugs(postsDir, categoriesFile);
+  const categorySet = categorySlugs(categoriesFile);
   return (page) => {
     let pathname;
     try {
@@ -83,11 +87,19 @@ export function createSitemapFilter({ site, postsDir }) {
     } catch {
       return true;
     }
-    // 1. Paginasi ≥2 — /posts/n/, /tags/<slug>/n/, /category/<slug>/n/.
-    if (/^\/(?:posts|tags\/[^/]+|category\/[^/]+)\/\d+\/$/.test(pathname)) return false;
+    // 1. Paginasi ≥2 untuk halaman topik — /tags/<slug>/n/, /category/<slug>/n/.
+    //    /posts/n/ sengaja TIDAK dikecualikan: arsip kanonik indexable supaya
+    //    setiap artikel punya jalur tautan dari halaman yang masuk indeks.
+    if (/^\/(?:tags\/[^/]+|category\/[^/]+)\/\d+\/$/.test(pathname)) return false;
     // 2. Halaman tag tipis (halaman 1).
     const tagMatch = pathname.match(/^\/tags\/([^/]+)\/$/);
-    if (tagMatch && thin.has(decodeURIComponent(tagMatch[1]))) return false;
+    if (tagMatch) {
+      const tagSlug = decodeURIComponent(tagMatch[1]);
+      if (thin.has(tagSlug)) return false;
+      // 2b. Tag yang slug-nya sama dengan rubrik: halaman rubrik yang kanonik,
+      //     halaman tag duplikat (canonical ke rubrik, noindex).
+      if (categorySet.has(tagSlug)) return false;
+    }
     // 3. Kategori kosong.
     const categoryMatch = pathname.match(/^\/category\/([^/]+)\/$/);
     if (categoryMatch && emptyCategories.has(decodeURIComponent(categoryMatch[1]))) return false;
