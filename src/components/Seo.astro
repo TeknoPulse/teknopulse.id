@@ -68,9 +68,11 @@ const clampMetaDescription = (text, max = 158) => {
     .replace(/\s+/g, ' ')
     .trim();
   if (clean.length <= max) return clean;
-  const cut = clean.slice(0, max + 1);
+  // Sisakan satu karakter untuk elipsis supaya hasil akhir tetap ≤ max
+  // (sebelumnya batas diambil max + 1 sehingga hasilnya bisa 159 karakter).
+  const cut = clean.slice(0, max);
   const lastSpace = cut.lastIndexOf(' ');
-  const head = cut.slice(0, lastSpace > max * 0.6 ? lastSpace : max);
+  const head = cut.slice(0, lastSpace > max * 0.6 ? lastSpace : max - 1);
   return `${head.replace(/[,;:.\s]+$/, '')}…`;
 };
 const metaDescription = clampMetaDescription(description);
