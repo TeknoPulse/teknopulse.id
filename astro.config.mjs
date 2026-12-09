@@ -33,6 +33,7 @@ export default defineConfig({
       filter: createSitemapFilter({
         site: 'https://teknopulse.id',
         postsDir: fileURLToPath(new URL('./src/content/posts', import.meta.url)),
+        categoriesFile: fileURLToPath(new URL('./src/utils/categories.ts', import.meta.url)),
       }),
       // lastmod per-URL dari frontmatter (TEKAA-201 P2): hanya untuk halaman
       // yang punya tanggal sumber yang akurat (posts, kategori, tags, home).

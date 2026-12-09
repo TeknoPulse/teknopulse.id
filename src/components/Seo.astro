@@ -60,6 +60,23 @@ const fullTitle =
       : title;
 const canonicalUrl = canonical || new URL(Astro.url.pathname, site.url).href;
 
+// Meta description dipotong di batas kata (≤158 karakter) supaya Google tidak
+// memotongnya di tengah kalimat. 43 dari 149 halaman punya deskripsi >160
+// karakter; teks aslinya tetap dipakai untuk og/twitter dan JSON-LD.
+const clampMetaDescription = (text, max = 158) => {
+  const clean = String(text ?? '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (clean.length <= max) return clean;
+  // Sisakan satu karakter untuk elipsis supaya hasil akhir tetap ≤ max
+  // (sebelumnya batas diambil max + 1 sehingga hasilnya bisa 159 karakter).
+  const cut = clean.slice(0, max);
+  const lastSpace = cut.lastIndexOf(' ');
+  const head = cut.slice(0, lastSpace > max * 0.6 ? lastSpace : max - 1);
+  return `${head.replace(/[,;:.\s]+$/, '')}…`;
+};
+const metaDescription = clampMetaDescription(description);
+
 let ogImage;
 if (typeof image === 'string') {
   ogImage = image.startsWith('http') ? image : new URL(image, site.url).href;
@@ -160,7 +177,7 @@ if (article) {
 
 <!-- SEO Meta Tags -->
 <title>{fullTitle}</title>
-<meta name="description" content={description} />
+<meta name="description" content={metaDescription} />
 <link rel="canonical" href={canonicalUrl} />
 
 <!-- Open Graph -->

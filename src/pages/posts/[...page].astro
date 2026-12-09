@@ -21,8 +21,12 @@ const isPaginated = page.currentPage > 1;
 const title = isPaginated ? `Semua Artikel — Halaman ${page.currentPage}` : 'Semua Artikel';
 const description =
   'Arsip lengkap artikel TeknoPulse: berita teknologi, AI, gadget, dan panduan terbaru untuk pembaca Indonesia.';
-// Halaman paginasi ≥2 tidak punya nilai unik: noindex, follow (selaras TEKAA-3 P1-8).
-const robots = isPaginated ? 'noindex, follow' : 'index, follow';
+// Arsip kanonik harus bisa dirayapi: halaman ≥2 tetap index, follow dengan
+// judul unik dan canonical sendiri. Sebelumnya halaman ini noindex, sehingga
+// 82 dari 100 artikel hanya tertaut dari halaman yang tidak masuk indeks —
+// Google harus menemukannya lewat sitemap saja. Paginasi rubrik/tag tetap
+// noindex karena halaman topik dalam tidak punya nilai unik.
+const robots = 'index, follow';
 const startIndex = (page.currentPage - 1) * page.size;
 ---
 
