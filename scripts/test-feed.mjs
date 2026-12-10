@@ -7,6 +7,13 @@ const response = await fetch(new URL('/feed.json', preview));
 assert.ok(response.ok, `GET /feed.json returned ${response.status}`);
 const { items } = await response.json();
 
+test('robots.txt advertises only the primary XML sitemap', async () => {
+  const robots = await fetch(new URL('/robots.txt', preview));
+  assert.ok(robots.ok, `GET /robots.txt returned ${robots.status}`);
+  const sitemaps = (await robots.text()).match(/^Sitemap: .+$/gm);
+  assert.deepEqual(sitemaps, ['Sitemap: https://teknopulse.id/sitemap-index.xml']);
+});
+
 test('content_html contains rendered article markup', () => {
   assert.ok(items.length > 0, 'Expected published posts');
   for (const item of items) {
