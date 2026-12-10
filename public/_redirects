@@ -48,6 +48,14 @@
 # mendarat di 404. Redirect diarahkan ke artikel Kilo Desktop yang hidup
 # (200) dan paling dekat topiknya.
 
+# Artikel lama yang dipindahkan ke draf.
+/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta /posts/ai-agent-adalah/ 301
+/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ /posts/ai-agent-adalah/ 301
+/posts/cloud-gpu-pricing-comparison-in-2025-blog /category/ai/ 301
+/posts/cloud-gpu-pricing-comparison-in-2025-blog/ /category/ai/ 301
+/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /category/ai/ 301
+/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /category/ai/ 301
+
 # Redesign koran: rute demo/eksperimen dilebur ke halaman produksi.
 # /edisi dan /topik hanya ada di branch desain, tetapi redirect defensif
 # menjaga tautan lama di preview PR tetap mendarat di arsip yang benar.
@@ -181,8 +189,8 @@
 /ai-terbaik-2026/ /posts/ai-terbaik-2026/ 301
 /ai-terbaik-untuk-coding /posts/ai-terbaik-untuk-coding/ 301
 /ai-terbaik-untuk-coding/ /posts/ai-terbaik-untuk-coding/ 301
-/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta /posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ 301
-/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ /posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ 301
+/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta /posts/ai-agent-adalah/ 301
+/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ /posts/ai-agent-adalah/ 301
 /aplikasi-edit-foto-ai /posts/aplikasi-edit-foto-ai/ 301
 /aplikasi-edit-foto-ai/ /posts/aplikasi-edit-foto-ai/ 301
 /bedah-pertumbuhan-cognition-ai-1b-arr /posts/bedah-pertumbuhan-cognition-ai-1b-arr/ 301
@@ -211,8 +219,8 @@
 /chatgpt-vs-gemini-vs-claude-2026/ /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
 /claude-sonnet-55-rilis-lebih-cepat /posts/claude-sonnet-55-rilis-lebih-cepat/ 301
 /claude-sonnet-55-rilis-lebih-cepat/ /posts/claude-sonnet-55-rilis-lebih-cepat/ 301
-/cloud-gpu-pricing-comparison-in-2025-blog /posts/cloud-gpu-pricing-comparison-in-2025-blog/ 301
-/cloud-gpu-pricing-comparison-in-2025-blog/ /posts/cloud-gpu-pricing-comparison-in-2025-blog/ 301
+/cloud-gpu-pricing-comparison-in-2025-blog /category/ai/ 301
+/cloud-gpu-pricing-comparison-in-2025-blog/ /category/ai/ 301
 /delapan-strategi-chunking-rag-agen-ai-bytebytego /posts/delapan-strategi-chunking-rag-agen-ai-bytebytego/ 301
 /delapan-strategi-chunking-rag-agen-ai-bytebytego/ /posts/delapan-strategi-chunking-rag-agen-ai-bytebytego/ 301
 /editing-video-berbasis-teks-claude-opus-5-5 /posts/editing-video-berbasis-teks-claude-opus-5-5/ 301
@@ -227,8 +235,8 @@
 /gemini-indonesia-launch/ /posts/gemini-indonesia-launch/ 301
 /implementing-spec-driven-development-with-agentic-ai /posts/implementing-spec-driven-development-with-agentic-ai/ 301
 /implementing-spec-driven-development-with-agentic-ai/ /posts/implementing-spec-driven-development-with-agentic-ai/ 301
-/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ 301
-/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ 301
+/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /category/ai/ 301
+/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /category/ai/ 301
 /investasi-global-ai-diproyeksi-capai-usd-100-miliar /posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ 301
 /investasi-global-ai-diproyeksi-capai-usd-100-miliar/ /posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ 301
 /iphone-lipat-indonesia-harga-spesifikasi /posts/iphone-lipat-indonesia-harga-spesifikasi/ 301

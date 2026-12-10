@@ -8,6 +8,32 @@ const analyticsHosts =
 const disableKey = 'ga-disable-G-79X7QWV977';
 const revocationTimeoutMs = 5000;
 
+test('privacy policy separates advertising consent and provides opt-out links', async (t) => {
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const page = await browser.newPage();
+  await page.route(
+    (url) => analyticsHosts.test(`.${url.hostname}`),
+    (route) => route.abort()
+  );
+  await page.goto(privacyUrl.href);
+
+  assert.ok(
+    await page.getByRole('heading', { name: /Cookie iklan dan Google AdSense/i }).isVisible()
+  );
+  for (const [label, href] of [
+    ['Setelan Iklan Google', 'https://adssettings.google.com'],
+    ['AboutAds', 'https://www.aboutads.info'],
+    [
+      'cara Google menggunakan data saat Anda menggunakan situs mitranya',
+      'https://policies.google.com/technologies/partner-sites?hl=id',
+    ],
+  ]) {
+    assert.equal(await page.getByRole('link', { name: label }).getAttribute('href'), href);
+  }
+  assert.ok(await page.getByText(/pesan persetujuan iklan yang terpisah/i).isVisible());
+});
+
 test('re-enabling GA4 on the same page resumes it without reinjecting the script', async (t) => {
   const browser = await chromium.launch();
   t.after(() => browser.close());
