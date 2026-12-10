@@ -6,7 +6,7 @@ tags: ['Microsoft', 'Azure', 'Cloud', 'AI', 'Tech']
 category: AI
 author: 'TeknoPulse Redaksi'
 coverImage: '../../assets/images/2026-08-04-azure-ramai-100-miliar-16x9.png'
-draft: false
+draft: true
 ---
 
 # Azure Ramai-Lampaui $100 Miliar, Microsoft Kembali Pukulgila di Era AI

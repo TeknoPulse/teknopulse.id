@@ -6,7 +6,7 @@ publishedAt: 2026-10-15T06:15:00+07:00
 tags: ['ChatGPT', 'GPT-6', 'OpenAI', 'AI', 'Intelligent UI']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 metaDescription: 'OpenAI luncurkan GPT-6 dengan Intelligent UI di ChatGPT: jawaban jadi kalkulator, grafik, peta, dan tombol interaktif untuk semua pengguna.'
 coverImage: '../../assets/images/2026-10-15-chatgpt-gpt6-intelligent-ui-gratis-16x9.png'
 coverImageAlt: 'Ponsel tegak di konter dapur kayu yang hangat, ditemani mug kopi beruap, tanaman kecil, dan kain terlipat'

@@ -6,7 +6,7 @@ tags: ['AI', 'Keamanan', 'Regulasi', 'Amerika Serikat']
 category: AI
 author: 'TeknoPulse Redaksi'
 coverImage: '../../assets/images/2026-08-05-white-house-ai-security-framework-16x9.png'
-draft: false
+draft: true
 ---
 
 # White House Panggil Empat Raja AI, Kerangka Keamanan Model Frontier Resmi Diluncurkan

@@ -5,7 +5,7 @@ publishedAt: 2026-08-22T06:00:00+07:00
 tags: ['AI', 'Google', 'Semikonduktor', 'Chip']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-22-google-marvell-kerjasama-chip-ai-tpu-16x9.png'
 ---
 

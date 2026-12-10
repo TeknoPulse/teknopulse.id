@@ -5,7 +5,7 @@ publishedAt: 2026-08-20T17:00:00+07:00
 tags: ['AI', 'Keamanan', 'OpenAI']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-20-openai-setop-pelatihan-astra-16x9.png'
 ---
 

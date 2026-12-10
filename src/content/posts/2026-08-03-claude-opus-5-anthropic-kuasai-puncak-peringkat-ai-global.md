@@ -4,6 +4,7 @@ coverImage: '../../assets/images/2026-08-03-claude-opus-5-anthropic-kuasai-punca
 summary: 'Claude Opus 5 resmi meluncur dengan skor tertinggi di Artificial Analysis, mampu saingi GPT-o1 dan Gemini 2.5 Ultra dengan harga separuh lebih murah. Apa artinya bagi pengguna Indonesia?'
 publishedAt: 2026-08-03
 category: 'AI'
+draft: true
 tags: ['AI', 'Anthropic', 'Claude', 'Teknologi']
 author: 'TeknoPulse Redaksi'
 ---

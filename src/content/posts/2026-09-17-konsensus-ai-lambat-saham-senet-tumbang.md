@@ -5,7 +5,7 @@ publishedAt: 2026-09-17T06:00:00+07:00
 tags: ['AI', 'Saham', 'Keamanan', 'Semikonduktor']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-17-konsensus-ai-lambat-saham-senet-tumbang-16x9.png'
 ---
 

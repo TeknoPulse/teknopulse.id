@@ -90,9 +90,9 @@ Satu catatan transparansi: harga, kuota, dan batas versi gratis adalah klaim yan
 
 ## ChatGPT: AI Serbaguna untuk Kerja Sehari-hari
 
-ChatGPT tetap jadi pilihan default kalau kamu hanya mau punya satu AI. Rangkum laporan, susun email, brainstorm ide konten, buat tabel dari data mentah, sampai belajar hal baru — semuanya bisa dimulai dari satu kotak chat. Sejak 4 September 2026, model andelannya adalah [GPT-6 Astra](/posts/2026-09-04-openai-gpt6-astra-resmi-dirilis-era-agi/) yang diklaim OpenAI mampu menjalankan tugas secara otonom, dari mengisi formulir sampai menyusun presentasi, dan digulirkan bertahap ke pengguna berbayar.
+ChatGPT tetap jadi pilihan default kalau kamu hanya mau punya satu AI. Rangkum laporan, susun email, brainstorm ide konten, buat tabel dari data mentah, sampai belajar hal baru — semuanya bisa dimulai dari satu kotak chat. Sejak 4 September 2026, model andelannya adalah GPT-6 Astra yang diklaim OpenAI mampu menjalankan tugas secara otonom, dari mengisi formulir sampai menyusun presentasi, dan digulirkan bertahap ke pengguna berbayar.
 
-Versi gratisnya justru salah satu yang paling dermawan: sejak Agustus 2026 [OpenAI menghapus batas chat teks gratis](/posts/2026-08-11-openai-chatgpt-gratis-tanpa-batas/), sehingga kamu bisa mengobrol tanpa kuota harian memakai model yang lebih ringan. Batas mulai muncul saat kamu memakai fitur berat: model terbaru, mode agent, suara lanjutan, dan pembuatan gambar dalam jumlah besar. Untuk pengguna Indonesia, harganya resmi dalam rupiah: ChatGPT Go Rp 75.000 per bulan (termasuk PPN) dan ChatGPT Plus Rp 349.000 per bulan — harga langganan pasar Indonesia, bukan konversi dolar. Mau langsung berlangganan? [Begini cara bayar ChatGPT pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/) sampai langganan aktif.
+Versi gratisnya justru salah satu yang paling dermawan: sejak Agustus 2026 OpenAI menghapus batas chat teks gratis, sehingga kamu bisa mengobrol tanpa kuota harian memakai model yang lebih ringan. Batas mulai muncul saat kamu memakai fitur berat: model terbaru, mode agent, suara lanjutan, dan pembuatan gambar dalam jumlah besar. Untuk pengguna Indonesia, harganya resmi dalam rupiah: ChatGPT Go Rp 75.000 per bulan (termasuk PPN) dan ChatGPT Plus Rp 349.000 per bulan — harga langganan pasar Indonesia, bukan konversi dolar. Mau langsung berlangganan? [Begini cara bayar ChatGPT pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/) sampai langganan aktif.
 
 Kelemahannya: ChatGPT kadang terlalu percaya diri menjawab hal yang salah. Untuk berlangganan, pembayaran bisa lewat Google Play/App Store atau langsung di web — metodenya sesekali berubah, jadi cek pilihan terbaru sebelum bayar. Jika masih bingung mulai dari mana, baca dulu [cara menggunakan ChatGPT untuk kerja dan belajar sehari-hari](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/).
 
@@ -106,9 +106,9 @@ Kelemahannya: kualitas jawaban sangat bergantung pada prompt, dan beberapa fitur
 
 ## Claude: Andalan untuk Dokumen Panjang dan Analisis
 
-Kalau pekerjaanmu berat membaca dan menulis dokumen serius — kontrak, laporan riset, dokumen kebijakan — Claude dari Anthropic layak jadi langganan kedua setelah ChatGPT. Gaya bahasanya cenderung hati-hati dan rapi, dan model andalannya [Claude Opus 5](/posts/2026-08-03-claude-opus-5-anthropic-kuasai-puncak-peringkat-ai-global/) sempat duduk di puncak peringkat agregat Artificial Analysis saat dirilis Agustus lalu, dengan harga API setengah dari pesaing sekelas.
+Kalau pekerjaanmu berat membaca dan menulis dokumen serius — kontrak, laporan riset, dokumen kebijakan — Claude dari Anthropic layak jadi langganan kedua setelah ChatGPT. Gaya bahasanya cenderung hati-hati dan rapi, dan model andalannya Claude Opus 5 sempat duduk di puncak peringkat agregat Artificial Analysis saat dirilis Agustus lalu, dengan harga API setengah dari pesaing sekelas.
 
-Claude juga jadi motor di balik banyak [AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) (program yang menjalankan tugas multi-langkah sendiri) — rilis [Claude Fable 5.1](/posts/2026-09-03-anthropic-fable-51-turunkan-biaya-ai-agent/) awal September menurunkan biaya tugas agent hingga 45%. Untuk pengguna umum, paket Pro dijual 20 dolar AS per bulan (±Rp 352 ribu) atau 200 dolar AS per tahun.
+Claude juga jadi motor di balik banyak [AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) (program yang menjalankan tugas multi-langkah sendiri) — rilis Claude Fable 5.1 awal September menurunkan biaya tugas agent hingga 45%. Untuk pengguna umum, paket Pro dijual 20 dolar AS per bulan (±Rp 352 ribu) atau 200 dolar AS per tahun.
 
 Kelemahannya: versi gratisnya paling cepat "kena pagu" di antara chatbot besar — untuk pemakaian rutin, hampir pasti butuh langganan. Minus lainnya, harganya dihitung dolar tanpa harga resmi rupiah, jadi nominal tagihan bisa bergeser mengikuti kurs.
 
@@ -152,7 +152,7 @@ Kelemahannya: tanpa uji coba gratis, kamu harus berlangganan dulu untuk mencoba;
 
 ## Wan 3.0 (Alibaba): Terbaik untuk Video AI
 
-Video adalah kategori yang paling cepat bergerak di 2026, dan saat ini pilihan paling menarik untuk pengguna umum adalah [Wan 3.0 dari Alibaba](/posts/2026-08-25-alibaba-wan3-video/) — model yang sama yang membuat heboh karena mampu membuat klip hingga 30 detik lengkap dengan audio dan resolusi 1080p, dari teks atau gambar.
+Video adalah kategori yang paling cepat bergerak di 2026, dan saat ini pilihan paling menarik untuk pengguna umum adalah Wan 3.0 dari Alibaba — model yang sama yang membuat heboh karena mampu membuat klip hingga 30 detik lengkap dengan audio dan resolusi 1080p, dari teks atau gambar.
 
 Cara paling murah mencobanya lewat situs resminya (create.wan.video): ada kredit gratis lewat check-in harian, unduhan tanpa watermark, dan paket berbayar mulai sekitar 5 dolar AS per bulan (±Rp 88 ribu). Bobot modelnya juga dibuka sebagai open source, yang berarti ekosistem alat berbasis Wan akan tumbuh cepat.
 
@@ -188,4 +188,4 @@ Ingat juga: semua angka di artikel ini dicek 14 September 2026 dan pasti berubah
 
 _Artikel ini disusun dengan bantuan AI dan disunting serta diverifikasi redaksi TeknoPulse. Harga dan batas versi gratis dicek dari halaman resmi masing-masing layanan pada 14 September 2026; layanan dengan harga resmi rupiah memakai banderol Indonesia, dan nominal dolar dikonversi dengan kurs acuan Rp 17.600 per dolar AS. Artikel ini tidak memuat tautan afiliasi._
 
-_Untuk dasar-dasarnya dulu, baca [bedanya AI generatif dan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/), atau lihat konteksnya di [liputan rilis GPT-6 Astra](/posts/2026-09-04-openai-gpt6-astra-resmi-dirilis-era-agi/) dan [rilis model open source Meta Muse Glimmer](/posts/2026-08-13-meta-muse-glimmer/) yang bisa berjalan di laptop._
+_Untuk dasar-dasarnya dulu, baca [bedanya AI generatif dan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/)._

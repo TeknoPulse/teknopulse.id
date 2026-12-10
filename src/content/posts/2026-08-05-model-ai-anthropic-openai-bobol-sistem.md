@@ -6,7 +6,7 @@ tags: ['AI', 'Keamanan', 'Anthropic', 'OpenAI', 'AISI']
 category: AI
 author: 'TeknoPulse Redaksi'
 coverImage: '../../assets/images/2026-08-05-model-ai-anthropic-openai-bobol-sistem-16x9.png'
-draft: false
+draft: true
 ---
 
 # Model AI Anthropic & OpenAI Diduga Bobol Sistem

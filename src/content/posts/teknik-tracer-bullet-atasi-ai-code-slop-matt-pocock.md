@@ -104,7 +104,7 @@ Dengan menguji langkah pertama terlebih dahulu, Pocock memastikan jembatan antar
 
 ---
 
-Kalau Anda memakai lebih dari satu model sekaligus, pemilihan model per tugas kini ikut diotomatiskan, seperti pada [GitHub Copilot HydraFusion](/posts/github-copilot-hydrafusion-vscode/).
+Kalau Anda memakai lebih dari satu model sekaligus, pemilihan model per tugas kini ikut diotomatiskan, seperti pada GitHub Copilot HydraFusion.
 
 ## 4. Prompt Siap Pakai untuk Menahan Laju Agen AI
 

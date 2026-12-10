@@ -5,7 +5,7 @@ publishedAt: 2026-08-27T17:00:00+07:00
 tags: ['Apple', 'Chip', 'AI', 'Mac']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-27-apple-m6-mac-mini-2nm-chip-16x9.png'
 ---
 

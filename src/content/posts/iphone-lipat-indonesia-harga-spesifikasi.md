@@ -7,7 +7,7 @@ publishedAt: 2026-09-20T07:00:00+07:00
 tags: ['Apple', 'iPhone']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/iphone-lipat-indonesia-harga-spesifikasi-16x9.png'
 format: 'panduan-pembaca'
 faq:

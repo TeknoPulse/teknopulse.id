@@ -11,7 +11,7 @@ tags:
 category: Developer
 author: TeknoPulse
 coverImage: '../../assets/images/mcp-adoption-indonesia-16x9.png'
-draft: false
+draft: true
 source:
   - name: 'Anthropic Model Context Protocol Announcement'
     url: 'https://www.anthropic.com/news/model-context-protocol'

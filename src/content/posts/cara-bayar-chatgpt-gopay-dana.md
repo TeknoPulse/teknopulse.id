@@ -138,7 +138,7 @@ Pola umumnya: masalah pembayaran lewat Google Play diselesaikan di Google, bukan
 
 ## Kalau Tidak Ingin Bayar: Fitur Gratis yang Layak
 
-Berlangganan memang tidak wajib. Sejak Agustus 2026, [ChatGPT versi gratis bebas tanpa batas chat teks](/posts/2026-08-11-openai-chatgpt-gratis-tanpa-batas/) — batas baru muncul ketika kamu memakai fitur berat seperti model terbaru, mode agent, atau pembuatan gambar dalam jumlah besar. Untuk kebutuhan harian seperti merangkum dokumen dan menyusun email, versi gratis sudah cukup — asal tahu cara memaksimalkannya, seperti di [panduan menggunakan ChatGPT untuk kerja dan belajar](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/).
+Berlangganan memang tidak wajib. Sejak Agustus 2026, ChatGPT versi gratis bebas tanpa batas chat teks — batas baru muncul ketika kamu memakai fitur berat seperti model terbaru, mode agent, atau pembuatan gambar dalam jumlah besar. Untuk kebutuhan harian seperti merangkum dokumen dan menyusun email, versi gratis sudah cukup — asal tahu cara memaksimalkannya, seperti di [panduan menggunakan ChatGPT untuk kerja dan belajar](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/).
 
 Kalau tujuanmu sekadar mendapat asisten AI harian tanpa biaya, ada juga alternatif lain yang versi gratisnya dermawan — daftar lengkapnya kami petakan di [10 AI terbaik 2026](/posts/ai-terbaik-2026/), termasuk [perbandingan ChatGPT vs Gemini vs Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/) kalau kamu belum yakin harus memakai yang mana. Langganan paling masuk akal diberikan ke layanan yang paling sering kamu pakai, bukan karena FOMO.
 

@@ -8,7 +8,7 @@ tags: ['Policy']
 category: AI
 author: 'TeknoPulse'
 coverImage: '../../assets/images/komdigi-buka-rekrutmen-pandu-literasi-digital-2025-16x9.png'
-draft: false
+draft: true
 ---
 
 # Pandu Literasi Digital 2025: Relawan Komdigi untuk Lawan Hoaks

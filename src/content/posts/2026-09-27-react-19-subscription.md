@@ -5,7 +5,7 @@ publishedAt: 2026-09-27T17:00:00+07:00
 tags: ['React', 'JavaScript', 'Frontend', 'Web Development']
 category: Software
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/react-19-subscription-16x9.png'
 ---
 

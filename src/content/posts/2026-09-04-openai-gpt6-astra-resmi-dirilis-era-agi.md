@@ -5,7 +5,7 @@ publishedAt: 2026-09-04T17:00:00+07:00
 tags: ['AI', 'OpenAI', 'GPT-6', 'AGI', 'Tech News']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-04-openai-gpt6-astra-resmi-dirilis-era-agi-16x9.png'
 ---
 

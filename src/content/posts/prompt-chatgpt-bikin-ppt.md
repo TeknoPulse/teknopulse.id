@@ -88,7 +88,7 @@ Setelah kerangka jadi, pilih salah satu alur ini (dicek 20 September 2026):
 2. **Lewat outline di PowerPoint.** Susun kerangkamu jadi dokumen bertingkat (Heading 1 untuk judul slide, Heading 2 untuk isi), lalu di PowerPoint pakai **Insert → New Slide → Slides from Outline**. Fitur bawaan Office ini menyusun slide otomatis dari kerangka — rapi untuk kerangka panjang, tapi gayanya masih polos sehingga perlu dihias.
 3. **Lewat alat konversi pihak ketiga.** Ada beberapa layanan yang mengubah teks menjadi deck otomatis. Catatan jujur: harga dan kebijakan data alat-alat ini belum kami verifikasi saat penulisan, jadi periksa dulu kedua hal itu sebelum mengunggah materi kerja atau kuliahmu — dan tetap baca ulang hasilnya.
 
-Untuk mayoritas kebutuhan, cara nomor 1 dengan template siap pakai dari aplikasi presentasimu sudah lebih dari cukup. Alternatif alat AI lain yang bisa membantu alur kerjamu kami rangkum di [daftar 10 AI terbaik 2026](/posts/ai-terbaik-2026/). Model terbaru juga mengubah cara hasilnya dipakai: [GPT-6 bisa menjawab lewat elemen interaktif](/posts/chatgpt-gpt6-intelligent-ui-gratis/), bukan hanya teks.
+Untuk mayoritas kebutuhan, cara nomor 1 dengan template siap pakai dari aplikasi presentasimu sudah lebih dari cukup. Alternatif alat AI lain yang bisa membantu alur kerjamu kami rangkum di [daftar 10 AI terbaik 2026](/posts/ai-terbaik-2026/). Model terbaru juga mengubah cara hasilnya dipakai: GPT-6 bisa menjawab lewat elemen interaktif, bukan hanya teks.
 
 ## Kesalahan Umum Saat Bikin PPT dengan ChatGPT
 

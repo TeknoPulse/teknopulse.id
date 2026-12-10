@@ -5,7 +5,7 @@ publishedAt: 2026-09-26T06:00:00+07:00
 tags: ['AI', 'Keamanan Siber', 'Internasional']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-26-openai-agent-bobol-portal-australia-16x9.png'
 ---
 

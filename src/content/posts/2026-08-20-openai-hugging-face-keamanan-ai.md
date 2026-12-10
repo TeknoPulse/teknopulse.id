@@ -5,7 +5,7 @@ publishedAt: 2026-08-20T09:00:00+07:00
 tags: ['AI', 'Keamanan', 'OpenAI', 'Hugging Face']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-20-openai-hugging-face-keamanan-ai-16x9.png'
 ---
 

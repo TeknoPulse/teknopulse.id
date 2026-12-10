@@ -5,7 +5,7 @@ publishedAt: 2026-09-25T06:00:00+07:00
 tags: ['AI', 'Keamanan', 'AS-China']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-25-claude-chinese-ai-distillation-16x9.png'
 ---
 

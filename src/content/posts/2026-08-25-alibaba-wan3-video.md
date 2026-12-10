@@ -5,7 +5,7 @@ publishedAt: 2026-08-25T06:00:00+07:00
 tags: ['AI', 'Video', 'Alibaba', 'Teknologi']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-25-alibaba-wan3-video-16x9.png'
 ---
 

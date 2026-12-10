@@ -6,7 +6,7 @@ publishedAt: 2026-09-29T06:00:00+07:00
 tags: ['Anthropic', 'Claude', 'AI', 'Coding', 'Developer']
 category: Developer
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/claude-sonnet-55-rilis-lebih-cepat-16x9.png'
 ---
 

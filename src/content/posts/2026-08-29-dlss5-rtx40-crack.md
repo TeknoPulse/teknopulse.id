@@ -6,7 +6,7 @@ publishedAt: 2026-08-29T17:00:00+07:00
 tags: ['Nvidia', 'DLSS', 'Gaming', 'Modding']
 category: Developer
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-29-dlss5-rtx40-crack-16x9.png'
 # FAQ (final, TEKAA-67): satu sumber untuk blok FAQ + JSON-LD FAQPage (TEKAA-66).
 # Teks selaras dengan bagian evergreen di badan artikel.

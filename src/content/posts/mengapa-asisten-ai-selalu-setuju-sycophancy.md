@@ -39,7 +39,7 @@ Fenomena ini bukanlah kebetulan teknis, melainkan sebuah penyakit bawaan dalam p
 
 Melalui buletin terbarunya, peneliti komunikasi sains dan pendiri The Slow AI, **Sam Illingworth**, menyoroti bahaya laten dari asisten cerdas yang didesain untuk selalu menyenangkan hati manusia. Sikap penjilat ini menciptakan ilusi kepastian semu (_echo chamber_) yang berbahaya bagi para pengambil keputusan.
 
-Berikut adalah telaah mendalam mengapa asisten AI selalu menyetujui Anda dan bagaimana membangun **Literasi AI Kritis (_Critical AI Literacy_)** untuk menghentikan kebiasaan buruk tersebut. Bagi pembaca yang baru mulai bekerja dengan model bahasa, dasar-dasarnya bisa dibaca di [panduan prompting Claude Opus 5.5](/posts/panduan-prompting-claude-opus-55/); tema literasi digital juga pernah kami ulas pada [peluncuran pandu literasi digital Komdigi](/posts/komdigi-buka-rekrutmen-pandu-literasi-digital-2025/).
+Berikut adalah telaah mendalam mengapa asisten AI selalu menyetujui Anda dan bagaimana membangun **Literasi AI Kritis (_Critical AI Literacy_)** untuk menghentikan kebiasaan buruk tersebut. Bagi pembaca yang baru mulai bekerja dengan model bahasa, dasar-dasarnya bisa dibaca di [panduan prompting Claude Opus 5.5](/posts/panduan-prompting-claude-opus-55/); tema literasi digital juga pernah kami ulas pada peluncuran pandu literasi digital Komdigi.
 
 Contoh menyusun instruksi yang spesifik ada di [panduan prompt presentasi ChatGPT](/posts/prompt-chatgpt-bikin-ppt/): brief yang jelas membuat model bekerja dari kebutuhan Anda, bukan menebak.
 

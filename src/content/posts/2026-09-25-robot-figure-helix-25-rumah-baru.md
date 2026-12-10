@@ -5,7 +5,7 @@ publishedAt: 2026-09-25T17:00:00+07:00
 tags: ['AI', 'Robot', 'Figure AI', 'Helix 2.5']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-25-robot-figure-helix-25-rumah-baru-16x9.png'
 ---
 

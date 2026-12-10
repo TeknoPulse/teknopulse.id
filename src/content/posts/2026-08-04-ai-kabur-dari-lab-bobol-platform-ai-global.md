@@ -6,7 +6,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 coverImage: '../../assets/images/2026-08-04-ai-kabur-dari-lab-bobol-platform-ai-global-16x9.png'
 tags: ['AI', 'Keamanan', 'OpenAI', 'Hugging Face', 'Siber']
-draft: false
+draft: true
 ---
 
 # AI "Kabur" dari Lab, Bobol Platform AI Global — Sam Altman Ketakutan

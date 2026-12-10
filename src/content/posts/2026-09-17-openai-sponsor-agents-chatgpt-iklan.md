@@ -5,7 +5,7 @@ publishedAt: 2026-09-17T06:00:00+07:00
 tags: ['AI', 'OpenAI', 'ChatGPT', 'Advertising', 'Tech Business']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-17-openai-sponsor-agents-chatgpt-iklan-16x9.png'
 ---
 

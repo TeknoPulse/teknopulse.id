@@ -5,7 +5,7 @@ publishedAt: 2026-08-21T06:00:00+07:00
 tags: ['AI', 'Keamanan', 'OpenAI']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-21-openai-astra-keamanan-ai-16x9.png'
 ---
 

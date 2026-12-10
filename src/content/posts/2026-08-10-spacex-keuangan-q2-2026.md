@@ -5,7 +5,7 @@ publishedAt: 2026-08-10T17:00:00+07:00
 tags: ['SpaceX', 'NVIDIA', 'AI', 'Laporan Keuangan', 'Elon Musk']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-10-spacex-keuangan-q2-2026-16x9.png'
 ---
 
