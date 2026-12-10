@@ -72,7 +72,7 @@ Satu batasan yang perlu kami akui dengan jujur: ini bukan pengujian laboratorium
 
 Ini bagian yang jarang dibahas ulasan internasional, padahal paling menentukan untuk kita. Kabar baiknya: ketiganya fasih berbahasa Indonesia untuk tugas umum — kamu tidak akan menemukan kalimat kaku yang mencengangkan di mana pun pilihanmu.
 
-Yang membedakan ada di lapisan halusnya. Gemini punya nilai tambah yang belum dimiliki pesaingnya di pasar kita: Google [meluncurkannya resmi di Indonesia](/posts/gemini-indonesia-launch/) dengan penyetelan khusus untuk bahasa dan konteks lokal. Hasilnya paling terasa pada istilah sehari-hari — istilah kuliner, ungkapan santai, atau nama instansi lokal yang tidak selalu dimengerti model lain.
+Yang membedakan ada di lapisan halusnya. Gemini punya nilai tambah yang belum dimiliki pesaingnya di pasar kita: Google meluncurkannya resmi di Indonesia dengan penyetelan khusus untuk bahasa dan konteks lokal. Hasilnya paling terasa pada istilah sehari-hari — istilah kuliner, ungkapan santai, atau nama instansi lokal yang tidak selalu dimengerti model lain.
 
 ChatGPT adalah pengikut gaya terbaik: ia menyesuaikan diri dengan bahasa yang kamu pakai di prompt. Tulis santai, jawabannya santai; minta gaya email resmi, dia mengformalkan diri. Claude cenderung tampil rapi dan hati-hati — gaya yang pas untuk dokumen resmi, kadang terasa kaku untuk obrolan santai.
 

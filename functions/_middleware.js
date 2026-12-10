@@ -9,6 +9,21 @@
 const CANONICAL_HOST = 'teknopulse.id';
 const DUPLICATE_HOSTS = new Set(['www.teknopulse.id', 'teknopulse-id.pages.dev']);
 
+const RETIRED_ARTICLES = new Map([
+  ['/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta', '/posts/ai-agent-adalah/'],
+  ['/cloud-gpu-pricing-comparison-in-2025-blog', '/category/ai/'],
+  ['/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing', '/category/ai/'],
+  ['/ai-2030-melampaui-imajinasi', '/posts/keterampilan-manusia-berharga-era-agen-ai/'],
+  ['/gemini-indonesia-launch', '/posts/chatgpt-vs-gemini-vs-claude-2026/'],
+  [
+    '/implementing-spec-driven-development-with-agentic-ai',
+    '/posts/64-konsep-ai-software-engineer-bagian-1/',
+  ],
+  ['/investasi-global-ai-diproyeksi-capai-usd-100-miliar', '/category/ai/'],
+  ['/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif', '/category/ai/'],
+  ['/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045', '/category/ai/'],
+]);
+
 // TEKAA-401: 301 URL gaya lama /<slug>/ -> /posts/<slug>/
 // Dipindah dari _redirects karena _redirects tidak diproses di production
 // (middleware berjalan di edge sebelum static file serving).
@@ -156,6 +171,16 @@ export async function onRequest(context) {
   let normalizedPath = pathname;
   if (pathname.endsWith('/')) {
     normalizedPath = pathname.slice(0, -1);
+  }
+  const retiredSlug = normalizedPath.startsWith('/posts/')
+    ? normalizedPath.slice('/posts'.length)
+    : normalizedPath;
+  const redirect = RETIRED_ARTICLES.get(retiredSlug);
+  if (redirect) {
+    return new Response(null, {
+      status: 301,
+      headers: { Location: `${redirect}${query}` },
+    });
   }
   if (LEGACY_SLUGS.includes(normalizedPath)) {
     const dest = `https://${CANONICAL_HOST}/posts${normalizedPath}/${query}`;

@@ -1,11 +1,65 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
+import { onRequest } from '../functions/_middleware.js';
 import { absolutizeFeedHtml } from '../src/utils/feed-html.ts';
 
 const preview = process.env.PREVIEW_URL ?? 'http://127.0.0.1:4321';
 const response = await fetch(new URL('/feed.json', preview));
 assert.ok(response.ok, `GET /feed.json returned ${response.status}`);
 const { items } = await response.json();
+
+test('retired fragments are not published and old paths redirect to live content', async () => {
+  const redirects = await readFile(new URL('../dist/_redirects', import.meta.url), 'utf8');
+  const rules = new Set(redirects.split(/\r?\n/));
+  const sitemap = await fetch(new URL('/sitemap-0.xml', preview));
+  assert.ok(sitemap.ok);
+  const sitemapXml = await sitemap.text();
+  const retired = [
+    [
+      'aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta',
+      '/posts/ai-agent-adalah/',
+    ],
+    ['cloud-gpu-pricing-comparison-in-2025-blog', '/category/ai/'],
+    ['indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing', '/category/ai/'],
+    ['ai-2030-melampaui-imajinasi', '/posts/keterampilan-manusia-berharga-era-agen-ai/'],
+    ['gemini-indonesia-launch', '/posts/chatgpt-vs-gemini-vs-claude-2026/'],
+    [
+      'implementing-spec-driven-development-with-agentic-ai',
+      '/posts/64-konsep-ai-software-engineer-bagian-1/',
+    ],
+    ['investasi-global-ai-diproyeksi-capai-usd-100-miliar', '/category/ai/'],
+    ['komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif', '/category/ai/'],
+    ['menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045', '/category/ai/'],
+  ];
+
+  for (const [slug, destination] of retired) {
+    assert.ok(!items.some(({ id }) => id.endsWith(`/posts/${slug}/`)), slug);
+    assert.ok(!sitemapXml.includes(`/posts/${slug}/</loc>`), slug);
+    for (const prefix of ['', '/posts']) {
+      for (const suffix of ['', '/']) {
+        const path = `${prefix}/${slug}${suffix}`;
+        const rule = `${path} ${destination} 301`;
+        assert.ok(rules.has(rule), rule);
+        const request = new Request(
+          `https://pr-preview.teknopulse-id.pages.dev${path}?ref=archive`
+        );
+        const edge = await onRequest({
+          request,
+          next: () => assert.fail(`No middleware redirect for ${path}`),
+        });
+        assert.equal(edge.status, 301, path);
+        assert.equal(edge.headers.get('location'), `${destination}?ref=archive`, path);
+      }
+    }
+  }
+
+  for (const destination of new Set(retired.map(([, path]) => path))) {
+    const target = await fetch(new URL(destination, preview), { redirect: 'manual' });
+    assert.equal(target.status, 200, destination);
+    await target.body.cancel();
+  }
+});
 
 test('robots.txt advertises only the primary XML sitemap', async () => {
   const robots = await fetch(new URL('/robots.txt', preview));

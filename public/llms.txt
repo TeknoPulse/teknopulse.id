@@ -21,12 +21,7 @@ Setiap artikel merangkum satu berita atau rilis penting dalam bahasa Indonesia y
 
 ## Tulisan pilihan
 
-- [AI 2030: Saat Mesin Mulai Melampaui Imajinasi Kita](https://teknopulse.id/posts/ai-2030-melampaui-imajinasi/)
-- [Indonesia Harus Mandiri Kembangkan AI agar Tak Bergantung Teknologi Asing](https://teknopulse.id/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/)
-- [Investasi Global AI Diproyeksi Capai USD 100 Miliar](https://teknopulse.id/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/)
-- [Menko Airlangga: AI Jadi Mesin Pertumbuhan Baru Indonesia Menuju 2045](https://teknopulse.id/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/)
-- [AICO Community Gelar Workshop Bikin AI dari Nol untuk 400 Peserta](https://teknopulse.id/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/)
-- [Komdigi Gunakan AI untuk Patroli Siber dan Deteksi Konten Negatif](https://teknopulse.id/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/)
+- [AI Agent Adalah: Definisi, Cara Kerja, Contoh 2026](https://teknopulse.id/posts/ai-agent-adalah/)
 
 ## Opsional
 

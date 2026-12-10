@@ -7,7 +7,7 @@ tags: ['AI', 'Policy']
 category: AI
 author: 'TeknoPulse'
 coverImage: '../../assets/images/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045-16x9.png'
-draft: false
+draft: true
 ---
 
 Pemerintah percepat transformasi digital dengan AI Data Center di KEK Nongsa dan target 10,7 juta talenta digital hingga 2030.
@@ -29,8 +29,6 @@ Pemerintah percepat transformasi digital dengan AI Data Center di KEK Nongsa dan
 
 - Pantau metrik/penjelasan teknis lanjutan dari pemilik kebijakan/produk.
 - Siapkan pembaruan SOP atau konfigurasi internal bila implementasi diperluas.
-
-Visi 2045 ini bertemu dengan proyeksi yang lebih dekat di [AI 2030](/posts/ai-2030-melampaui-imajinasi/).
 
 ### Rujukan
 

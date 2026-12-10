@@ -43,8 +43,6 @@ Bagi kita yang di Indonesia, berita ini mungkin terasa jauh. Namun kenyataannya,
 
 Ketika Azure tumbuh 43%, itu artinya **permintaan global terhadap kapasitas komputasi AI meningkat drastis**. Indonesia sendiri sedang dalam fase adopsi AI yang agresif. Pemerintah melalui berbagai inisiatif nasional terus mendorong transformasi digital. Dengan cloud global yang semakin kuat, peluang bagi startup dan perusahaan Indonesia untuk membangun produk berbasis AI jadi semakin terbuka.
 
-Konteks belanja sebesar ini punya perbandingan tersendiri: [proyeksi investasi AI global USD 100 miliar](/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/) merangkum angkanya.
-
 ## Kesimpulan
 
 Microsoft hari ini bukan sekadar perusahaan software. Mereka adalah **infrastruktur AI dunia** — dari cloud computing, produktivitas kerja, hingga kemitraan strategis dengan OpenAI. Dan dengan Azure yang sudah melewati tonggak $100 miliar, pertanyaan besarnya bukan lagi _"apakah AI akan mengubah dunia,"_ tapi _"siapa yang akan memimpin perlombaan itu."_
