@@ -83,7 +83,7 @@ Rujukan Terkait`, …) so a page never shows two source lists; JSON-LD `citation
 
 ### Self-maintaining generated routes
 
-`src/pages/rss.xml.ts`, `feed.json.ts`, `news-sitemap.xml.ts`, and `llms-full.txt.ts` all read the `posts` collection, drop drafts, sort newest-first, and regenerate on every build. **Never hand-edit their output**; edit the source post instead. The curated `public/llms.txt` is hand-maintained and separate from the generated `llms-full.txt`.
+`src/pages/rss.xml.ts`, `feed.json.ts`, and `llms-full.txt.ts` all read the `posts` collection, drop drafts, sort newest-first, and regenerate on every build. **Never hand-edit their output**; edit the source post instead. The curated `public/llms.txt` is hand-maintained and separate from the generated `llms-full.txt`.
 
 ### Webinsight → evergreen article pipeline
 
@@ -91,7 +91,7 @@ Weekly-ish flow that turns curated `.docx` source articles into evergreen articl
 
 1. `pnpm curate` — scans `../webinsight/*.docx`, scores source authority + evergreen signals, writes `../curation/YYYY-MM-DD.json` (shortlist capped at 8). Manifest entries go to `curated`.
 2. Owner sets `approved: true` and adds `notes: "kw: target keyword | secondary1, secondary2"` in that JSON.
-3. `pnpm draft:guide` — renders `scripts/templates/guide-template.md` into `src/content/posts/<slug>.md` with `draft: true` and `format: 'panduan-pembaca'` (the format keeps evergreen articles out of the news sitemap). Manifest → `drafted`.
+3. `pnpm draft:guide` — renders `scripts/templates/guide-template.md` into `src/content/posts/<slug>.md` with `draft: true` and `format: 'panduan-pembaca'`. Manifest → `drafted`.
 4. Review the draft. Covers are required before setting `draft: false` — the usual cover rules apply (`coverImage`, real PNG 1280×720, unique per article). Then flip `draft: false` and open a PR.
 5. After the PR is merged **and deployed**: `pnpm publish:guide <slug> --pr=<url>` — records `published` + `publishedAt` + `prUrl` in the manifest. Nothing else writes that status.
 

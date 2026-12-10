@@ -28,4 +28,3 @@ User-agent: Amazonbot
 Disallow: /
 
 Sitemap: https://teknopulse.id/sitemap-index.xml
-Sitemap: https://teknopulse.id/news-sitemap.xml

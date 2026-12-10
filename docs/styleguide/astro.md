@@ -95,7 +95,6 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
 These routes auto-regenerate on every build from the `posts` collection:
 
 - `rss.xml.ts`, `feed.json.ts`
-- `news-sitemap.xml.ts`
 - `llms-full.txt.ts`
 - `og/[slug].png.ts`
 

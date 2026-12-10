@@ -106,7 +106,7 @@ All layouts are designed for **mobile screens first**, then progressively enhanc
 - Canonical URLs on all pages
 - Open Graph and Twitter Card meta tags
 - `hreflang` tag for `id-ID` locale
-- XML sitemap + news sitemap for Google News eligibility
+- XML sitemap for search-engine discovery
 
 ## 6. Content Presentation Rules
 
