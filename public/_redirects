@@ -48,26 +48,6 @@
 # mendarat di 404. Redirect diarahkan ke artikel Kilo Desktop yang hidup
 # (200) dan paling dekat topiknya.
 
-# Artikel lama yang dipindahkan ke draf.
-/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta /posts/ai-agent-adalah/ 301
-/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ /posts/ai-agent-adalah/ 301
-/posts/cloud-gpu-pricing-comparison-in-2025-blog /category/ai/ 301
-/posts/cloud-gpu-pricing-comparison-in-2025-blog/ /category/ai/ 301
-/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /category/ai/ 301
-/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /category/ai/ 301
-/posts/ai-2030-melampaui-imajinasi /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
-/posts/ai-2030-melampaui-imajinasi/ /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
-/posts/gemini-indonesia-launch /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
-/posts/gemini-indonesia-launch/ /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
-/posts/implementing-spec-driven-development-with-agentic-ai /posts/64-konsep-ai-software-engineer-bagian-1/ 301
-/posts/implementing-spec-driven-development-with-agentic-ai/ /posts/64-konsep-ai-software-engineer-bagian-1/ 301
-/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar /category/ai/ 301
-/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ /category/ai/ 301
-/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif /category/ai/ 301
-/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ /category/ai/ 301
-/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045 /category/ai/ 301
-/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ /category/ai/ 301
-
 # Redesign koran: rute demo/eksperimen dilebur ke halaman produksi.
 # /edisi dan /topik hanya ada di branch desain, tetapi redirect defensif
 # menjaga tautan lama di preview PR tetap mendarat di arsip yang benar.
@@ -317,3 +297,24 @@
 /tiga-model-ai-baru-kilo-desktop/ /posts/tiga-model-ai-baru-kilo-desktop/ 301
 /tren-internal-vibe-coding-platforms /posts/tren-internal-vibe-coding-platforms/ 301
 /tren-internal-vibe-coding-platforms/ /posts/tren-internal-vibe-coding-platforms/ 301
+
+# Artikel lama yang dipindahkan ke draf. Pertahankan aturan lama di atas saat
+# produksi hanya memproses 100 aturan pertama; middleware juga menangani rute ini.
+/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta /posts/ai-agent-adalah/ 301
+/posts/aico-community-gelar-workshop-bikin-ai-dari-nol-untuk-400-peserta/ /posts/ai-agent-adalah/ 301
+/posts/cloud-gpu-pricing-comparison-in-2025-blog /category/ai/ 301
+/posts/cloud-gpu-pricing-comparison-in-2025-blog/ /category/ai/ 301
+/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /category/ai/ 301
+/posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /category/ai/ 301
+/posts/ai-2030-melampaui-imajinasi /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
+/posts/ai-2030-melampaui-imajinasi/ /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
+/posts/gemini-indonesia-launch /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
+/posts/gemini-indonesia-launch/ /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
+/posts/implementing-spec-driven-development-with-agentic-ai /posts/64-konsep-ai-software-engineer-bagian-1/ 301
+/posts/implementing-spec-driven-development-with-agentic-ai/ /posts/64-konsep-ai-software-engineer-bagian-1/ 301
+/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar /category/ai/ 301
+/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ /category/ai/ 301
+/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif /category/ai/ 301
+/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ /category/ai/ 301
+/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045 /category/ai/ 301
+/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ /category/ai/ 301

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
+import { onRequest } from '../functions/_middleware.js';
 import { absolutizeFeedHtml } from '../src/utils/feed-html.ts';
 
 const preview = process.env.PREVIEW_URL ?? 'http://127.0.0.1:4321';
@@ -23,7 +24,10 @@ test('retired fragments are not published and old paths redirect to live content
     ['indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing', '/category/ai/'],
     ['ai-2030-melampaui-imajinasi', '/posts/keterampilan-manusia-berharga-era-agen-ai/'],
     ['gemini-indonesia-launch', '/posts/chatgpt-vs-gemini-vs-claude-2026/'],
-    ['implementing-spec-driven-development-with-agentic-ai', '/posts/64-konsep-ai-software-engineer-bagian-1/'],
+    [
+      'implementing-spec-driven-development-with-agentic-ai',
+      '/posts/64-konsep-ai-software-engineer-bagian-1/',
+    ],
     ['investasi-global-ai-diproyeksi-capai-usd-100-miliar', '/category/ai/'],
     ['komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif', '/category/ai/'],
     ['menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045', '/category/ai/'],
@@ -34,8 +38,20 @@ test('retired fragments are not published and old paths redirect to live content
     assert.ok(!sitemapXml.includes(`/posts/${slug}/</loc>`), slug);
     for (const prefix of ['', '/posts']) {
       for (const suffix of ['', '/']) {
-        const rule = `${prefix}/${slug}${suffix} ${destination} 301`;
+        const path = `${prefix}/${slug}${suffix}`;
+        const rule = `${path} ${destination} 301`;
         assert.ok(rules.has(rule), rule);
+        const request = new Request(`https://teknopulse.id${path}?ref=archive`);
+        const edge = await onRequest({
+          request,
+          next: () => assert.fail(`No middleware redirect for ${path}`),
+        });
+        assert.equal(edge.status, 301, path);
+        assert.equal(
+          edge.headers.get('location'),
+          `https://teknopulse.id${destination}?ref=archive`,
+          path
+        );
       }
     }
   }
