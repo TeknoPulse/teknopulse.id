@@ -41,17 +41,15 @@ test('retired fragments are not published and old paths redirect to live content
         const path = `${prefix}/${slug}${suffix}`;
         const rule = `${path} ${destination} 301`;
         assert.ok(rules.has(rule), rule);
-        const request = new Request(`https://teknopulse.id${path}?ref=archive`);
+        const request = new Request(
+          `https://pr-preview.teknopulse-id.pages.dev${path}?ref=archive`
+        );
         const edge = await onRequest({
           request,
           next: () => assert.fail(`No middleware redirect for ${path}`),
         });
         assert.equal(edge.status, 301, path);
-        assert.equal(
-          edge.headers.get('location'),
-          `https://teknopulse.id${destination}?ref=archive`,
-          path
-        );
+        assert.equal(edge.headers.get('location'), `${destination}?ref=archive`, path);
       }
     }
   }

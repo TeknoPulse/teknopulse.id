@@ -177,7 +177,10 @@ export async function onRequest(context) {
     : normalizedPath;
   const redirect = RETIRED_ARTICLES.get(retiredSlug);
   if (redirect) {
-    return Response.redirect(`https://${CANONICAL_HOST}${redirect}${query}`, 301);
+    return new Response(null, {
+      status: 301,
+      headers: { Location: `${redirect}${query}` },
+    });
   }
   if (LEGACY_SLUGS.includes(normalizedPath)) {
     const dest = `https://${CANONICAL_HOST}/posts${normalizedPath}/${query}`;
