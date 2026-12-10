@@ -76,8 +76,6 @@ Salah satu keputusan teknis yang paling sering muncul adalah memilih model. [Git
 2. **Evaluasi Berbasis Bukti (_Evaluation-Driven Development_):** Bangun metrik tolok ukur internal untuk mengukur akurasi model sebelum melakukan pembaruan dependensi AI di produksi.
 3. **Posisikan AI sebagai Draf Pertama:** Anggap hasil kecerdasan buatan sebagai rekan junior yang cerdas namun butuh peninjauan teliti dari insinyur senior.
 
-Artikel ini juga melengkapi [panduan spec-driven development dengan agentic AI](/posts/implementing-spec-driven-development-with-agentic-ai/) yang membahas penerapan spesifikasi, tool, dan API untuk workflow coding.
-
 Salah satu disiplin yang paling berguna dalam praktiknya adalah [teknik tracer bullet untuk menahan AI code slop](/posts/teknik-tracer-bullet-atasi-ai-code-slop/).
 
 ## Sumber

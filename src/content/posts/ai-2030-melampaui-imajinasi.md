@@ -7,7 +7,7 @@ tags: ['AI', 'Prediksi 2030', 'Etika Teknologi']
 category: AI
 author: 'TeknoPulse'
 coverImage: '../../assets/images/ai-2030-melampaui-imajinasi-16x9.png'
-draft: false
+draft: true
 ---
 
 Jakarta, 20 Agustus 2025 — Kecerdasan Buatan (AI) kini bukan lagi sekadar alat bantu, tetapi calon pengubah aturan main di berbagai industri. Menurut laporan **Stanford AI Index 2025**, sistem AI diperkirakan akan melampaui kapabilitas manusia dalam tugas-tugas tertentu pada awal dekade 2030. Hal ini diperkuat oleh riset McKinsey (Juli 2025) yang menyebutkan 40% perusahaan global telah mengintegrasikan AI generatif dalam proses inti bisnis mereka.

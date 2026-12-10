@@ -100,7 +100,7 @@ Kelemahannya: ChatGPT kadang terlalu percaya diri menjawab hal yang salah. Untuk
 
 Bagi pelajar, mahasiswa, dan siapa pun yang hidupnya menyala di Google Docs, Gemini adalah AI paling nyaman. Ia tinggal di dalam Gmail, Docs, dan Drive, jadi kamu bisa meminta ringkasan lampiran 40 halaman atau draf email tanpa pindah aplikasi. Jendela konteksnya hingga 1 juta token berarti satu percakapan bisa menampung materi kuliah satu semester.
 
-Untuk pasar Indonesia, Gemini punya nilai tambah yang jarang dimiliki pesaing: Google [meluncurkannya resmi di Indonesia](/posts/gemini-indonesia-launch/) dengan penyetelan khusus bahasa dan konteks lokal, sehingga jawabannya terasa lebih "ngeh" pada istilah sehari-hari. Aplikasinya gratis; kalau mau lebih, ada Google AI Plus Rp 75 ribu per bulan (dengan 400 GB penyimpanan) atau Google AI Pro Rp 309 ribu per bulan (5 TB) — belum termasuk pajak, jadi total di tagihan sekitar Rp 343 ribu dengan PPN 11%.
+Untuk pasar Indonesia, Gemini punya nilai tambah yang jarang dimiliki pesaing: Google meluncurkannya resmi di Indonesia dengan penyetelan khusus bahasa dan konteks lokal, sehingga jawabannya terasa lebih "ngeh" pada istilah sehari-hari. Aplikasinya gratis; kalau mau lebih, ada Google AI Plus Rp 75 ribu per bulan (dengan 400 GB penyimpanan) atau Google AI Pro Rp 309 ribu per bulan (5 TB) — belum termasuk pajak, jadi total di tagihan sekitar Rp 343 ribu dengan PPN 11%.
 
 Kelemahannya: kualitas jawaban sangat bergantung pada prompt, dan beberapa fitur riset terbaiknya hanya nyaman dipakai di aplikasi web, bukan ponsel kentang.
 

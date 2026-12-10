@@ -11,7 +11,7 @@ tags:
 category: Developer
 author: 'TeknoPulse'
 coverImage: '../../assets/images/implementing-spec-driven-development-with-agentic-ai-16x9.png'
-draft: false
+draft: true
 format: panduan-pembaca
 source:
   - name: 'GitHub Copilot documentation'

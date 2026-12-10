@@ -21,6 +21,12 @@ test('retired fragments are not published and old paths redirect to live content
     ],
     ['cloud-gpu-pricing-comparison-in-2025-blog', '/category/ai/'],
     ['indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing', '/category/ai/'],
+    ['ai-2030-melampaui-imajinasi', '/posts/keterampilan-manusia-berharga-era-agen-ai/'],
+    ['gemini-indonesia-launch', '/posts/chatgpt-vs-gemini-vs-claude-2026/'],
+    ['implementing-spec-driven-development-with-agentic-ai', '/posts/64-konsep-ai-software-engineer-bagian-1/'],
+    ['investasi-global-ai-diproyeksi-capai-usd-100-miliar', '/category/ai/'],
+    ['komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif', '/category/ai/'],
+    ['menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045', '/category/ai/'],
   ];
 
   for (const [slug, destination] of retired) {

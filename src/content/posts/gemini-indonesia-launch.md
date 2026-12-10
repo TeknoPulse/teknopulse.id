@@ -5,7 +5,7 @@ publishedAt: 2026-07-10T10:00:00+07:00
 tags: ['Gemini', 'Google', 'Bahasa Indonesia', 'Kecerdasan Buatan']
 category: AI
 author: 'TeknoPulse'
-draft: false
+draft: true
 coverImage: '../../assets/images/gemini-indonesia-launch-16x9.png'
 source:
   - name: 'Google Gemini 1.5 Pro Release Blog'

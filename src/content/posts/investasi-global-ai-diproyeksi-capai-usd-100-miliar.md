@@ -7,7 +7,7 @@ tags: ['AI', 'Policy']
 category: AI
 author: 'TeknoPulse'
 coverImage: '../../assets/images/investasi-global-ai-diproyeksi-capai-usd-100-miliar-16x9.png'
-draft: false
+draft: true
 ---
 
 Menko Airlangga sebut teknologi AI buka peluang lapangan kerja baru dengan proyeksi investasi mencapai Rp1,6 kuadriliun.

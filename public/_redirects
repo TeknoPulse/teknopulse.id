@@ -55,6 +55,18 @@
 /posts/cloud-gpu-pricing-comparison-in-2025-blog/ /category/ai/ 301
 /posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /category/ai/ 301
 /posts/indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /category/ai/ 301
+/posts/ai-2030-melampaui-imajinasi /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
+/posts/ai-2030-melampaui-imajinasi/ /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
+/posts/gemini-indonesia-launch /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
+/posts/gemini-indonesia-launch/ /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
+/posts/implementing-spec-driven-development-with-agentic-ai /posts/64-konsep-ai-software-engineer-bagian-1/ 301
+/posts/implementing-spec-driven-development-with-agentic-ai/ /posts/64-konsep-ai-software-engineer-bagian-1/ 301
+/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar /category/ai/ 301
+/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ /category/ai/ 301
+/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif /category/ai/ 301
+/posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ /category/ai/ 301
+/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045 /category/ai/ 301
+/posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ /category/ai/ 301
 
 # Redesign koran: rute demo/eksperimen dilebur ke halaman produksi.
 # /edisi dan /topik hanya ada di branch desain, tetapi redirect defensif
@@ -177,8 +189,8 @@
 /64-konsep-ai-software-engineer-bagian-1/ /posts/64-konsep-ai-software-engineer-bagian-1/ 301
 /agen-ai-bongkar-polisenantisitas-jaringan-saraf-goodfire /posts/agen-ai-bongkar-polisenantisitas-jaringan-saraf-goodfire/ 301
 /agen-ai-bongkar-polisenantisitas-jaringan-saraf-goodfire/ /posts/agen-ai-bongkar-polisenantisitas-jaringan-saraf-goodfire/ 301
-/ai-2030-melampaui-imajinasi /posts/ai-2030-melampaui-imajinasi/ 301
-/ai-2030-melampaui-imajinasi/ /posts/ai-2030-melampaui-imajinasi/ 301
+/ai-2030-melampaui-imajinasi /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
+/ai-2030-melampaui-imajinasi/ /posts/keterampilan-manusia-berharga-era-agen-ai/ 301
 /ai-agent-adalah /posts/ai-agent-adalah/ 301
 /ai-agent-adalah/ /posts/ai-agent-adalah/ 301
 /ai-eksekusi-andal-robotika-industri-standard-bots /posts/ai-eksekusi-andal-robotika-industri-standard-bots/ 301
@@ -231,14 +243,14 @@
 /fitur-baca-tab-chatgpt-otomasi-browser-dan-risiko-keamanan/ /posts/fitur-baca-tab-chatgpt-otomasi-browser-dan-risiko-keamanan/ 301
 /game-escape-room-rumah-visi-ai /posts/game-escape-room-rumah-visi-ai/ 301
 /game-escape-room-rumah-visi-ai/ /posts/game-escape-room-rumah-visi-ai/ 301
-/gemini-indonesia-launch /posts/gemini-indonesia-launch/ 301
-/gemini-indonesia-launch/ /posts/gemini-indonesia-launch/ 301
-/implementing-spec-driven-development-with-agentic-ai /posts/implementing-spec-driven-development-with-agentic-ai/ 301
-/implementing-spec-driven-development-with-agentic-ai/ /posts/implementing-spec-driven-development-with-agentic-ai/ 301
+/gemini-indonesia-launch /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
+/gemini-indonesia-launch/ /posts/chatgpt-vs-gemini-vs-claude-2026/ 301
+/implementing-spec-driven-development-with-agentic-ai /posts/64-konsep-ai-software-engineer-bagian-1/ 301
+/implementing-spec-driven-development-with-agentic-ai/ /posts/64-konsep-ai-software-engineer-bagian-1/ 301
 /indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing /category/ai/ 301
 /indonesia-harus-mandiri-kembangkan-ai-agar-tak-bergantung-teknologi-asing/ /category/ai/ 301
-/investasi-global-ai-diproyeksi-capai-usd-100-miliar /posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ 301
-/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ /posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ 301
+/investasi-global-ai-diproyeksi-capai-usd-100-miliar /category/ai/ 301
+/investasi-global-ai-diproyeksi-capai-usd-100-miliar/ /category/ai/ 301
 /iphone-lipat-indonesia-harga-spesifikasi /posts/iphone-lipat-indonesia-harga-spesifikasi/ 301
 /iphone-lipat-indonesia-harga-spesifikasi/ /posts/iphone-lipat-indonesia-harga-spesifikasi/ 301
 /keamanan-swarm-agen-ai-hugging-face /posts/keamanan-swarm-agen-ai-hugging-face/ 301
@@ -249,8 +261,8 @@
 /kilo-desktop-orkestrasi-agen-multi-repo/ /posts/kilo-desktop-orkestrasi-agen-multi-repo/ 301
 /komdigi-buka-rekrutmen-pandu-literasi-digital-2025 /posts/komdigi-buka-rekrutmen-pandu-literasi-digital-2025/ 301
 /komdigi-buka-rekrutmen-pandu-literasi-digital-2025/ /posts/komdigi-buka-rekrutmen-pandu-literasi-digital-2025/ 301
-/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif /posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ 301
-/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ /posts/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ 301
+/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif /category/ai/ 301
+/komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif/ /category/ai/ 301
 /ledakan-decision-models-revolusi-agen-ai /posts/ledakan-decision-models-revolusi-agen-ai/ 301
 /ledakan-decision-models-revolusi-agen-ai/ /posts/ledakan-decision-models-revolusi-agen-ai/ 301
 /mcp-adoption-indonesia /posts/mcp-adoption-indonesia/ 301
@@ -263,8 +275,8 @@
 /mengapa-alphafold-belum-selesaikan-pelipatan-protein/ /posts/mengapa-alphafold-belum-selesaikan-pelipatan-protein/ 301
 /mengapa-asisten-ai-selalu-setuju-sycophancy /posts/mengapa-asisten-ai-selalu-setuju-sycophancy/ 301
 /mengapa-asisten-ai-selalu-setuju-sycophancy/ /posts/mengapa-asisten-ai-selalu-setuju-sycophancy/ 301
-/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045 /posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ 301
-/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ /posts/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ 301
+/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045 /category/ai/ 301
+/menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045/ /category/ai/ 301
 /meraup-366-dolar-gumroad-tanpa-iklan-gloria-writers /posts/meraup-366-dolar-gumroad-tanpa-iklan-gloria-writers/ 301
 /meraup-366-dolar-gumroad-tanpa-iklan-gloria-writers/ /posts/meraup-366-dolar-gumroad-tanpa-iklan-gloria-writers/ 301
 /migrasi-cursor-kilo-code-kebebasan-model-ai /posts/migrasi-cursor-kilo-code-kebebasan-model-ai/ 301
