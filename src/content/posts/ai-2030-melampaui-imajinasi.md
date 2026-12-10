@@ -22,3 +22,5 @@ Dengan kemampuan belajar mandiri dan adaptasi cepat, AI berpotensi memecahkan ma
 
 **Kenapa penting:**  
 Bagi Indonesia, tren ini berarti dua hal: peluang percepatan ekonomi digital, dan keharusan memperkuat regulasi etika serta literasi AI. Tanpa arah kebijakan yang jelas, kita bisa tertinggal dalam inovasi atau malah terjebak pada dampak sosial yang sulit dikendalikan.
+
+Salah satu gejalanya sudah terlihat sekarang: [41 juta makalah yang makin sulit saling merujuk](/posts/paradoks-41-juta-makalah-ai-riset-ilmiah/).

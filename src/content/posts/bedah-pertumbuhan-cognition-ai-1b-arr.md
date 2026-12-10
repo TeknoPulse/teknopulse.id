@@ -81,6 +81,8 @@ Alih-alih terikat secara eksklusif pada satu penyedia model (seperti OpenAI atau
 2. **Ubah Metrik Nilai Menjadi Hasil Kerja:** Pikirkan kembali apakah model langganan per kursi masih relevan, ataukah pelanggan Anda lebih bersedia membayar berdasarkan pekerjaan yang berhasil diselesaikan.
 3. **Fokus pada Implementasi Nyata:** Satu studi kasus migrasi yang sukses dan teruji di industri ketat jauh lebih bernilai daripada seratus prototipe mainan.
 
+Perbandingan dengan perusahaan lain di gelombang yang sama ada di [bedah pertumbuhan Fireworks AI](/posts/bedah-pertumbuhan-fireworks-ai-1b-arr/).
+
 ## Sumber
 
 - Startup Riders — Ivan Landabaso: "Cognition: $0 to $1B ARR in under 3 years" — 7 Oktober 2026 — https://www.startupriders.com/p/cognition-growth-playbook

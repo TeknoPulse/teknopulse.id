@@ -45,6 +45,8 @@ Penemuan ART menunjukkan bahwa AI kini tidak sekadar membantu ilmuwan, tetapi be
 
 Laboratorium biologi molekuler Anthropic sendiri baru dibentuk pada musim semi 2026 dan beroperasi di kawasan Bay Area, San Francisco. Tim laboratorium menangani penelitian tingkat keselamat hayati BSL-1 dan BSL-2, serta tidak bekerja dengan patogen yang dapat menyerang manusia. Semua eksperimen validasi dilakukan oleh ilmuwan manusia, meskipun Anthropic tidak menutup kemungkinan bahwa suatu hari nanti Claude bisa mengoperasikan peralatan laboratorium secara mandiri dengan pengawasan yang tepat.
 
+Ledakan riset berbantuan AI ini punya sisi lain, yang dibahas di [paradoks 41 juta makalah](/posts/paradoks-41-juta-makalah-ai-riset-ilmiah/).
+
 ## Sumber
 
 - The Straits Times, "Anthropic touts AI-led biology discovery," 24 September 2026

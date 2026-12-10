@@ -43,6 +43,8 @@ Banyak kreator menunda perilisan karena merasa desain mereka kurang elegan atau 
 
 - **Fakta:** Pembeli tidak membayar polesan visual yang rumit; pembeli membayar **kecepatan solusi atas rasa sakit mereka**. Sebuah checklist ringkas 3 halaman yang dapat langsung dipraktikkan dalam 5 menit jauh lebih berharga daripada e-book tebal 50 halaman yang akhirnya hanya menumpuk tanpa pernah dibaca.
 
+Contoh lain ide musiman yang masih berupa usulan untuk diuji ada di [konsep escape room berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/).
+
 ### B. Kebohongan "Hasil Harus Terjadi Seketika (_Overnight Success_)"
 
 Ketika tautan produk tidak langsung menghasilkan ribuan klik dalam 48 jam, kita cenderung menyimpulkan bahwa ide kita gagal.
@@ -78,6 +80,8 @@ Uang senilai $27,93 dari 7 pembeli pertama mungkin tidak langsung mengubah kondi
 1. **Jauhkan Jari Anda dari Tombol Hapus:** Jika Anda sudah memiliki draf atau produk yang belum menghasilkan penjualan, beri waktu. Jangan biarkan suara keraguan diri menyabotase potensi karya Anda.
 2. **Kemas Solusi Spesifik:** Berhentilah mencoba menulis "ensiklopedia komprehensif". Ambil satu masalah sempit yang pernah Anda selesaikan, tuangkan solusinya ke dalam panduan praktis 3–10 halaman, dan rilis ke publik.
 3. **Fokus pada Manfaat Nyata bagi Pembaca:** Sederhana bukan berarti murahan. Sederhana berarti Anda menghargai waktu pembaca untuk langsung mendapatkan hasil yang mereka cari.
+
+Cara menyusun pesan yang menjual tanpa berlebihan dibahas lebih rinci di [formula hook copywriting](/posts/5-formula-hook-copywriting-menghasilkan-penjualan/).
 
 ## Sumber
 

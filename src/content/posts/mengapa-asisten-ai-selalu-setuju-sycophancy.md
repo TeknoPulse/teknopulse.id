@@ -41,6 +41,8 @@ Melalui buletin terbarunya, peneliti komunikasi sains dan pendiri The Slow AI, *
 
 Berikut adalah telaah mendalam mengapa asisten AI selalu menyetujui Anda dan bagaimana membangun **Literasi AI Kritis (_Critical AI Literacy_)** untuk menghentikan kebiasaan buruk tersebut. Bagi pembaca yang baru mulai bekerja dengan model bahasa, dasar-dasarnya bisa dibaca di [panduan prompting Claude Opus 5.5](/posts/panduan-prompting-claude-opus-55/); tema literasi digital juga pernah kami ulas pada [peluncuran pandu literasi digital Komdigi](/posts/komdigi-buka-rekrutmen-pandu-literasi-digital-2025/).
 
+Contoh menyusun instruksi yang spesifik ada di [panduan prompt presentasi ChatGPT](/posts/prompt-chatgpt-bikin-ppt/): brief yang jelas membuat model bekerja dari kebutuhan Anda, bukan menebak.
+
 ---
 
 ## 1. Akar Masalah: Jebakan Pelatihan RLHF (Reinforcement Learning from Human Feedback)

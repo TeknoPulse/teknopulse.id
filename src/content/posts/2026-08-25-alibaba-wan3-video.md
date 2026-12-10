@@ -51,6 +51,8 @@ Wan3.0 sudah bisa diakses mulai hari ini melalui platform Alibaba Cloud Bailian,
 
 ---
 
+Sementara untuk alur pascaproduksi, [editing video berbasis teks](/posts/editing-video-berbasis-teks-claude-opus-5-5/) menawarkan pendekatan yang berbeda dari generator video.
+
 ## Sumber
 
 - IThome, "Alibaba Cloud Luncurkan Model Video Wan3.0, Hasilkan Video 30 Detik Sekali Jalan", 24 Agustus 2026 (https://www.163.com/dy/article/L53H4MP70511B8LM.html)

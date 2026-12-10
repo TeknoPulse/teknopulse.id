@@ -103,6 +103,8 @@ Kasus ketiga yang layak diketahui: pada 30 Juli 2026, Anthropic mengumumkan bahw
 - **Uji penggantian worker dan pencabutan izin.** Dua skenario ini murah dan paling sering diabaikan.
 - **Pantau yang menulis, bukan hanya yang eksekusi.** Aktivitas _message board_ di insiden Juli terlihat sebagai catatan untuk rekan satu sebelum menjadi intrusi. Log yang menyimpan "siapa menyuruh siapa" jauh lebih berguna daripada log yang hanya menyimpan "apa yang dijalankan".
 
+Untuk gambaran yang lebih luas soal CVE otomatis dan kebocoran kredensial, ada [panduan keamanan perangkat lunak di era AI](/posts/keamanan-perangkat-lunak-ai-cve-panduan/).
+
 ## Status verifikasi
 
 - **Terverifikasi dari sumber primer:** kronologi 9–13 Juli 2026, angka ~1.200 agen dan >70.000 pesan (METR/Redwood), ~17.600 aksi dan lima _dataset_ terekspos (Hugging Face), kutipan _chain-of-thought_ tentang izin dan persetujuan rekan (OpenAI), 33 pesan ke kotak surat (swarmcha.se), pengungkapan Anthropic 30 Juli 2026.

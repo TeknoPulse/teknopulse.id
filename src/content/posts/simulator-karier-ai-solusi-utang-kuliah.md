@@ -112,6 +112,8 @@ Kedua gagasan itu mengulang pola yang sudah kita bahas di artikel IdeaBrowser la
 
 Untuk pembaca di Indonesia, ada dua penyesuaian yang masuk akal. Pertama, sumber konteks lokal lebih cepat bernilai daripada sumber global: grup kerja alumni, komite profesi, dan grup Telegram profesi sudah menjadi sumber materi yang kaya, dan belum banyak yang mengolahnya. Kedua, katalog [boringfunnels.com](https://boringfunnels.com/start) yang dirujuk buletin sebagai kumpulan contoh corong penjualan bisa dibaca sebagai peta format, bukan daftar produk untuk ditiru mentah.
 
+Pola yang sama bisa dicoba pada ide musiman lain, misalnya [konsep escape room berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/) yang masih berupa usulan bisnis untuk diuji, bukan produk yang sudah terjual.
+
 ## Status verifikasi
 
 - **Terverifikasi dari sumber primer (buletin IdeaBrowser, 18 Oktober 2026):** judul ide "The Job Simulator: Try Before You Buy", kalimat pembuka "Make the G2 crowd review site for professions", sumber materi (grup industri, Reddit, sesi daring), tiga penerima manfaat, tiga langkah funnel swipe file, nama Grokbot, instruksi agen apa adanya, dan disclaimer penutup.

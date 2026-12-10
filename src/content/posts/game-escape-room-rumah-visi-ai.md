@@ -141,6 +141,8 @@ Bagi tim yang ingin masuk, langkah paling realistis adalah memilih satu momentum
 
 ---
 
+Ide sejenis untuk pasar yang lebih serius ada di [simulator karier berbasis AI](/posts/simulator-karier-ai-solusi-utang-kuliah/).
+
 ## Sumber Rujukan
 
 - IdeaBrowser: _"Your house as a Halloween biz"_ — 11 Oktober 2026 — https://www.ideabrowser.com/emails/2026-10-11

@@ -30,6 +30,8 @@ Pemerintah percepat transformasi digital dengan AI Data Center di KEK Nongsa dan
 - Pantau metrik/penjelasan teknis lanjutan dari pemilik kebijakan/produk.
 - Siapkan pembaruan SOP atau konfigurasi internal bila implementasi diperluas.
 
+Visi 2045 ini bertemu dengan proyeksi yang lebih dekat di [AI 2030](/posts/ai-2030-melampaui-imajinasi/).
+
 ### Rujukan
 
 - Kemenko Perekonomian — https://www.ekon.go.id/publikasi/detail/6576/kecerdasan-artifisial-jadi-mesin-pertumbuhan-baru-pemerintah-mantapkan-langkah-transformasi-ekonomi-digital

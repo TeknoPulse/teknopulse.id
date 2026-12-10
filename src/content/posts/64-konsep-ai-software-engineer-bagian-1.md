@@ -68,6 +68,8 @@ Batas antara bot otomatisasi biasa dan agen AI terletak pada **derajat kebebasan
 - **Agen AI (_AI Agent_):** Diberikan tujuan akhir dan seperangkat perkakas (_tools_). Agen membaca galat, memutuskan membaca file tertentu, memodifikasi kode, menjalankan tes ulang, dan mengevaluasi apakah hasilnya sudah memenuhi kriteria selesai.
 - **Pencegahan Malapetaka:** Jangan pernah memberi agen akses ke perkakas tanpa batasan izin (_permissions_), kuota pengeluaran token, dan kondisi henti (_stopping conditions_). Aksi-aksi berdampak permanen (seperti penghapusan tabel basis data atau pembayaran finansial) wajib melewati gerbang persetujuan manusia (_human-in-the-loop_).
 
+Salah satu keputusan teknis yang paling sering muncul adalah memilih model. [GitHub Copilot HydraFusion](/posts/github-copilot-hydrafusion-vscode/) sekarang melakukannya otomatis di dalam editor.
+
 ## Pelajaran Praktis bagi Pengembang
 
 1. **Dekonstruksi Masalah Sebelum Memilih Model:** Jangan gunakan model penalaran termahal jika masalah Anda dapat diselesaikan dengan pencarian RAG sederhana.
@@ -75,6 +77,8 @@ Batas antara bot otomatisasi biasa dan agen AI terletak pada **derajat kebebasan
 3. **Posisikan AI sebagai Draf Pertama:** Anggap hasil kecerdasan buatan sebagai rekan junior yang cerdas namun butuh peninjauan teliti dari insinyur senior.
 
 Artikel ini juga melengkapi [panduan spec-driven development dengan agentic AI](/posts/implementing-spec-driven-development-with-agentic-ai/) yang membahas penerapan spesifikasi, tool, dan API untuk workflow coding.
+
+Salah satu disiplin yang paling berguna dalam praktiknya adalah [teknik tracer bullet untuk menahan AI code slop](/posts/teknik-tracer-bullet-atasi-ai-code-slop/).
 
 ## Sumber
 

@@ -27,6 +27,8 @@ Dirjen Komdigi ungkap sistem crawling AI untuk penelusuran konten melanggar UU I
 - Pantau metrik/penjelasan teknis lanjutan dari pemilik kebijakan/produk.
 - Siapkan pembaruan SOP atau konfigurasi internal bila implementasi diperluas.
 
+Sebagai konteks pasar dunia, ada [proyeksi investasi AI global hingga USD 100 miliar](/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/); angka itu bukan belanja Komdigi.
+
 ### Rujukan
 
 - CNBC Indonesia — https://www.cnbcindonesia.com/tech/20250924142149-37-669849/antisipasi-perkembangan-teknologi-komdigi-lakukan-hal-ini
