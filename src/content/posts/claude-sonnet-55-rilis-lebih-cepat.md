@@ -40,7 +40,7 @@ Bagi developer di Indonesia yang selama ini memanfaatkan Claude melalui berbagai
 
 Ditambah dengan kemampuan coding agentik yang kini bahkan melampaui Opus di beberapa benchmark, Sonnet 5.5 makin layak dipertimbangkan sebagai model utama untuk workload pengembangan perangkat lunak. Dengan harga yang tetap terjangkau dan performa yang melonjak, model ini berpotensi menjadi standar baru untuk coding assistant di level menengah.
 
-Efek sampingnya terasa di produksi konten: [editing video berbasis teks](/posts/editing-video-berbasis-teks-claude-opus-5-5/) jadi jauh lebih murah untuk dicoba.
+Di produksi konten, [editing video berbasis teks](/posts/editing-video-berbasis-teks-claude-opus-5-5/) menyunting video lewat transkrip, bukan timeline — alur yang bisa dicoba dengan model Claude terbaru.
 
 ## Sumber
 

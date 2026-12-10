@@ -55,7 +55,7 @@ ChatGPT bukan editor piksel seperti Photoshop — ia lebih mirip desainer instan
 | Ubah gaya jadi kartun, 3D, atau pas foto    | File RAW dan cetak ukuran besar         |
 | Tambahkan elemen sederhana (kacamata, topi) |                                         |
 
-Polanya begini: semakin spesifik perintahmu dan semakin bagus foto aslinya, semakin dekat hasilnya dengan bayanganmu. Sebaliknya, perintah yang samar tetap menghasilkan gambar yang tampak rapi — cuma saja bukan yang kamu maksud.
+Polanya begini: semakin spesifik perintahmu dan semakin bagus foto aslinya, semakin dekat hasilnya dengan bayanganmu. Sebaliknya, perintah yang samar tetap menghasilkan gambar yang tampak rapi — cuma saja bukan yang kamu maksud. Kalau kebutuhanmu lebih luas dari gambar, [cara memanfaatkan ChatGPT untuk pekerjaan sehari-hari](/posts/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari/) merangkum pemakaian teksnya.
 
 ## Persiapan: Akun dan Foto Asli yang Baik
 
@@ -162,5 +162,3 @@ Dan satu hal terakhir: wajah pada hasil edit memang bisa bergeser dari aslinya. 
 _Panduan ini terakhir dicek 15 September 2026: langkah dan fitur dari pusat bantuan resmi OpenAI, harga dari halaman resmi OpenAI untuk pasar Indonesia, serta batas kuota versi gratis dari laporan pengguna karena OpenAI tidak mengumumkan angka resminya. Fitur, menu, dan kuota bisa berubah — jika langkah di artikel ini sudah berbeda di aplikasimu, kabari kami agar kami perbarui. Artikel ini tidak memuat tautan afiliasi._
 
 _Ingin melatih dasar-dasarnya dulu? Mulai dari [panduan menggunakan ChatGPT untuk kerja dan belajar sehari-hari](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/), cek apa saja yang [gratis di ChatGPT versi terbaru](/posts/2026-08-11-openai-chatgpt-gratis-tanpa-batas/), bandingkan pilihan edit foto AI lain di [daftar 10 AI terbaik 2026](/posts/ai-terbaik-2026/), atau lihat [7 aplikasi edit foto AI terbaik](/posts/aplikasi-edit-foto-ai/) untuk perbandingan antar-aplikasi beserta harganya. [Direktori AI tools](/ai-tools/) kami juga mengelompokkan pilihan AI per kategori — dari chatbot sampai desain — kalau kamu ingin menjelajah lebih luas. Analisis tren fitur seperti ini juga kami bahas lebih dalam di kategori [Insights](/category/insights/)._
-
-Kalau kebutuhan Anda lebih luas dari gambar, [cara memanfaatkan ChatGPT untuk pekerjaan sehari-hari](/posts/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari/) merangkum pemakaian teksnya.

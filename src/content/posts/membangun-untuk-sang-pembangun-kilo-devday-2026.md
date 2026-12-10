@@ -55,10 +55,9 @@ Refleksi penutup dari Kilo menyuarakan optimisme mendalam terhadap masa depan te
 
 - Desainer kini mampu menyusun prototipe interaktif fungsional.
 - Manajer produk mampu mengotomatiskan alur kerja analitik internal.
+- Konsultan dan pendiri bisnis non-teknis dapat meluncurkan produk digital pertama mereka secara mandiri.
 
 Untuk tugas berulang yang tidak butuh agen, banyak tim justru memulai dari [otomasi kerja tanpa kode](/posts/n8n-untuk-pemula/), yang biaya dan risikonya jauh lebih kecil.
-
-- Konsultan dan pendiri bisnis non-teknis dapat meluncurkan produk digital pertama mereka secara mandiri.
 
 Tugas para penyedia devtools modern bukan lagi mempertahankan kompleksitas elitis, melainkan merancang jembatan yang memungkinkan setiap ide diwujudkan menjadi kode yang aman, cepat, dan siap rilis.
 

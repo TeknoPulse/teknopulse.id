@@ -58,7 +58,7 @@ Di luar HydraFusion, pembaruan September 2026 untuk VS Code dan Copilot juga mem
 
 Intinya, ekosistem asisten kode AI sedang bergerak dari sekadar autocomplete menuju ke arah orkestrasi otomatis yang lebih kompleks. HydraFusion di VS Code adalah salah satu bukti nyata dari pergeseran ini.
 
-Daftar lengkap konsep yang perlu dikuasai sebelum mengandalkan model otomatis ada di [panduan 64 konsep AI untuk engineer](/posts/64-konsep-ai-software-engineer-bagian-1/).
+Dasarnya bisa dimulai dari [pengantar 64 konsep AI untuk engineer, bagian 1](/posts/64-konsep-ai-software-engineer-bagian-1/).
 
 ## Sumber
 

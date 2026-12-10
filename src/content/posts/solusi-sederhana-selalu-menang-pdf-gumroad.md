@@ -43,7 +43,7 @@ Banyak kreator menunda perilisan karena merasa desain mereka kurang elegan atau 
 
 - **Fakta:** Pembeli tidak membayar polesan visual yang rumit; pembeli membayar **kecepatan solusi atas rasa sakit mereka**. Sebuah checklist ringkas 3 halaman yang dapat langsung dipraktikkan dalam 5 menit jauh lebih berharga daripada e-book tebal 50 halaman yang akhirnya hanya menumpuk tanpa pernah dibaca.
 
-Contoh lain produk musiman yang dijual dengan sederhana ada di [escape room berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/).
+Contoh lain ide musiman yang masih berupa usulan untuk diuji ada di [konsep escape room berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/).
 
 ### B. Kebohongan "Hasil Harus Terjadi Seketika (_Overnight Success_)"
 
