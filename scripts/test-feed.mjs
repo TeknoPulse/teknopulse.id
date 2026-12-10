@@ -68,6 +68,47 @@ test('robots.txt advertises only the primary XML sitemap', async () => {
   assert.deepEqual(sitemaps, ['Sitemap: https://teknopulse.id/sitemap-index.xml']);
 });
 
+test('retired news redirects directly to published content without leaking preview traffic', async () => {
+  const redirects = await readFile(new URL('../dist/_redirects', import.meta.url), 'utf8');
+  const newsRules = redirects.split('# Artikel bergaya berita yang dipindahkan ke draf;')[1];
+  assert.ok(newsRules, 'Expected retired news redirect rules');
+  const retired = [...newsRules.matchAll(/^\/posts\/([^/\s]+) (\S+) 301$/gm)].map(
+    ([, slug, path]) => [slug, path]
+  );
+  assert.ok(retired.some(([slug]) => slug === 'chatgpt-gpt6-intelligent-ui-gratis'));
+
+  const sitemap = await fetch(new URL('/sitemap-0.xml', preview));
+  assert.ok(sitemap.ok);
+  const sitemapXml = await sitemap.text();
+  async function assertRedirect(slug, destination) {
+    for (const prefix of ['', '/posts']) {
+      for (const suffix of ['', '/']) {
+        const path = `${prefix}/${slug}${suffix}`;
+        const edge = await onRequest({
+          request: new Request(`https://pr-preview.teknopulse-id.pages.dev${path}?ref=archive`),
+          next: () => assert.fail(`No middleware redirect for ${path}`),
+        });
+        assert.equal(edge.status, 301, path);
+        assert.equal(edge.headers.get('location'), `${destination}?ref=archive`, path);
+      }
+    }
+  }
+
+  for (const [slug, destination] of retired) {
+    assert.ok(!items.some(({ id }) => id.endsWith(`/posts/${slug}/`)), slug);
+    assert.ok(!sitemapXml.includes(`/posts/${slug}/</loc>`), slug);
+    await assertRedirect(slug, destination);
+  }
+  await assertRedirect('2026-08-26-hugging-face-dijual', '/category/ai/');
+
+  for (const destination of new Set(retired.map(([, path]) => path))) {
+    assert.ok(sitemapXml.includes(`${destination}</loc>`), destination);
+    const target = await fetch(new URL(destination, preview), { redirect: 'manual' });
+    assert.equal(target.status, 200, destination);
+    await target.body.cancel();
+  }
+});
+
 test('content_html contains rendered article markup', () => {
   assert.ok(items.length > 0, 'Expected published posts');
   for (const item of items) {

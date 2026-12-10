@@ -5,7 +5,7 @@ publishedAt: 2026-08-08T06:00:00+07:00
 tags: ['AI', 'Stanford', 'Bioteknologi', 'Virologi']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-08-ai-stanford-rancang-virus-bakteriofag-16x9.png'
 ---
 

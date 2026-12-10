@@ -5,7 +5,7 @@ publishedAt: 2026-09-01T17:00:00+07:00
 tags: ['Apple', 'Tim Cook', 'Teknologi', 'CEO']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-01-apple-tim-cook-resigns-ceo-16x9.png'
 ---
 

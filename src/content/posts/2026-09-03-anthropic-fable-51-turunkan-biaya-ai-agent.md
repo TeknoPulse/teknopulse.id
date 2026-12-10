@@ -5,7 +5,7 @@ publishedAt: 2026-09-03T09:00:00+07:00
 tags: ['AI', 'Anthropic', 'Claude', 'Tech']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-03-anthropic-fable-51-turunkan-biaya-ai-agent-16x9.png'
 ---
 

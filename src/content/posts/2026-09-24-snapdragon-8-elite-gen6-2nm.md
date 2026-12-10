@@ -5,7 +5,7 @@ publishedAt: 2026-09-24T06:00:00+07:00
 tags: ['Qualcomm', 'Snapdragon', 'Chip 2nm', 'AI Mobile', 'Smartphone']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-24-snapdragon-8-elite-gen6-2nm-16x9.png'
 ---
 

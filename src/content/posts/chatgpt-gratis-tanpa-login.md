@@ -44,11 +44,11 @@ Satu kejujuran metode sebelum lanjut: saat artikel ini diperbarui (21 Oktober 20
 
 Sebelum masuk lebih jauh, satu pembeda yang paling sering bikin pembaca salah alamat: **"tanpa login" itu soal akses, "tanpa batas" itu soal kuota.** Keduanya bukan sinonim, dan keduanya diatur kebijakan yang berbeda oleh OpenAI.
 
-| Yang kamu cari                                  | Istilah yang tepat      | Di mana kami bahas                                                                                         |
-| ----------------------------------------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Mengobrol tanpa membuat akun sama sekali        | ChatGPT **tanpa login** | Artikel ini — akses, fitur terkunci, dan risikonya                                                         |
-| Kuota chat teks yang tidak lagi dibatasi harian | ChatGPT **tanpa batas** | [Liputan terpisah soal kebijakan kuota Agustus 2026](/posts/2026-08-11-openai-chatgpt-gratis-tanpa-batas/) |
-| Keduanya sekaligus: tanpa akun dan tanpa kuota  | Tidak ada               | Tanpa akun, fitur berat tetap berkuota paling ketat                                                        |
+| Yang kamu cari                                  | Istilah yang tepat      | Di mana kami bahas                                  |
+| ----------------------------------------------- | ----------------------- | --------------------------------------------------- |
+| Mengobrol tanpa membuat akun sama sekali        | ChatGPT **tanpa login** | Artikel ini — akses, fitur terkunci, dan risikonya  |
+| Kuota chat teks yang tidak lagi dibatasi harian | ChatGPT **tanpa batas** | Berlaku untuk chat teks                             |
+| Keduanya sekaligus: tanpa akun dan tanpa kuota  | Tidak ada               | Tanpa akun, fitur berat tetap berkuota paling ketat |
 
 Kombinasi ketiga itulah yang paling sering dicari orang lewat kata kunci "model ai gratis tanpa login", jadi mari jujur: **tidak ada jalur resmi yang memberi keduanya penuh.** Yang tanpa akun tetap dibatasi pada fitur ringan; yang tanpa batas chat teks tetap menuntut akun untuk membuka fitur lainnya. Kalau kamu menemukan situs yang menjanjikan "ChatGPT tanpa login dan tanpa batas", itu justru tanda paling kuat bahwa situs tersebut bukan ChatGPT — dan bagian risiko di bawah menjelaskan kenapa itu berbahaya.
 
@@ -93,4 +93,4 @@ Singkatnya: tanpa akun itu untuk mencicipi; dengan akun itu untuk memakai. Dafta
 
 Contoh konkret: mahasiswa yang mengerjakan tugas kelompok sepanjang minggu butuh riwayat dan konteks yang menempel — akun wajib. Orang yang sekadar mau translate satu kalimat atau minta ide hadiah ulang tahun — tanpa akun cukup. Freelancer yang mulai pakai AI untuk draf klien tiap hari — sebaiknya sejak awal pakai akun (dan kenali aturan privasinya), supaya kerjanya tidak hilang dan kebiasaan aman terbentuk dari hari pertama.
 
-Soal kuota, kabar baiknya: sejak OpenAI menghapus batas chat teks untuk pengguna gratis pada Agustus 2026, akun gratis sudah jauh lebih longgar dibanding dulu — [liputan lengkapnya di sini](/posts/2026-08-11-openai-chatgpt-gratis-tanpa-batas/). Dan kalau akhirnya butuh lebih, paket berbayar mulai dari **ChatGPT Go Rp75.000/bulan** bisa dibayar pakai GoPay atau DANA — [panduan lengkapnya](/posts/cara-bayar-chatgpt-gopay-dana/) kami tulis terpisah. Untuk alternatif gratis lain, termasuk DeepSeek yang gratis penuh di aplikasinya, lihat [daftar AI terbaik 2026](/posts/ai-terbaik-2026/) kami. Kalau kamu masih menyamakan istilah, [apa itu AI generatif dan bedanya dengan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) menjelaskannya tanpa istilah teknis.
+Soal kuota, kabar baiknya: sejak OpenAI menghapus batas chat teks untuk pengguna gratis pada Agustus 2026, akun gratis sudah jauh lebih longgar dibanding dulu. Dan kalau akhirnya butuh lebih, paket berbayar mulai dari **ChatGPT Go Rp75.000/bulan** bisa dibayar pakai GoPay atau DANA — [panduan lengkapnya](/posts/cara-bayar-chatgpt-gopay-dana/) kami tulis terpisah. Untuk alternatif gratis lain, termasuk DeepSeek yang gratis penuh di aplikasinya, lihat [daftar AI terbaik 2026](/posts/ai-terbaik-2026/) kami. Kalau kamu masih menyamakan istilah, [apa itu AI generatif dan bedanya dengan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) menjelaskannya tanpa istilah teknis.

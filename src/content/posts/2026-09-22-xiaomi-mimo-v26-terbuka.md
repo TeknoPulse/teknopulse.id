@@ -5,7 +5,7 @@ publishedAt: 2026-09-22T17:00:00+07:00
 tags: ['AI', 'Open Source', 'Xiaomi', 'Machine Learning']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-22-xiaomi-mimo-v26-terbuka-16x9.png'
 ---
 

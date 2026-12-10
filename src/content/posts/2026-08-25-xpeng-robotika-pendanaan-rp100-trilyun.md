@@ -5,7 +5,7 @@ publishedAt: 2026-08-25T17:00:00+07:00
 tags: ['Robotika', 'XPeng', 'AI Fisik', 'Humanoid', 'Pendanaan']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-25-xpeng-robotika-pendanaan-rp100-trilyun-16x9.png'
 ---
 

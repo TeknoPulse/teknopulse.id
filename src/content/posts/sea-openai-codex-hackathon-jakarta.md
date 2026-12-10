@@ -5,7 +5,7 @@ publishedAt: 2026-09-18T09:00:00+07:00
 tags: ['AI', 'OpenAI', 'Hackathon', 'Tech News']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/sea-openai-codex-hackathon-jakarta-16x9.png'
 format: 'berita'
 metaDescription: 'Hackathon Sea x OpenAI digelar di Jakarta pada 7 November 2026. 30 tim developer berebut hadiah utama US$30.000 — cek syarat dan cara daftarnya di sini.'

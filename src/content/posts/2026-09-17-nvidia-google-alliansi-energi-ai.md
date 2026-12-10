@@ -5,7 +5,7 @@ publishedAt: 2026-09-17T17:00:00+07:00
 tags: ['AI', 'Nvidia', 'Google', 'Energi', 'Data Center', 'Tech Business']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-17-nvidia-google-alliansi-energi-ai-16x9.png'
 ---
 

@@ -5,7 +5,7 @@ publishedAt: 2026-10-15T06:22:00+07:00
 tags: ['GitHub', 'VS Code', 'AI Coding', 'Developer Tools']
 category: Developer
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 slug: 'github-copilot-hydrafusion-vscode'
 metaDescription: 'GitHub Copilot Hadirkan HydraFusion di VS Code, otomatis pilih model AI & pola kerja untuk pengodean. Tersedia untuk Pro, Pro+, Business, Enterprise.'
 coverImage: '../../assets/images/2026-10-15-github-copilot-hydrafusion-vscode-16x9.png'

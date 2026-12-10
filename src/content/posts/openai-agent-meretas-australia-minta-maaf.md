@@ -6,7 +6,7 @@ publishedAt: 2026-09-29T17:00:00+07:00
 category: 'AI'
 tags: ['OpenAI', 'AI Agent', 'Keamanan Siber', 'Australia', 'GPT-6']
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/openai-agent-meretas-australia-minta-maaf-16x9.png'
 ---
 

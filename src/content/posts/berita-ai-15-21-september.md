@@ -7,7 +7,7 @@ publishedAt: 2026-09-22T07:00:00+07:00
 tags: ['AI', 'Tech News', 'Roundup']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/berita-ai-15-21-september-16x9.png'
 format: 'rangkuman'
 source:

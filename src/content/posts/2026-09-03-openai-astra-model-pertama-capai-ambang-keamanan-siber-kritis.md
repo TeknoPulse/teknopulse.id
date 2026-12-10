@@ -5,7 +5,7 @@ publishedAt: 2026-09-03T17:00:00+07:00
 tags: ['AI', 'Keamanan Siber', 'OpenAI']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-03-openai-astra-model-pertama-capai-ambang-keamanan-siber-kritis-16x9.png'
 ---
 

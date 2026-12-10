@@ -5,7 +5,7 @@ publishedAt: 2026-08-09T17:00:00+07:00
 tags: ['AI', 'Google', 'DeepMind', 'Tech']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-09-gemini-era-ends-deepmind-leadership-shakeup-16x9.png'
 ---
 

@@ -6,7 +6,7 @@ updatedAt: 2026-09-15T00:15:00+07:00
 tags: ['AI', 'OpenAI', 'ChatGPT', 'Gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-11-openai-chatgpt-gratis-tanpa-batas-16x9.png'
 ---
 

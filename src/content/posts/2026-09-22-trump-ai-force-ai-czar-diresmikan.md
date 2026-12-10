@@ -5,7 +5,7 @@ publishedAt: 2026-09-22T06:03:00+07:00
 tags: ['AI', 'Policy', 'Amerika Serikat']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-22-trump-ai-force-ai-czar-diresmikan-16x9.png'
 ---
 

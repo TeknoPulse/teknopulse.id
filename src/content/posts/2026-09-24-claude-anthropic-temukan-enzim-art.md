@@ -5,7 +5,7 @@ publishedAt: 2026-09-24T17:00:00+07:00
 tags: ['AI', 'Biomedis', 'Anthropic', 'Genomik']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-24-claude-anthropic-temukan-enzim-art-16x9.png'
 ---
 

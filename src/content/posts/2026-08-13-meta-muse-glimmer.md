@@ -5,7 +5,7 @@ publishedAt: 2026-08-13T17:00:00+07:00
 tags: ['AI', 'Meta', 'Open Source', 'Machine Learning']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-13-meta-muse-glimmer-16x9.png'
 ---
 

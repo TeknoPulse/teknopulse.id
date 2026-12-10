@@ -5,7 +5,7 @@ publishedAt: 2026-09-01T09:00:00+07:00
 tags: ['Apple', 'iPhone', 'AI', 'Teknologi']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-01-apple-ceo-john-ternus-foldable-iphone-16x9.png'
 ---
 

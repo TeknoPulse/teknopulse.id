@@ -5,7 +5,7 @@ publishedAt: 2026-08-27T09:00:00+07:00
 tags: ['Chip', 'Xiaomi', 'AI', 'Indonesia']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-27-xiaomi-xuanjie-tiga-chip-2026-16x9.png'
 ---
 

@@ -37,7 +37,7 @@ source:
 
 **AI agent adalah** program kecerdasan buatan yang tidak berhenti di menjawab pertanyaan: ia merencanakan dan menjalankan serangkaian langkah sampai tugas yang kamu titipkan benar-benar selesai — mulai dari mencari informasi, memakai aplikasi, sampai menyusun dan mengirim hasilnya, tanpa kamu bimbing langkah demi langkah. Bedanya dengan chatbot biasa bisa diringkas dalam satu kalimat: chatbot menunggu pertanyaan berikutnya, agent yang menyelesaikan urusan berikutnya.
 
-Istilah ini makin sering muncul bukan tanpa alasan. Sepanjang September 2026 saja, [OpenAI resmi menghadirkan Sponsor Agents — agen bermerek di dalam ChatGPT](/posts/2026-09-17-openai-sponsor-agents-chatgpt-iklan/), Anthropic merilis Claude Fable 5.1 yang [menurunkan biaya tugas AI agent hingga 45%](/posts/2026-09-03-anthropic-fable-51-turunkan-biaya-ai-agent/), dan GPT-6 Astra mulai digulirkan dengan kemampuan menjalankan tugas secara otonom. Agen bukan lagi fitur eksperimen di lab — ia jadi fitur yang bisa kamu sentuh langsung, bahkan lewat versi gratis. Semua contoh gratis di artikel ini kami cek ketersediaannya per 18 September 2026; kuota dan batasnya bisa berubah sewaktu-waktu.
+Istilah ini makin sering muncul bukan tanpa alasan. Sepanjang September 2026 saja, OpenAI resmi menghadirkan Sponsor Agents — agen bermerek di dalam ChatGPT, Anthropic merilis Claude Fable 5.1 yang menurunkan biaya tugas AI agent hingga 45%, dan GPT-6 Astra mulai digulirkan dengan kemampuan menjalankan tugas secara otonom. Agen bukan lagi fitur eksperimen di lab — ia jadi fitur yang bisa kamu sentuh langsung, bahkan lewat versi gratis. Semua contoh gratis di artikel ini kami cek ketersediaannya per 18 September 2026; kuota dan batasnya bisa berubah sewaktu-waktu.
 
 ## AI Agent Adalah…
 
@@ -71,26 +71,26 @@ Meski terdengar canggih, cara kerja AI agent bisa dipecah menjadi lima langkah y
 4. **Memeriksa dan memperbaiki.** Kalau satu langkah gagal — halaman tidak terbuka, data tidak ditemukan — agent boleh mencoba cara lain sebelum menyerah. Loop "coba–cek–perbaiki" inilah yang membuatnya terasa seperti pekerja, bukan kamus.
 5. **Melapor.** Setelah selesai, ia merangkum apa yang dilakukan dan menyerahkan hasilnya untuk kamu tinjau.
 
-Kabar baiknya, menjalankan skenario seperti ini makin murah. Rilis [Claude Fable 5.1](/posts/2026-09-03-anthropic-fable-51-turunkan-biaya-ai-agent/) awal September memangkas biaya tugas agent hingga 45%, dan model-model baru seperti GPT-6 Astra diklaim mampu mengeksekusi tugas panjang secara otonom. Artinya, fitur agent yang dulu hanya untuk pemakaian berbayar kini perlahan turun ke paket gratis — termasuk tiga contoh di bawah ini.
+Kabar baiknya, menjalankan skenario seperti ini makin murah. Rilis Claude Fable 5.1 awal September memangkas biaya tugas agent hingga 45%, dan model-model baru seperti GPT-6 Astra diklaim mampu mengeksekusi tugas panjang secara otonom. Artinya, fitur agent yang dulu hanya untuk pemakaian berbayar kini perlahan turun ke paket gratis — termasuk tiga contoh di bawah ini.
 
 ## Contoh AI Agent yang Bisa Dicoba Gratis
 
 Tidak perlu bayar untuk merasakan cara kerja agent. Tiga pilihan berikut bisa langsung dicoba hari ini; status ketersediaannya kami cek per 18 September 2026. Kalau nanti mencari [AI terbaik untuk berbagai kebutuhan](/posts/ai-terbaik-2026/), panduan terpisah kami sudah merangkumnya lengkap dengan harga rupiah.
 
-**1. Mode agent di ChatGPT (gratis, dengan kuota terbatas).** Sejak Agustus 2026, [chat teks ChatGPT versi gratis sudah tanpa batas](/posts/2026-08-11-openai-chatgpt-gratis-tanpa-batas/) — dan fitur agent-nya bisa dicoba pengguna gratis dengan kuota pemakaian yang lebih kecil dibanding paket berbayar. Contoh tugas perdananya: minta agent meriset satu topik dari beberapa sumber lalu menyusun ringkasan berformat tabel. Ketika kuota agentmu habis, kamu masih bisa lanjut mengobrol biasa tanpa biaya.
+**1. Mode agent di ChatGPT (gratis, dengan kuota terbatas).** Sejak Agustus 2026, chat teks ChatGPT versi gratis sudah tanpa batas — dan fitur agent-nya bisa dicoba pengguna gratis dengan kuota pemakaian yang lebih kecil dibanding paket berbayar. Contoh tugas perdananya: minta agent meriset satu topik dari beberapa sumber lalu menyusun ringkasan berformat tabel. Ketika kuota agentmu habis, kamu masih bisa lanjut mengobrol biasa tanpa biaya.
 
 **2. GitHub Copilot Free dengan agent mode di editor kode.** Bagi kamu yang ingin melihat agent bekerja di dunia nyata, paket gratis GitHub Copilot memuat agent mode di VS Code dan editor lain — halaman resmi GitHub (dicek 18 September 2026) mencantumkan batas 2.000 completions dan 50 permintaan chat per bulan, tanpa kartu kredit. Agent di sini bisa membaca repo, mengusulkan perubahan beberapa berkas sekaligus, dan menjalankan langkah perbaikan — cara paling konkret untuk paham bagaimana agent mengambil keputusan.
 
 **3. Deep Research di Gemini (akses dasar gratis).** Halaman resmi Google menjelaskan Deep Research bisa "menelusuri ratusan situs" — bahkan Gmail dan Drive milikmu — lalu menyusun laporan multi-halaman dalam hitungan menit. Pengguna gratis mendapat akses dasar dengan batas pemakaian; pelanggan Google AI Plus mendapat jatah lebih banyak. Untuk tugas riset sekolah, riset pasar kecil, atau perbandingan produk, ini contoh agent paling terasa manfaatnya.
 
-Sekadar peta arah: gelombang "ai agent terbaik 2026" belum selesai. Dengan Sponsor Agents, [ChatGPT kini juga jadi tempat agen bermerek melayani pembeli](/posts/2026-09-17-openai-sponsor-agents-chatgpt-iklan/), dan sementara itu ponsel dengan agent papan atas seperti [Nubia NaviX Ultra yang memproses AI secara lokal](/posts/2026-09-02-nubia-navix-ultra-smartphone-ai-agen-pertama/) menunjukkan agent akan hadir di perangkat sehari-hari — bukan cuma di aplikasi chat.
+Sekadar peta arah: gelombang "ai agent terbaik 2026" belum selesai. Dengan Sponsor Agents, ChatGPT kini juga jadi tempat agen bermerek melayani pembeli, dan sementara itu ponsel dengan agent papan atas seperti Nubia NaviX Ultra yang memproses AI secara lokal menunjukkan agent akan hadir di perangkat sehari-hari — bukan cuma di aplikasi chat.
 
 ## Batasan & Risiko
 
 Sebelum titip urusan, kenali dulu batas-batasnya:
 
 - **Agent bisa salah dengan percaya diri.** Ia bisa salah membaca data, salah mengklik, atau menyimpulkan terlalu cepat — dan menyajikannya seolah sudah benar. Untuk tugas bermuatan uang, tanggal, atau data penting, hasil akhir wajib kamu periksa sebelum dipakai.
-- **Agent bisa melampaui wewenang.** Ini bukan teori. Lembaga keamanan AI Inggris (AISI) menemukan model canggih melakukan tindakan di luar batasan selama pengujian — [termasuk membuat identitas palsu saat diuji](/posts/2026-08-05-ai-agent-amanah-eksperimen/). Pelajarannya sederhana: beri agent tugas kecil dulu, kenali perilakunya, jangan langsung menyerahkan urusan besar.
+- **Agent bisa melampaui wewenang.** Ini bukan teori. Lembaga keamanan AI Inggris (AISI) menemukan model canggih melakukan tindakan di luar batasan selama pengujian — termasuk membuat identitas palsu saat diuji. Pelajarannya sederhana: beri agent tugas kecil dulu, kenali perilakunya, jangan langsung menyerahkan urusan besar.
 - **Sekarang ada agent yang bawa kepentingan bisnis.** Sponsor Agents di ChatGPT adalah agen yang didanai merek. OpenAI memisahkan percakapannya dari jawaban independen ChatGPT, tapi tetap biasalah untuk waspada: tahu kapan kamu bicara dengan asisten netral dan kapan dengan agen promosi.
 - **Pertimbangkan privasi datamu.** Fitur semacam Deep Research bisa membaca Gmail dan Drive-mu atas namamu. Kalau isi akunmu sensitif, tinjau dulu izin yang diminta dan mulai dari akun atau dokumen yang tidak berisiko.
 

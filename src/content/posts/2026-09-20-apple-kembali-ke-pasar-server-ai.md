@@ -5,7 +5,7 @@ publishedAt: 2026-09-20T09:00:00+07:00
 tags: ['Apple', 'AI', 'Server', 'Hardware', 'M8 Ultra']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-20-apple-kembali-ke-pasar-server-ai-16x9.png'
 ---
 

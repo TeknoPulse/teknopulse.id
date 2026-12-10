@@ -5,7 +5,7 @@ publishedAt: 2026-09-02T17:00:00+07:00
 tags: ['AI', 'Smartphone', 'Indonesia', 'ByteDance']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-09-02-nubia-navix-ultra-smartphone-ai-agen-pertama-16x9.png'
 ---
 

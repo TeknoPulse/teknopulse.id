@@ -5,7 +5,7 @@ publishedAt: 2026-08-24T17:00:00+07:00
 tags: ['AI', 'NVIDIA', 'Tech']
 category: 'AI'
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-24-nvidia-arc-agi-3-avo-16x9.png'
 ---
 

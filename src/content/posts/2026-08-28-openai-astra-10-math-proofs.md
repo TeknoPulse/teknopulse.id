@@ -5,7 +5,7 @@ publishedAt: 2026-08-28T06:00:00+07:00
 tags: ['AI', 'Matematika', 'OpenAI']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-28-openai-astra-10-math-proofs-16x9.png'
 ---
 

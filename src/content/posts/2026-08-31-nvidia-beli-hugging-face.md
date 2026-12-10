@@ -7,7 +7,7 @@ updatedAt: 2026-09-14T06:00:00+07:00
 tags: ['AI', 'Nvidia', 'Hugging Face', 'Open Source']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-31-nvidia-beli-hugging-face-16x9.png'
 format: 'berita'
 source:

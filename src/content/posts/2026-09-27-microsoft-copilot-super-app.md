@@ -5,7 +5,7 @@ publishedAt: 2026-09-27T06:00:00+07:00
 tags: ['AI', 'Microsoft', 'Teknologi']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/microsoft-copilot-super-app-16x9.png'
 ---
 

@@ -31,7 +31,7 @@ Di balik interaksi sederhana itu bekerja tumpukan berlapis yang terdiri dari mod
 
 Berikut adalah dekonstruksi pilar-pilar penting dari bagian pertama panduan arsitektur System Design One.
 
-Konsep arsitektur ini juga relevan untuk developer frontend yang mengikuti [rilis stabil React 19.3](/posts/2026-09-27-react-19-subscription/) — terutama pola workflow dan tooling modern.
+Konsep arsitektur ini juga relevan untuk developer frontend yang mengikuti rilis stabil React 19.3 — terutama pola workflow dan tooling modern.
 
 ## 1. LLM (Large Language Models): Prediksi Token, Bukan Kesadaran
 
@@ -68,7 +68,7 @@ Batas antara bot otomatisasi biasa dan agen AI terletak pada **derajat kebebasan
 - **Agen AI (_AI Agent_):** Diberikan tujuan akhir dan seperangkat perkakas (_tools_). Agen membaca galat, memutuskan membaca file tertentu, memodifikasi kode, menjalankan tes ulang, dan mengevaluasi apakah hasilnya sudah memenuhi kriteria selesai.
 - **Pencegahan Malapetaka:** Jangan pernah memberi agen akses ke perkakas tanpa batasan izin (_permissions_), kuota pengeluaran token, dan kondisi henti (_stopping conditions_). Aksi-aksi berdampak permanen (seperti penghapusan tabel basis data atau pembayaran finansial) wajib melewati gerbang persetujuan manusia (_human-in-the-loop_).
 
-Salah satu keputusan teknis yang paling sering muncul adalah memilih model. [GitHub Copilot HydraFusion](/posts/github-copilot-hydrafusion-vscode/) sekarang melakukannya otomatis di dalam editor.
+Salah satu keputusan teknis yang paling sering muncul adalah memilih model. GitHub Copilot HydraFusion sekarang melakukannya otomatis di dalam editor.
 
 ## Pelajaran Praktis bagi Pengembang
 

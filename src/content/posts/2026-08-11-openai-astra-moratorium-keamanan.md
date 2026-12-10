@@ -5,7 +5,7 @@ publishedAt: 2026-08-11T17:00:00+07:00
 tags: ['AI', 'Keamanan Siber', 'OpenAI', 'Teknologi']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/2026-08-11-openai-astra-moratorium-keamanan-16x9.png'
 ---
 
