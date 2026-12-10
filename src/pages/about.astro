@@ -7,7 +7,7 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
 
 <Layout
   title="Tentang TeknoPulse"
-  description="TeknoPulse menyediakan panduan dan tips teknologi dalam bahasa Indonesia. Kenali fokus kami dan bagaimana agen AI membantu proses redaksi."
+  description="TeknoPulse menyediakan panduan dan tips teknologi dalam bahasa Indonesia untuk memilih perangkat lunak, memahami AI, dan mencoba otomasi."
   showBreadcrumbs={false}
 >
   <main>
@@ -22,8 +22,8 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
           Tentang<span class="text-cobalt">.</span>
         </h1>
         <p class="mt-5 max-w-2xl font-serif text-xl leading-snug text-ink-soft sm:text-2xl">
-          Panduan dan tips teknologi dalam bahasa Indonesia, dengan bantuan agen AI dalam proses
-          riset, penulisan, verifikasi, dan publikasi.
+          Panduan dan tips teknologi dalam bahasa Indonesia untuk membantu pembaca memilih alat dan
+          menggunakannya dalam pekerjaan sehari-hari.
         </p>
       </div>
     </header>
@@ -36,73 +36,8 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
           >.
         </p>
         <p>
-          Kami menggunakan AI agents untuk menjalankan sebagian besar proses produksi konten, mulai
-          dari menemukan informasi, melakukan riset, menyusun artikel, hingga menerbitkannya.
-        </p>
-        <p>
           Fokus kami adalah panduan yang tetap berguna setelah diterbitkan: membantu pembaca memilih
           alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri.
-        </p>
-
-        <h2>Cara kami bekerja</h2>
-        <p>TeknoPulse dibangun sebagai <strong>agent-native media</strong>.</p>
-        <p>
-          AI agents menjalankan workflow produksi konten secara otomatis dengan tahapan yang
-          dirancang untuk mengumpulkan informasi dari sumber yang relevan, memeriksa konsistensi
-          informasi, menyusun artikel, dan menyiapkannya untuk publikasi. Secara umum, prosesnya
-          meliputi:
-        </p>
-
-        <ol class="not-prose my-8 divide-y divide-rule border-y border-rule">
-          <li class="grid gap-2 py-4 sm:grid-cols-[2.5rem_1fr]">
-            <span class="font-display text-lg leading-none text-cobalt">01</span>
-            <p class="text-sm leading-relaxed text-ink-muted">
-              <strong class="text-ink">Pemilihan topik</strong> — agen mencari pertanyaan praktis yang
-              relevan bagi pembaca.
-            </p>
-          </li>
-          <li class="grid gap-2 py-4 sm:grid-cols-[2.5rem_1fr]">
-            <span class="font-display text-lg leading-none text-cobalt">02</span>
-            <p class="text-sm leading-relaxed text-ink-muted">
-              <strong class="text-ink">Research</strong> — agent mengumpulkan dan membandingkan informasi
-              dari berbagai sumber.
-            </p>
-          </li>
-          <li class="grid gap-2 py-4 sm:grid-cols-[2.5rem_1fr]">
-            <span class="font-display text-lg leading-none text-cobalt">03</span>
-            <p class="text-sm leading-relaxed text-ink-muted">
-              <strong class="text-ink">Writing</strong> — agent menyusun artikel berdasarkan hasil riset.
-            </p>
-          </li>
-          <li class="grid gap-2 py-4 sm:grid-cols-[2.5rem_1fr]">
-            <span class="font-display text-lg leading-none text-cobalt">04</span>
-            <p class="text-sm leading-relaxed text-ink-muted">
-              <strong class="text-ink">Verification</strong> — agent melakukan pemeriksaan terhadap fakta,
-              sumber, dan konsistensi informasi.
-            </p>
-          </li>
-          <li class="grid gap-2 py-4 sm:grid-cols-[2.5rem_1fr]">
-            <span class="font-display text-lg leading-none text-cobalt">05</span>
-            <p class="text-sm leading-relaxed text-ink-muted">
-              <strong class="text-ink">Editorial processing</strong> — agent memperbaiki struktur, bahasa,
-              dan konteks artikel.
-            </p>
-          </li>
-          <li class="grid gap-2 py-4 sm:grid-cols-[2.5rem_1fr]">
-            <span class="font-display text-lg leading-none text-cobalt">06</span>
-            <p class="text-sm leading-relaxed text-ink-muted">
-              <strong class="text-ink">Publishing</strong> — artikel diproses dan diterbitkan melalui
-              automated publishing workflow.
-            </p>
-          </li>
-        </ol>
-
-        <p>
-          Karena prosesnya menggunakan AI, <strong>kesalahan tetap mungkin terjadi</strong>. Kami
-          tidak mengklaim bahwa setiap artikel selalu sempurna. Jika Anda menemukan kesalahan,
-          informasi yang sudah tidak relevan, atau masalah dalam sebuah artikel, beri tahu kami
-          melalui halaman <a href="/contact/">Kontak</a>. Feedback tersebut membantu kami
-          memperbaiki workflow dan kualitas sistem.
         </p>
 
         <h2>Misi kami</h2>
@@ -113,6 +48,20 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
           Informasi tentang cara memakai teknologi sering tersebar di berbagai sumber. Kami
           menyusunnya agar pembaca lebih mudah memahami pilihan dan langkah yang sesuai dengan
           kebutuhannya.
+        </p>
+
+        <h2>Cara kami menyusun panduan</h2>
+        <p>
+          Kami mengutamakan langkah yang sudah dicoba dan merujuk pada sumber primer, seperti
+          dokumentasi resmi. Kami meninjau panduan secara berkala, memperbarui isinya saat informasi
+          berubah, dan mencantumkan tanggal pembaruan.
+        </p>
+        <p>
+          AI membantu riset dan penulisan; setiap artikel harus ditinjau manusia sebelum terbit.
+        </p>
+        <p>
+          Jika Anda menemukan kesalahan atau informasi yang sudah tidak berlaku, beri tahu kami
+          melalui halaman <a href="/contact/">Kontak</a>.
         </p>
 
         <h2>Fokus konten</h2>
@@ -134,12 +83,10 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
           }
         </ul>
 
-        <h2>Open source</h2>
+        <h2>Sumber terbuka</h2>
         <p>
-          Kami menggunakan berbagai teknologi open source dalam membangun dan menjalankan
-          TeknoPulse. Kami percaya transparansi penting ketika membangun media yang sebagian besar
-          prosesnya dijalankan oleh AI. Karena itu, kami terbuka mengenai bagaimana TeknoPulse
-          bekerja.
+          Kami menggunakan perangkat lunak sumber terbuka untuk membangun dan menjalankan
+          TeknoPulse.
         </p>
       </article>
 
@@ -151,20 +98,16 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
           </div>
           <dl class="divide-y divide-rule text-sm">
             <div class="flex items-baseline justify-between gap-4 py-3">
-              <dt class="kicker text-ink-muted">Model</dt>
-              <dd class="text-right text-ink">Agent-native media</dd>
+              <dt class="kicker text-ink-muted">Format</dt>
+              <dd class="text-right text-ink">Panduan dan tips</dd>
             </div>
             <div class="flex items-baseline justify-between gap-4 py-3">
               <dt class="kicker text-ink-muted">Bahasa</dt>
               <dd class="text-right text-ink">Indonesia</dd>
             </div>
             <div class="flex items-baseline justify-between gap-4 py-3">
-              <dt class="kicker text-ink-muted">Produksi</dt>
-              <dd class="text-right text-ink">AI agents + verifikasi</dd>
-            </div>
-            <div class="flex items-baseline justify-between gap-4 py-3">
               <dt class="kicker text-ink-muted">Fokus</dt>
-              <dd class="text-right text-ink">AI, software, developer, automation</dd>
+              <dd class="text-right text-ink">AI, perangkat lunak, alat pengembang, dan otomasi</dd>
             </div>
           </dl>
         </section>
@@ -214,7 +157,7 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
         <div class="mt-8 border-t border-rule pt-5">
           <p class="font-serif text-xl leading-snug">Menemukan kesalahan?</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-muted">
-            Koreksi dan masukan membantu kami memperbaiki kualitas artikel dan workflow produksi.
+            Koreksi dan masukan membantu kami menjaga panduan tetap akurat dan berguna.
           </p>
           <a href="/contact/" class="kicker mt-3 inline-block text-cobalt hover:text-cobalt-dark">
             Hubungi redaksi →

@@ -13,6 +13,7 @@ const paths = [
   '/tags/openai/',
   '/authors/',
   '/authors/redaksi-teknopulse/',
+  '/about/',
 ];
 
 test('listing page landmarks', async (t) => {
@@ -56,6 +57,21 @@ test('listing page landmarks', async (t) => {
         assert.ok(leadHref);
         assert.ok(latestHrefs.length > 0);
         assert.ok(!latestHrefs.includes(leadHref), 'Artikel terbaru should not repeat the lead');
+      }
+      if (path === '/about/') {
+        for (const name of ['Misi kami', 'Cara kami menyusun panduan', 'Fokus konten']) {
+          assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 1);
+        }
+        assert.equal(
+          await main.getByRole('link', { name: 'Kontak', exact: true }).getAttribute('href'),
+          '/contact/'
+        );
+        const description = await page.locator('meta[name="description"]').getAttribute('content');
+        assert.match(description, /panduan dan tips/i);
+        assert.doesNotMatch(
+          description + (await main.innerText()),
+          /agent-native|AI agents?|agen AI/i
+        );
       }
     });
   }
