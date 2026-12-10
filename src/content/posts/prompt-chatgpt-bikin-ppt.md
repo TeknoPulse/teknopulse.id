@@ -102,3 +102,5 @@ Terakhir, ingat bahwa ChatGPT hanya satu alat di rantai kerjamu. Kalau kamu baru
 ---
 
 _Panduan ini terakhir dicek 20 September 2026: batasan "tanpa file .pptx jadi" dari pemakaian layanan dan pemberitaan media (detik), batas chat teks gratis dan harga paket dari halaman resmi OpenAI (dicek 14–15 September 2026). Fitur dan batasan ChatGPT bisa berubah cepat — artikel ini dijadwalkan ditinjau ulang tiap 30 hari dan tidak memuat tautan afiliasi._
+
+Model terbaru juga mengubah cara hasilnya dipakai: [GPT-6 bisa menjawab lewat elemen interaktif](/posts/chatgpt-gpt6-intelligent-ui-gratis/).

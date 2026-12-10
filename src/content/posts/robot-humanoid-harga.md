@@ -108,3 +108,5 @@ Satu hal yang bisa dipastikan: harga akan turun seiring skala produksi, persis s
 ---
 
 _Artikel ini terakhir dicek 20 September 2026: harga dari halaman resmi Unitree (R1, G1, H2), status penjualan Atlas (Boston Dynamics) dan Optimus (Tesla) dari situs resmi keduanya, serta berita lokal detikOto untuk AiMOGA Experience Store Jakarta. Konversi rupiah memakai kurs 20 September 2026 (± Rp 17.768 per dolar AS). Harga, ketersediaan, dan jalur penjualan bisa berubah; artikel ini dijadwalkan ditinjau ulang tiap 30 hari._
+
+Untuk sisi pabriknya, [physical AI dan robotika industri](/posts/physical-ai-robotika-industri-standard-bots/) menjelaskan mengapa data lapangan lebih menentukan daripada demo.

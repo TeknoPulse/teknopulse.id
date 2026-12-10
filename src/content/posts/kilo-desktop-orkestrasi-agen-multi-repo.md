@@ -24,6 +24,8 @@ source:
 
 ![Antarmuka lingkungan pengembangan perangkat lunak modern dengan terminal multi-panel dan editor kode agen](https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1280&h=720&q=80)
 
+Supaya hasil agen tidak menumpuk jadi kode tanpa arah, [teknik tracer bullet](/posts/teknik-tracer-bullet-atasi-ai-code-slop/) layak dipakai sebagai aturan main.
+
 _Catatan: Artikel ini diadaptasi dan diulas secara mendalam dari pengumuman resmi Kilo Blog oleh Brian Turcotte (edisi 6 Oktober 2026)._
 
 Selama setahun terakhir, para insinyur perangkat lunak dan saintis data yang ingin mengintegrasikan kecerdasan buatan ke alur kerja harian mereka dihadapkan pada dilema fragmentasi yang melelahkan:
@@ -83,6 +85,8 @@ Dengan katalog lebih dari 500 model, Kilo menyediakan fitur perutean otomatis (_
 1. **Satukan Konteks Lintas Repositori:** Berhentilah mengisolasi agen AI di satu folder tunggal. Pastikan agen Anda memiliki visibilitas ke seluruh lapisan arsitektur yang saling bergantung.
 2. **Pisahkan Tahap Perencanaan dari Eksekusi:** Biasakan meninjau draf rencana kerja (_Plan Mode_) sebelum mengizinkan agen melakukan modifikasi pada basis kode produksi.
 3. **Optimalkan Anggaran dengan Perutean Dinamis:** Manfaatkan model tier bawah untuk tugas-tugas mekanis harian dan simpan kuota model teratas untuk keputusan arsitektural yang berisiko tinggi.
+
+Agen seperti Devin, yang dibahas di [bedah pertumbuhan Cognition AI](/posts/bedah-pertumbuhan-cognition-ai-1b-arr/), adalah contoh paling jelas dari pendekatan ini.
 
 ## Sumber
 

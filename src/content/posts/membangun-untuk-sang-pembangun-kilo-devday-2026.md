@@ -55,6 +55,9 @@ Refleksi penutup dari Kilo menyuarakan optimisme mendalam terhadap masa depan te
 
 - Desainer kini mampu menyusun prototipe interaktif fungsional.
 - Manajer produk mampu mengotomatiskan alur kerja analitik internal.
+
+Untuk tugas berulang yang tidak butuh agen, banyak tim justru memulai dari [otomasi kerja tanpa kode](/posts/n8n-untuk-pemula/), yang biaya dan risikonya jauh lebih kecil.
+
 - Konsultan dan pendiri bisnis non-teknis dapat meluncurkan produk digital pertama mereka secara mandiri.
 
 Tugas para penyedia devtools modern bukan lagi mempertahankan kompleksitas elitis, melainkan merancang jembatan yang memungkinkan setiap ide diwujudkan menjadi kode yang aman, cepat, dan siap rilis.
@@ -64,6 +67,8 @@ Tugas para penyedia devtools modern bukan lagi mempertahankan kompleksitas eliti
 1. **Uji Coba Alur Kerja Mandiri:** Apakah tim Anda sudah menggunakan produk buatan sendiri dalam keseharian kerja? Jika belum, mulailah menerapkan budaya _dogfooding_.
 2. **Manfaatkan Integrasi Akun ChatGPT:** Jika langganan ChatGPT Anda memenuhi syarat, hubungkan dan otorisasi aksesnya di Kilo untuk memakai model yang didukung sesuai kuota dan batas paket.
 3. **Fokus pada Output Solusi:** Jangan terjebak dalam perdebatan apakah Anda seorang "developer murni" atau bukan. Yang dinilai dunia nyata adalah nilai solusi yang berhasil Anda kirimkan (_ship_).
+
+Detail teknis orkestrasinya ada di [mengenal Kilo Desktop](/posts/kilo-desktop-orkestrasi-agen-multi-repo/).
 
 ## Sumber
 

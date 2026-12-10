@@ -119,6 +119,8 @@ Untuk pembaca di Indonesia, ada dua penyesuaian yang masuk akal. Pertama, sumber
 - **Tidak dimuat dalam artikel ini:** isi halaman peluang "career simulations written by working professionals" yang ditautkan buletin, karena halaman tersebut tidak dapat dimuat pada 20 Oktober 2026 (HTTP 429). Tautannya tetap dicantumkan sebagai rujukan yang ditunjuk buletin.
 - **Catatan akses:** permintaan langsung ke `www.ideabrowser.com` dibalas HTTP 429 pada 20 Oktober 2026, sehingga isi email dibaca lewat penarik konten pihak ketiga. Tidak ada bagian buletin yang ditambahkan melalui inferensi.
 
+Eksperimen serupa dengan modal kecil dibahas di [rumah yang diubah jadi escape room berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/).
+
 ## Sumber dan rujukan terkait
 
 - [IdeaBrowser — A job simulator to save tuition debt + funnel swipe file](https://www.ideabrowser.com/emails/2026-10-18) — buletin 18 Oktober 2026, sumber utama artikel ini

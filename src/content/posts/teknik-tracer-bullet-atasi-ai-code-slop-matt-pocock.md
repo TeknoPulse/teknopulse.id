@@ -104,6 +104,8 @@ Dengan menguji langkah pertama terlebih dahulu, Pocock memastikan jembatan antar
 
 ---
 
+Kalau Anda memakai lebih dari satu model sekaligus, pemilihan model per tugas kini ikut diotomatiskan, seperti pada [GitHub Copilot HydraFusion](/posts/github-copilot-hydrafusion-vscode/).
+
 ## 4. Prompt Siap Pakai untuk Menahan Laju Agen AI
 
 Untuk memaksa agen AI berpikir dalam skala kecil dan bertahap, sisipkan instruksi berikut ke dalam _system prompt_ atau berkas skill agen Anda:
@@ -112,6 +114,8 @@ Untuk memaksa agen AI berpikir dalam skala kecil dan bertahap, sisipkan instruks
 > _"When building features, do not build horizontal layers in isolation. Build a tiny, end-to-end slice of the feature first that touches all layers (from UI/API down to data storage). Test and seek feedback immediately before expanding out. Validate assumptions early so we never outrun our headlights."_
 
 ---
+
+Kalau istilah arsitektur di atas terasa asing, [64 konsep AI untuk software engineer](/posts/64-konsep-ai-software-engineer-bagian-1/) memberi peta dasarnya.
 
 ## Sumber dan Rujukan Terkait
 

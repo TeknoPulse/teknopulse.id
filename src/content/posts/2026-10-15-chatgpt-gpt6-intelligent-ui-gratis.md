@@ -58,6 +58,8 @@ Bagi pengembang aplikasi, ini juga menjadi pengingat bahwa masa depan tidak sela
 
 ---
 
+Kalau tujuannya menyiapkan bahan rapat, [prompt presentasi siap pakai](/posts/prompt-chatgpt-bikin-ppt/) bisa langsung dipakai sebagai titik awal.
+
 ## Sumber
 
 - The Live Today, "OpenAI Rolls Out GPT-6 With Intelligent UI, Turning ChatGPT Answers Into Charts, Buttons and Live Tools", 13 Oktober 2026 — https://thelivetoday.com/?p=1291

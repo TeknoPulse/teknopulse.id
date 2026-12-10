@@ -103,6 +103,8 @@ Daripada membebankan seluruh interaksi ke model mahal seperti Claude Opus, FireR
 2. **Kendalikan Biaya Sebelum Skala Meledak:** Bangun arsitektur yang fleksibel dan hindari keterikatan (_lock-in_) tunggal pada satu penyedia closed model.
 3. **Manfaatkan Momentum Eksternal:** Jadikan rilis terbuka industri sebagai bahan bakar pertumbuhan organik produk Anda.
 
+Jalur serupa tapi lewat produk agen coding dibahas di [bedah pertumbuhan Cognition AI](/posts/bedah-pertumbuhan-cognition-ai-1b-arr/).
+
 ## Sumber
 
 - Startup Riders — Ivan: "Fireworks AI: $0 to $1B ARR in under 4 years" — 1 Oktober 2026 — https://www.startupriders.com/p/fireworks-ai-growth-playbook

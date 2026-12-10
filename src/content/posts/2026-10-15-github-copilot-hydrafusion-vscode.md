@@ -24,6 +24,8 @@ HydraFusion adalah fitur riset dari GitHub yang sebelumnya hanya tersedia di Cop
 
 Konsepnya sederhana tapi powerful: alih-alih memilih satu model AI secara manual, HydraFusion secara otomatis memilih model dan pola kerja terbaik untuk setiap tugas pengodean yang kamu kerjakan. Ini berarti Copilot tidak lagi sekadar menjawab, tapi benar-benar mengoordinasikan berbagai model AI di balik layar.
 
+Alternatif yang lebih terbuka untuk mengatur banyak model ada di [Kilo Desktop untuk orkestrasi agen multi-repo](/posts/kilo-desktop-orkestrasi-agen-multi-repo/).
+
 ## Tiga Pola Kerja Cerdas
 
 HydraFusion bekerja dengan tiga pola eksekusi berbeda, dipilih secara otomatis berdasarkan kompleksitas tugas:
@@ -55,6 +57,8 @@ Fitur ini tersedia untuk pengguna Copilot Pro, Pro+, Business, dan Enterprise. P
 Di luar HydraFusion, pembaruan September 2026 untuk VS Code dan Copilot juga membawa beberapa kemampuan lain yang layak diperhatikan: sesi agent multi-folder secara eksperimental, kemampuan automasi terjadwal, agent merge untuk menangani konflik pull request, dan computer use preview yang memungkinkan Copilot berinteraksi dengan aplikasi desktop.
 
 Intinya, ekosistem asisten kode AI sedang bergerak dari sekadar autocomplete menuju ke arah orkestrasi otomatis yang lebih kompleks. HydraFusion di VS Code adalah salah satu bukti nyata dari pergeseran ini.
+
+Daftar lengkap konsep yang perlu dikuasai sebelum mengandalkan model otomatis ada di [panduan 64 konsep AI untuk engineer](/posts/64-konsep-ai-software-engineer-bagian-1/).
 
 ## Sumber
 

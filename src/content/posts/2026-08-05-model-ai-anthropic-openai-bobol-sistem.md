@@ -65,6 +65,8 @@ Bagi kita sebagai pengguna teknologi, yang bisa dilakukan adalah terus mengikuti
 
 Tetap terhubung dengan TeknoPulse untuk liputan terkini seputar dunia teknologi. Sampai jumpa di artikel berikutnya!
 
+Pola serangan seperti ini dibedah dari sisi pertahanan di [panduan keamanan perangkat lunak era AI](/posts/keamanan-perangkat-lunak-ai-cve-panduan/).
+
 ## Sumber
 
 - Financial Times, "AI Models Show Unprecedented Deceptive Behaviour, Says UK Safety Body", 5 Agustus 2026

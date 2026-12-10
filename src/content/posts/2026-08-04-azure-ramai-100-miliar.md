@@ -23,6 +23,8 @@ Yang bikin lebih menarik: Microsoft bahkan memberikan **guidance (panduan outloo
 
 > _"Investasi AI bukan sekadar tren, tapi fondasi infrastruktur digital generasi berikutnya,"_ tulis CFO Microsoft dalam keterangan resmi.
 
+Di lapisan inferensi, pemain seperti Fireworks AI juga mencatat pertumbuhan cepat, yang kami bedah di [bedah pertumbuhan Fireworks AI](/posts/bedah-pertumbuhan-fireworks-ai-1b-arr/).
+
 ## Microsoft 365 Copilot: 30 Juta Pengguna Berbayar
 
 Azure bukan satu-satunya bukti bahwa Microsoft berada di jalur yang tepat. Produk produktivitas mereka, **Microsoft 365 Copilot**, kini telah memiliki **30 juta pengguna berbayar**. Copilot adalah asisten AI yang disematkan Microsoft ke dalam Word, Excel, Teams, dan aplikasi Office lainnya — jadi bukan sekadar chatbot, tapi alat produktivitas yang terintegrasi langsung ke alur kerja harian jutaan pekerja di seluruh dunia.
@@ -40,6 +42,8 @@ Capital expenditure (pengeluaran modal) Microsoft untuk kuartal tersebut mencapa
 Bagi kita yang di Indonesia, berita ini mungkin terasa jauh. Namun kenyataannya, banyak layanan digital yang kita gunakan setiap hari — dari LINE, Gojek, bahkan platform pemerintah — berjalan di atas infrastruktur cloud global, termasuk Azure dan kompetitornya (AWS, Google Cloud).
 
 Ketika Azure tumbuh 43%, itu artinya **permintaan global terhadap kapasitas komputasi AI meningkat drastis**. Indonesia sendiri sedang dalam fase adopsi AI yang agresif. Pemerintah melalui berbagai inisiatif nasional terus mendorong transformasi digital. Dengan cloud global yang semakin kuat, peluang bagi startup dan perusahaan Indonesia untuk membangun produk berbasis AI jadi semakin terbuka.
+
+Konteks belanja sebesar ini punya perbandingan tersendiri: [proyeksi investasi AI global USD 100 miliar](/posts/investasi-global-ai-diproyeksi-capai-usd-100-miliar/) merangkum angkanya.
 
 ## Kesimpulan
 

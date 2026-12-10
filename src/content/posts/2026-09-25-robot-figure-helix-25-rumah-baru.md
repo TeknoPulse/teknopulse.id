@@ -55,6 +55,8 @@ Figure sendiri mengakui bahwa robotika humanoid umum belum sepenuhnya terselesai
 
 Kalau pendekatan ini terus dikembangkan, masa depan di mana robot membantu pekerjaan rumah tangga di berbagai rumah tanpa perlu adaptasi khusus di setiap lokasi bukan lagi khayalan. Langkah selanjutnya tinggal meningkatkan keandalan, memperluas jenis tugas, dan tentu saja menekan harga agar robot semacam ini bisa dijangkau oleh lebih banyak keluarga. Lihat [jenis, harga, dan status robot humanoid di Indonesia](/posts/robot-humanoid-harga/) untuk membandingkan klaim teknis ini dengan produk yang sudah tersedia.
 
+Konteks industrinya, termasuk pelajaran dari Standard Bots, ada di [pembahasan physical AI untuk robotika pabrik](/posts/physical-ai-robotika-industri-standard-bots/).
+
 ## Sumber
 
 1. Figure AI, "Helix 2.5: Zero-Shot 30-Home Generalization," figure.ai, 17 September 2026.

@@ -78,6 +78,8 @@ Untuk memutus siklus pemborosan kognitif ini, ia merumuskan filter kritis sebelu
 2. **Pangkas Volume, Tingkatkan Densitas Gagasan:** Tulislah dokumen 2 halaman yang padat dan langsung dapat dieksekusi daripada membagikan laporan 30 halaman yang dibuat dengan AI hanya demi terlihat "komprehensif".
 3. **Lindungi Ruang Eksplorasi yang Tidak Populer:** Jangan biarkan saran prompt AI mendikte arah rasa ingin tahu Anda. Carilah celah-celah pengetahuan di sudut yang belum disentuh oleh algoritma arus utama.
 
+Arah jangka panjangnya, termasuk skenario 2030, ada di [AI 2030: saat mesin melampaui imajinasi](/posts/ai-2030-melampaui-imajinasi/).
+
 ## Sumber
 
 - The Slow AI — Dr. Sam Illingworth: "The Paper I Didn't Need to Write" — 7 Oktober 2026 — https://theslowai.substack.com/p/ai-narrowing-science-41-million-papers
