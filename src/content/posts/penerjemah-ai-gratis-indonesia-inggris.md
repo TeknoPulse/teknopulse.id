@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: true
 coverImage: '../../assets/images/penerjemah-ai-gratis-indonesia-inggris-16x9.png'
-coverImageAlt: 'Ilustrasi percakapan dengan nama Google Translate dan DeepL'
+coverImageAlt: 'Dua cangkir putih berdampingan di meja kayu dekat jendela, dengan buku catatan, kabel, dan ponsel'
 format: 'panduan-pembaca'
 source:
   - name: 'Google — Cara menerjemahkan teks'
