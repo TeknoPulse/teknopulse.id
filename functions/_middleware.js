@@ -9,6 +9,15 @@
 const CANONICAL_HOST = 'teknopulse.id';
 const DUPLICATE_HOSTS = new Set(['www.teknopulse.id', 'teknopulse-id.pages.dev']);
 
+const RENAMED_CATEGORIES = new Map([
+  ['automation', 'otomasi'],
+  ['developer', 'pemrograman'],
+  ['devtools', 'pemrograman'],
+  ['experiments', 'eksperimen'],
+  ['insights', 'studi-kasus'],
+  ['software', 'perangkat-lunak'],
+]);
+
 const RETIRED_ARTICLES = new Map([
   [
     '/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari',
@@ -60,7 +69,7 @@ const RETIRED_ARTICLES = new Map([
   ['/2026-08-27-apple-m6-mac-mini-2nm-chip', '/category/ai/'],
   ['/2026-08-27-xiaomi-xuanjie-tiga-chip-2026', '/category/ai/'],
   ['/2026-08-28-openai-astra-10-math-proofs', '/category/ai/'],
-  ['/2026-08-29-dlss5-rtx40-crack', '/category/developer/'],
+  ['/2026-08-29-dlss5-rtx40-crack', '/category/pemrograman/'],
   ['/2026-08-31-nvidia-beli-hugging-face', '/category/ai/'],
   ['/2026-09-01-apple-ceo-john-ternus-foldable-iphone', '/category/ai/'],
   ['/2026-09-01-apple-tim-cook-resigns-ceo', '/category/ai/'],
@@ -87,13 +96,13 @@ const RETIRED_ARTICLES = new Map([
     '/posts/keamanan-perangkat-lunak-ai-cve-panduan/',
   ],
   ['/2026-09-27-microsoft-copilot-super-app', '/posts/ai-terbaik-untuk-coding/'],
-  ['/2026-09-27-react-19-subscription', '/category/software/'],
+  ['/2026-09-27-react-19-subscription', '/category/perangkat-lunak/'],
   ['/chatgpt-gpt6-intelligent-ui-gratis', '/posts/chatgpt-gratis-tanpa-login/'],
   ['/github-copilot-hydrafusion-vscode', '/posts/ai-terbaik-untuk-coding/'],
   ['/berita-ai-15-21-september', '/category/ai/'],
   ['/claude-sonnet-55-rilis-lebih-cepat', '/posts/ai-terbaik-untuk-coding/'],
   ['/komdigi-buka-rekrutmen-pandu-literasi-digital-2025', '/category/ai/'],
-  ['/mcp-adoption-indonesia', '/category/developer/'],
+  ['/mcp-adoption-indonesia', '/category/pemrograman/'],
   [
     '/membangun-untuk-sang-pembangun-kilo-devday',
     '/posts/kilo-desktop-orkestrasi-agen-multi-repo/',
@@ -101,7 +110,7 @@ const RETIRED_ARTICLES = new Map([
   ['/openai-agent-meretas-australia-minta-maaf', '/posts/keamanan-perangkat-lunak-ai-cve-panduan/'],
   ['/sea-openai-codex-hackathon-jakarta', '/posts/ai-terbaik-untuk-coding/'],
   ['/iphone-lipat-indonesia-harga-spesifikasi', '/category/ai/'],
-  ['/paradoks-41-juta-makalah-ai-riset-ilmiah', '/category/insights/'],
+  ['/paradoks-41-juta-makalah-ai-riset-ilmiah', '/category/studi-kasus/'],
   ['/2026-08-26-hugging-face-dijual', '/category/ai/'],
   ['/2026-08-30-nvidia-capai-hugging-face', '/category/ai/'],
   ['/2026-08-31-nvidia-hugging-face-akuisisi', '/category/ai/'],
@@ -263,16 +272,16 @@ export async function onRequest(context) {
   const pathname = url.pathname;
   const query = url.search || '';
 
-  // TEKAA-401: cek legacy slug redirect dulu
-  // Cek tanpa trailing slash dulu, lalu dengan trailing slash
-  let normalizedPath = pathname;
-  if (pathname.endsWith('/')) {
-    normalizedPath = pathname.slice(0, -1);
-  }
+  const normalizedPath = pathname.replace(/\/$/, '');
+  const categoryRoute = normalizedPath.match(/^\/category\/([^/]+)(?:\/([1-9]\d*))?$/);
+  const category = categoryRoute && RENAMED_CATEGORIES.get(categoryRoute[1]);
+  const page = categoryRoute?.[2];
+  const categoryRedirect =
+    category && `/category/${category}/${page && page !== '1' ? `${page}/` : ''}`;
   const retiredSlug = normalizedPath.startsWith('/posts/')
     ? normalizedPath.slice('/posts'.length)
     : normalizedPath;
-  const redirect = RETIRED_ARTICLES.get(retiredSlug);
+  const redirect = categoryRedirect || RETIRED_ARTICLES.get(retiredSlug);
   if (redirect) {
     return new Response(null, {
       status: 301,

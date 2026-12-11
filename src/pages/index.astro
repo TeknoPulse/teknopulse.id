@@ -4,7 +4,12 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import MagazineCard from '../components/MagazineCard.astro';
 import { site } from '../config';
-import { getAllCategories, getCategorySlug, getCategoryUrl } from '../utils/categories';
+import {
+  getAllCategories,
+  getCategoryLabel,
+  getCategorySlug,
+  getCategoryUrl,
+} from '../utils/categories';
 import { getPostUrl } from '../utils/urls.mjs';
 import { formatShortDate } from '../utils/dates';
 const posts = (await getCollection('posts'))
@@ -72,7 +77,7 @@ const topics = ['AI', 'Software', 'Developer'];
                 aria-pressed="false"
                 aria-controls="recent-index"
               >
-                {category.name} <span class="filter-chip-count">{category.count}</span>
+                {category.label} <span class="filter-chip-count">{category.count}</span>
               </button>
             ))
           }
@@ -102,7 +107,7 @@ const topics = ['AI', 'Software', 'Developer'];
                     <div>
                       <>
                         <a href={getCategoryUrl(post.data.category)} class="news-eyebrow">
-                          {post.data.category}
+                          {getCategoryLabel(post.data.category)}
                         </a>
                         <h3>
                           <a href={getPostUrl(post.slug)}>{post.data.title}</a>
@@ -128,7 +133,7 @@ const topics = ['AI', 'Software', 'Developer'];
                 <li>
                   <a href={getCategoryUrl(category.name)}>
                     <>
-                      <span>{category.name}</span>
+                      <span>{category.label}</span>
                       <span class="rubric-count">
                         {category.count} <span aria-hidden="true">↗</span>
                       </span>
@@ -170,10 +175,10 @@ const topics = ['AI', 'Software', 'Developer'];
             topics.map((topic) => {
               const articles = posts.filter((post) => post.data.category === topic).slice(0, 3);
               return (
-                <section class="topic-column" aria-label={topic}>
+                <section class="topic-column" aria-label={getCategoryLabel(topic)}>
                   <h3>
                     <a href={getCategoryUrl(topic)}>
-                      {topic} <span aria-hidden="true">↗</span>
+                      {getCategoryLabel(topic)} <span aria-hidden="true">↗</span>
                     </a>
                   </h3>
                   {articles.map((post, index) => (

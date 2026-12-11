@@ -22,9 +22,9 @@
 /posts/2026-09-20-nvidia-huggingface-akuisisi-200-trilyun /posts/2026-08-31-nvidia-beli-hugging-face/ 301
 /posts/2026-09-20-nvidia-huggingface-akuisisi-200-trilyun/ /posts/2026-08-31-nvidia-beli-hugging-face/ 301
 
-# Category restructuring 2026: devtools → developer, open-source removed
-/category/devtools/* /category/developer/:splat 301
-/category/devtools   /category/developer 301
+# Category restructuring 2026: devtools → pemrograman, open-source removed
+/category/devtools/* /category/pemrograman/:splat 301
+/category/devtools   /category/pemrograman/ 301
 /category/open-source/* / 301
 /category/open-source   / 301
 
@@ -372,8 +372,8 @@
 /posts/2026-08-27-xiaomi-xuanjie-tiga-chip-2026/ /category/ai/ 301
 /posts/2026-08-28-openai-astra-10-math-proofs /category/ai/ 301
 /posts/2026-08-28-openai-astra-10-math-proofs/ /category/ai/ 301
-/posts/2026-08-29-dlss5-rtx40-crack /category/developer/ 301
-/posts/2026-08-29-dlss5-rtx40-crack/ /category/developer/ 301
+/posts/2026-08-29-dlss5-rtx40-crack /category/pemrograman/ 301
+/posts/2026-08-29-dlss5-rtx40-crack/ /category/pemrograman/ 301
 /posts/2026-08-31-nvidia-beli-hugging-face /category/ai/ 301
 /posts/2026-08-31-nvidia-beli-hugging-face/ /category/ai/ 301
 /posts/2026-09-01-apple-ceo-john-ternus-foldable-iphone /category/ai/ 301
@@ -414,8 +414,8 @@
 /posts/2026-09-26-openai-agent-bobol-portal-australia/ /posts/keamanan-perangkat-lunak-ai-cve-panduan/ 301
 /posts/2026-09-27-microsoft-copilot-super-app /posts/ai-terbaik-untuk-coding/ 301
 /posts/2026-09-27-microsoft-copilot-super-app/ /posts/ai-terbaik-untuk-coding/ 301
-/posts/2026-09-27-react-19-subscription /category/software/ 301
-/posts/2026-09-27-react-19-subscription/ /category/software/ 301
+/posts/2026-09-27-react-19-subscription /category/perangkat-lunak/ 301
+/posts/2026-09-27-react-19-subscription/ /category/perangkat-lunak/ 301
 /posts/chatgpt-gpt6-intelligent-ui-gratis /posts/chatgpt-gratis-tanpa-login/ 301
 /posts/chatgpt-gpt6-intelligent-ui-gratis/ /posts/chatgpt-gratis-tanpa-login/ 301
 /posts/github-copilot-hydrafusion-vscode /posts/ai-terbaik-untuk-coding/ 301
@@ -426,8 +426,8 @@
 /posts/claude-sonnet-55-rilis-lebih-cepat/ /posts/ai-terbaik-untuk-coding/ 301
 /posts/komdigi-buka-rekrutmen-pandu-literasi-digital-2025 /category/ai/ 301
 /posts/komdigi-buka-rekrutmen-pandu-literasi-digital-2025/ /category/ai/ 301
-/posts/mcp-adoption-indonesia /category/developer/ 301
-/posts/mcp-adoption-indonesia/ /category/developer/ 301
+/posts/mcp-adoption-indonesia /category/pemrograman/ 301
+/posts/mcp-adoption-indonesia/ /category/pemrograman/ 301
 /posts/membangun-untuk-sang-pembangun-kilo-devday /posts/kilo-desktop-orkestrasi-agen-multi-repo/ 301
 /posts/membangun-untuk-sang-pembangun-kilo-devday/ /posts/kilo-desktop-orkestrasi-agen-multi-repo/ 301
 /posts/openai-agent-meretas-australia-minta-maaf /posts/keamanan-perangkat-lunak-ai-cve-panduan/ 301
@@ -436,5 +436,5 @@
 /posts/sea-openai-codex-hackathon-jakarta/ /posts/ai-terbaik-untuk-coding/ 301
 /posts/iphone-lipat-indonesia-harga-spesifikasi /category/ai/ 301
 /posts/iphone-lipat-indonesia-harga-spesifikasi/ /category/ai/ 301
-/posts/paradoks-41-juta-makalah-ai-riset-ilmiah /category/insights/ 301
-/posts/paradoks-41-juta-makalah-ai-riset-ilmiah/ /category/insights/ 301
+/posts/paradoks-41-juta-makalah-ai-riset-ilmiah /category/studi-kasus/ 301
+/posts/paradoks-41-juta-makalah-ai-riset-ilmiah/ /category/studi-kasus/ 301

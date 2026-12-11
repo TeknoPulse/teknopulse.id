@@ -1,6 +1,7 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { getCollection } from 'astro:content';
 import { site } from '../config';
+import { getCategoryLabel } from '../utils/categories';
 import { absolutizeFeedHtml } from '../utils/feed-html';
 
 export async function GET() {
@@ -26,7 +27,12 @@ export async function GET() {
         author: {
           name: post.data.author,
         },
-        tags: [post.data.category, ...post.data.tags],
+        tags: [
+          ...new Set([
+            getCategoryLabel(post.data.category),
+            ...post.data.tags.filter((tag) => tag !== post.data.category),
+          ]),
+        ],
         image: coverImage ? new URL(coverImage.src, site.url).href : undefined,
       };
     })

@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { site } from '../config';
+import { getCategoryLabel } from '../utils/categories';
 
 // Expanded LLM summary (https://llmstxt.org) — companion to the curated /llms.txt.
 // Mirrors the pattern in feed.json.ts: read the posts collection, drop drafts,
@@ -30,7 +31,7 @@ export async function GET() {
     lines.push(`## ${post.data.title}`, '', post.data.summary, '');
     lines.push(`URL: ${url}`);
     lines.push(`Tanggal: ${date}`);
-    lines.push(`Kategori: ${post.data.category}`);
+    lines.push(`Kategori: ${getCategoryLabel(post.data.category)}`);
     if (post.data.tags?.length) lines.push(`Tag: ${post.data.tags.join(', ')}`);
     lines.push(`Penulis: ${post.data.author}`, '');
   }

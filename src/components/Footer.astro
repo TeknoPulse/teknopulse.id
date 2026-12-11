@@ -3,7 +3,7 @@ import { site } from '../config';
 import { getAllCategories } from '../utils/categories';
 import { getCategoryUrl } from '../utils/urls.mjs';
 
-const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name));
+const categories = getAllCategories().sort((a, b) => a.label.localeCompare(b.label, 'id'));
 const year = new Date().getFullYear();
 ---
 
@@ -38,7 +38,7 @@ const year = new Date().getFullYear();
               categories.map((category) => (
                 <li>
                   <a href={getCategoryUrl(category.slug)} class="hover:text-cobalt">
-                    {category.name}
+                    {category.label}
                   </a>
                 </li>
               ))

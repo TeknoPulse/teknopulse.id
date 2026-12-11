@@ -17,7 +17,7 @@ Setiap artikel merangkum satu berita atau rilis penting dalam bahasa Indonesia y
 
 - [AI](https://teknopulse.id/category/ai/)
 - [Open Source](https://teknopulse.id/category/open-source/)
-- [DevTools](https://teknopulse.id/category/devtools/)
+- [Pemrograman](https://teknopulse.id/category/pemrograman/)
 
 ## Tulisan pilihan
 

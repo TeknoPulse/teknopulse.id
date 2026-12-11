@@ -2,6 +2,7 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import { site } from '../config'; // { name, description, url }
+import { getCategoryLabel } from '../utils/categories';
 
 const escapeXmlText = (value: string) =>
   value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -23,7 +24,12 @@ export async function GET() {
       description: post.data.summary,
       link: `/posts/${post.slug}/`,
       customData: `<dc:creator>${escapeXmlText(post.data.author)}</dc:creator>`,
-      categories: [post.data.category, ...(post.data.tags ?? [])],
+      categories: [
+        ...new Set([
+          getCategoryLabel(post.data.category),
+          ...post.data.tags.filter((tag) => tag !== post.data.category),
+        ]),
+      ],
     })),
     customData: `
       <language>id-ID</language>

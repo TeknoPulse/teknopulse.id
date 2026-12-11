@@ -44,7 +44,7 @@ const tags = post.data.tags ?? [];
 
 const category = getCategoryLabel(post.data.category);
 const categoryUrl = getCategoryUrl(post.data.category);
-const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name));
+const categories = getAllCategories().sort((a, b) => a.label.localeCompare(b.label, 'id'));
 
 const heroCover = post.data.coverImage
   ? await getImage({
@@ -320,7 +320,7 @@ const heroCover = post.data.coverImage
                         href={getCategoryUrl(item.name)}
                         class="kicker border border-rule px-2.5 py-3 text-ink-soft hover:border-cobalt hover:text-cobalt"
                       >
-                        {item.name}
+                        {item.label}
                       </a>
                     ))
                   }
