@@ -1,9 +1,10 @@
 ---
-title: '7 Aplikasi Edit Foto AI Terbaik (Gratis & Berbayar)'
+title: '7 Aplikasi Edit Foto AI (Gratis & Berbayar): Fitur, Harga & Hitungan Biaya'
 slug: 'aplikasi-edit-foto-ai'
-summary: 'Pilih aplikasi edit foto AI yang tepat: 7 pilihan untuk hapus objek, ganti latar, dan perjelas foto lama — lengkap dengan batas versi gratis dan harga rupiah.'
-metaDescription: '7 aplikasi edit foto AI terbaik 2026: mana yang gratis, harga berbayarnya, dan paling cocok untuk kebutuhan apa — dari hapus objek hingga ganti latar.'
+summary: 'Panduan memilih 7 aplikasi edit foto AI di Indonesia: pemetaan fitur resmi, hitungan biaya tahunan untuk menghindari jebakan tarif mingguan, dan checklist uji mandiri 1 foto.'
+metaDescription: '7 aplikasi edit foto AI di Indonesia: bandingkan fitur resmi, batas gratis, hitungan biaya tahunan vs tarif mingguan, dan cara uji mandiri sebelum bayar.'
 publishedAt: 2026-09-23T07:00:00+07:00
+updatedAt: 2026-12-11
 tags: ['AI', 'review']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -11,12 +12,14 @@ draft: false
 coverImage: '../../assets/images/aplikasi-edit-foto-ai-16x9.png'
 format: 'panduan-pembaca'
 faq:
-  - question: 'Aplikasi edit foto AI gratis mana yang paling layak dipakai?'
-    answer: 'Untuk kebanyakan orang, kombinasi Gemini dan Canva versi gratis sudah menutup kebutuhan harian: Gemini untuk edit foto lewat instruksi biasa, Canva untuk rapikan dan hias hasilnya. ChatGPT gratis juga bisa, tetapi kuota gambarnya kecil. Khusus memperjelas foto lama, Remini gratis bisa dicoba dulu sebelum pikir langganan.'
+  - question: 'Aplikasi edit foto AI gratis mana yang paling praktis dicoba lebih dulu?'
+    answer: 'Kombinasi Gemini dan Canva versi gratis sudah menutup banyak kebutuhan dasar: Gemini untuk mengedit foto lewat perintah teks, dan Canva untuk merapikan desain. ChatGPT gratis juga bisa dipakai dengan kuota gambar harian yang kecil.'
   - question: 'Apakah Gemini bisa edit foto gratis?'
-    answer: 'Bisa. Fitur edit foto Gemini (model Nano Banana) tersedia untuk pengguna gratis lewat menu "Create images" — cukup unggah foto lalu tulis perintahnya. Jumlah pemakaian gratis dibatasi per hari, dan paket Google AI Plus Rp75.000 per bulan (belum termasuk pajak) memberi jatah lebih longgar.'
-  - question: 'Kenapa harga Remini dan Meitu terasa lebih mahal dari aplikasi lain?'
-    answer: 'Karena keduanya menjual langganan mingguan. Remini Pro tercantum Rp169.000 per minggu dan Meitu VIP Rp49.000 per minggu di App Store Indonesia — terlihat kecil, tapi setahun bisa jadi jutaan rupiah. Kalau memang rutin, cek dulu apakah ada paket tahunan, dan matikan perpanjangan otomatis kalau hanya mau mencoba.'
+    answer: 'Bisa. Fitur edit foto Gemini tersedia untuk pengguna gratis lewat menu pembuatan gambar dengan batas harian tertentu. Paket Google AI Plus Rp75.000 per bulan (belum termasuk pajak, cek 14–15 September 2026) memberi jatah lebih longgar.'
+  - question: 'Kenapa harga Remini dan Meitu bisa jauh lebih mahal dari perkiraan?'
+    answer: 'Karena keduanya menawarkan paket mingguan di App Store Indonesia (misalnya Remini Pro Rp169.000/minggu atau Meitu VIP Rp49.000/minggu per cek 20 September 2026). Bila dibiarkan diperpanjang 52 minggu, total tahunannya bisa jauh melampaui paket bulanan/tahunan aplikasi lain.'
+  - question: 'Apakah artikel ini memuat hasil uji foto sebelum dan sesudah dari ketujuh aplikasi?'
+    answer: 'Belum. Panduan ini memetakan dokumentasi fitur resmi dan daftar harga App Store Indonesia per 20 September 2026, serta menyediakan checklist uji mandiri 1 foto agar kamu bisa menguji ketajamannya langsung pada fotomu sebelum berlangganan.'
 source:
   - name: 'Gemini — Image generation & editing (Nano Banana)'
     url: 'https://gemini.google/overview/image-generation/'
@@ -44,89 +47,88 @@ source:
     primary: true
 ---
 
-Edit foto AI kini bukan lagi monopoli editor profesional: cukup HP dan beberapa detik, foto blur jadi tajam, latar berubah total, dan objek nyasar bisa lenyap. Kami menghimpun 7 aplikasi edit foto AI terbaik 2026 untuk pengguna Indonesia — mencatat mana yang bisa dipakai gratis, berapa harga langganannya dalam rupiah, dan aplikasi mana yang paling cocok untuk kebutuhanmu.
+Memilih aplikasi edit foto AI di ponsel sering terjebak pada dua hal: semua aplikasi mengklaim "sekali ketuk jadi studio", dan sebagian besar menonjolkan tarif mingguan yang tampak murah padahal mahal bila dihitung setahun. Panduan ini memetakan **7 aplikasi edit foto AI populer di Indonesia** berdasarkan fitur resmi, batas versi gratis, dan **hitungan biaya tahunan** dari daftar harga pasar Indonesia.
 
-## Cara Kami Menilai: Tiga Tugas Standar
+## Dasar Pemetaan dan Transparansi
 
-Supaya perbandingan ini adil, semua aplikasi dinilai terhadap tiga tugas baku yang paling sering dicari orang Indonesia saat membicarakan edit foto AI: **hapus objek** yang mengganggu, **ganti latar** foto, dan **perjelas foto lama** yang blur atau rusak. Tiga tugas inilah yang sebaiknya juga kamu pakai saat mencoba aplikasi mana pun — kalau ketiganya lancar, aplikasi itu layak dipakai rutin.
+Penilaian di halaman ini berfokus pada tiga kebutuhan yang paling sering dipakai: **hapus objek**, **ganti latar**, dan **perjelas foto lama/buram**.
 
-Dasar penilaiannya tiga lapis, dan semuanya bisa kamu periksa sendiri:
-
-1. **Dokumentasi resmi penyedia.** Fitur yang diklaim di artikel ini tercantum di halaman resmi masing-masing aplikasi atau situs webnya, kami cek ulang pada 20 September 2026.
-2. **Harga resmi pasar Indonesia.** Untuk aplikasi HP, angka rupiah kami ambil dari daftar harga pembelian dalam aplikasi di App Store Indonesia per 20 September 2026. Harga di Google Play bisa sedikit berbeda.
-3. **Sinyal pemakaian yang bisa ditelusuri.** Jumlah penilaian pengguna di App Store Indonesia kami pakai sebagai ukuran popularitas — angka yang siapa pun bisa verifikasi, bukan kesan sekilas.
-
-Satu kejujuran yang perlu dinyatakan: kami tidak menyebut aplikasi mana pun "paling bagus" secara mutlak, karena hasil edit foto akhirnya tergantung fotomu dan seleramu. Yang kami berikan adalah jawaban yang lebih berguna: aplikasi mana yang **terbaik untuk kebutuhan apa**.
+1. **Dokumentasi fitur resmi** — kemampuan tiap aplikasi merujuk pada halaman resmi penyedia yang dicek ulang pada **20 September 2026**.
+2. **Daftar harga pasar Indonesia** — harga aplikasi seluler diambil dari daftar pembelian dalam aplikasi (IAP) **App Store Indonesia per 20 September 2026** (harga di Google Play dapat sedikit berbeda); harga Google AI dan ChatGPT dicek pada **14–15 September 2026**.
+3. **Catatan keterbatasan:** artikel ini **belum** mempublikasikan uji foto sebelum/sesudah redaksi pada satu foto uji yang sama di ketujuh aplikasi. Karena hasil edit foto sangat dipengaruhi pencahayaan, resolusi, dan wajah pada fotomu, gunakan **checklist uji mandiri 1 foto** di bagian bawah sebelum menyetujui langganan berbayar apa pun.
 
 ## Tabel Ringkas: 7 Aplikasi Edit Foto AI
 
-| Aplikasi                 | Terbaik untuk                    | Gratis sampai mana                                           | Harga langganan (cek 20/9/2026)            |
-| ------------------------ | -------------------------------- | ------------------------------------------------------------ | ------------------------------------------ |
-| **Gemini**               | Edit foto lewat instruksi biasa  | Bisa dipakai, jatah harian terbatas                          | Google AI Plus Rp75.000/bln\*              |
-| **ChatGPT**              | Instruksi rumit sekaligus banyak | Kuota gambar harian kecil                                    | Go Rp75.000, Plus Rp349.000/bln            |
-| **Canva (Magic Studio)** | Konten harian + desain           | Cukup untuk kebutuhan harian                                 | Pro mulai Rp95.000/bln (tahunan Rp769.000) |
-| **Remini**               | Perjelas & pulihkan foto lama    | Unduh gratis, pemakaian terbatas                             | Mingguan Rp65.000–169.000/mgg              |
-| **Photoroom**            | Hapus/ganti latar, foto produk   | Unduh gratis; AI penuh lewat langganan                       | Mulai Rp24.500; hingga Rp999.000/thn       |
-| **Picsart**              | Suite lengkap kreator konten     | Gratis dipakai; kredit AI terbatas                           | Plus/Gold Rp39.000, Pro Rp50.000/bln       |
-| **Meitu**                | Retouch selfie & potret          | "Free all-in-one" (klaim developer); VIP untuk fitur premium | VIP Rp49.000/mgg–Rp84.000/bln              |
+| Aplikasi                 | Fokus alur kerja (berdasarkan fitur resmi)  | Gratis sampai mana (cek 20/9/2026)           | Harga langganan (cek 14–20/9/2026)         |
+| ------------------------ | ------------------------------------------- | -------------------------------------------- | ------------------------------------------ |
+| **Gemini**               | Edit foto lewat instruksi teks biasa        | Bisa dipakai, jatah harian terbatas          | Google AI Plus Rp75.000/bln\*              |
+| **ChatGPT**              | Instruksi bertingkat dalam satu percakapan  | Kuota gambar harian kecil                    | Go Rp75.000, Plus Rp349.000/bln            |
+| **Canva (Magic Studio)** | Edit foto ringan + langsung masuk desain    | Fitur dasar gratis untuk konten harian       | Pro mulai Rp95.000/bln (tahunan Rp769.000) |
+| **Remini**               | Memperjelas & memulihkan foto buram/lama    | Unduh gratis, pemakaian terbatas             | Mingguan Rp65.000–169.000/mgg              |
+| **Photoroom**            | Hapus/ganti latar & katalog foto produk     | Unduh gratis; fitur AI penuh lewat langganan | Mulai Rp24.500; hingga Rp999.000/thn       |
+| **Picsart**              | Suite edit foto, kolase, & template kreator | Gratis dipakai; kredit AI terbatas           | Plus/Gold Rp39.000, Pro Rp50.000/bln       |
+| **Meitu**                | Retouch potret & filter selfie              | Gratis fitur dasar; VIP untuk fitur premium  | VIP Rp49.000/mgg–Rp84.000/bln              |
 
-\* Belum termasuk pajak. Harga langganan Google/ChatGPT dari halaman resmi, dicek 14–15 September 2026; harga aplikasi HP dari App Store Indonesia, dicek 20 September 2026. Semua bisa berubah.
+\*Belum termasuk pajak untuk paket Google AI. Seluruh harga dan batas versi gratis dapat berubah sewaktu-waktu.
 
-## Gemini: Terbaik untuk Edit Foto "Ngobrol" Begitu Saja
+## Hitungan Biaya Tahunan: Hati-Hati Jebakan Tarif Mingguan
 
-Gemini adalah pintu masuk paling mulus ke edit foto AI, dan bukan kebetulan kalau frasa "edit foto ai gemini" naik terus di pencarian Google Indonesia. Model gambar Gemini yang populernya dijuluki Nano Banana — kini sudah versi 2 — bekerja seperti mendikte asisten: unggah foto, lalu tulis perintah dalam bahasa sehari-hari, misalnya "ganti latarnya jadi kafe estetik" atau "hapus orang di belakang saya". Google sendiri memamerkan alur seperti menggabungkan dua foto, mengubah gaya potret jadi figurine, sampai berganti gaya era (90-an grunge, 80-an preppy) di [halaman resminya](https://gemini.google/overview/image-generation/).
+Sebelum melihat detail tiap aplikasi, perhatikan perbandingan biaya setahun penuh dari angka resmi di atas (dihitung langsung dari tarif IAP App Store Indonesia per 20 September 2026):
 
-Kelemahannya jujur saja: Gemini bukan editor presisi. Tidak ada seleksi manual per-area, tidak ada layer — kalau hasilnya meleset sedikit, yang bisa kamu lakukan adalah memperbaiki perintah dan mengulang. Jatah versi gratis juga terbatas per hari. Kalau mulai kekurangan, paket Google AI Plus Rp75.000 per bulan memberi akses lebih longgar.
+| Aplikasi & skema paket           | Tarif tercantum               | Jika dibayar 12 bulan / 52 minggu       | Selisih vs opsi lebih hemat                             |
+| -------------------------------- | ----------------------------- | --------------------------------------- | ------------------------------------------------------- |
+| **Remini Pro (mingguan)**        | Rp169.000/minggu              | **Rp8.788.000/tahun**                   | Jauh lebih mahal dari paket tahunan aplikasi lain       |
+| **Meitu VIP (mingguan)**         | Rp49.000/minggu               | **Rp2.548.000/tahun**                   | Paket tahunan Meitu Rp299.000–439.000 (hemat >Rp2 juta) |
+| **Meitu VIP (bulanan)**          | Rp84.000/bulan                | **Rp1.008.000/tahun**                   | Lebih mahal ~2–3× dari paket tahunannya                 |
+| **Canva Pro (bulanan vs tahun)** | Rp95.000/bln vs Rp769.000/thn | Rp1.140.000 vs **Rp769.000/thn**        | Tahunan hemat Rp371.000                                 |
+| **Picsart Pro (bulanan vs thn)** | Rp50.000/bln vs Rp389.000/thn | Rp600.000 vs **Rp389.000/thn**          | Tahunan hemat Rp211.000                                 |
+| **ChatGPT Go / Google AI Plus**  | Rp75.000/bulan                | **Rp900.000/tahun** (+pajak utk Google) | Sekaligus dapat fitur teks/riset                        |
 
-Mau tahu posisi Gemini dibanding pesaing utamanya? Lihat [perbandingan ChatGPT vs Gemini vs Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/) kami.
+Pelajaran paling mahal di kategori edit foto: **jangan pernah membiarkan uji coba berlangganan mingguan berjalan otomatis.** Bila hanya butuh memulihkan 5 foto lama dalam satu akhir pekan, pakai satu periode saja lalu langsung batalkan perpanjangan otomatis di pengaturan langganan Apple ID atau Google Play.
 
-## ChatGPT: Terbaik untuk Instruksi Rumit Sekali Jalan
+## Pemetaan 7 Aplikasi Berdasarkan Kebutuhan
 
-Kalau keinginanmu panjang dan detail — "ganti latar jadi studio putih, pertahankan wajah persis, dan tambahkan pencahayaan lembut dari kiri" — ChatGPT paling andal menuruti arahan bertingkat seperti itu dalam satu percakapan. Kamu juga bisa lanjut menyuruh beberapa kali di foto yang sama tanpa mulai dari nol. Langkah lengkapnya dari persiapan sampai prompt siap salin sudah kami bedah di [panduan edit foto pakai ChatGPT](/posts/cara-edit-foto-chatgpt/).
+### 1. Gemini — Praktis untuk Edit Lewat Instruksi Teks
 
-Batasnya: versi gratis punya kuota gambar harian yang kecil — praktisnya hanya beberapa hasil per hari, dan OpenAI tidak mengumumkan angka resminya. ChatGPT Go (Rp75.000 per bulan, termasuk PPN) melonggarkannya dengan harga yang masih ramah; ChatGPT Plus Rp349.000 per bulan untuk pemakaian berat.
+Model gambar Gemini memudahkan pengeditan tanpa menu berlapis: unggah foto lalu tulis perintah dalam bahasa sehari-hari, seperti mengganti latar atau menghapus objek di belakang subjek, sebagaimana didemonstrasikan di [halaman resmi Gemini Image Generation](https://gemini.google/overview/image-generation/). Batasannya: tidak ada seleksi kuas manual atau layer presisi — bila hasil meleset, kamu harus memperbaiki perintah dan mengulang. Lihat posisi Gemini secara umum di [perbandingan ChatGPT vs Gemini vs Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/).
 
-## Canva (Magic Studio): Terbaik untuk Konten Harian Tanpa Ribet
+### 2. ChatGPT — Cocok untuk Instruksi Bertingkat
 
-Banyak orang tidak butuh editor AI canggih — mereka butuh foto jualan yang rapi, feed Instagram yang konsisten, dan poster acara komunitas selesai sebelum malam. Di wilayah itu Canva paling praktis: hapus objek, perbaiki foto lama, ganti latar, dan sisipkan hasilnya langsung ke desain dalam satu aplikasi, semuanya dari browser HP. Ini alasan yang sama membuatnya masuk [daftar 10 AI terbaik 2026](/posts/ai-terbaik-2026/) versi kami.
+Jika kamu perlu memberi beberapa arahan sekaligus dalam satu percakapan (misalnya mengganti latar, menjaga komposisi wajah, dan mengatur arah pencahayaan), alur percakapan ChatGPT memudahkan revisi bertahap pada foto yang sama. Langkah persiapan dan contoh prompt siap salin dibahas terpisah di [panduan edit foto pakai ChatGPT](/posts/cara-edit-foto-chatgpt/). Batas versi gratisnya adalah kuota gambar harian yang kecil; paket **ChatGPT Go (Rp75.000/bulan, termasuk PPN)** menjadi opsi masuk yang paling terjangkau.
 
-Versi gratisnya cukup untuk kebutuhan harian; Canva Pro mulai Rp95.000 per bulan (tahunan Rp769.000) membuka fitur AI penuh, aset premium, dan latar transparan. Kelemahannya: edit foto di Canva terasa seperti "fitur pelengkap desain" — untuk retouch wajah detail atau pemulihan foto rusak parah, aplikasi lain di daftar ini lebih jago.
+### 3. Canva (Magic Studio) — Praktis untuk Konten Harian + Desain
 
-## Remini: Terbaik untuk Memperjelas dan Memulihkan Foto Lama
+Jika tujuan akhirmu bukan sekadar foto mentah melainkan poster, katalog, atau feed media sosial, Canva menghemat langkah karena edit foto (hapus objek, hapus latar, perbaikan ringan) langsung menyatu dengan kanvas desain. Versi gratisnya memadai untuk dasar; **Canva Pro mulai Rp95.000/bulan (atau Rp769.000/tahun)** membuka fitur AI penuh dan ekspor latar transparan.
 
-Foto pernikahan orang tua yang buram, scan ijazah yang pecah, selfie lama beresolusi kecil — di tugas inilah Remini nyaris tanpa tanding. Satu ketuk, AI-nya merekonstruksi detail wajah dan menaikkan resolusi, dan developer-nya mengklaim lebih dari 100 juta foto sudah "dihidupkan" lewat aplikasi ini. Popularitasnya di Indonesia nyata: lebih dari 422.000 penilaian pengguna di App Store Indonesia per 20 September 2026 — tertinggi di antara aplikasi editor foto spesialis di daftar ini.
+### 4. Remini — Spesialis Memperjelas Foto Lama dan Buram
 
-Dua catatan penting. Pertama, hasil enhance-nya berupa rekonstruksi AI: wajah bisa tampak sedikit "terlalu mulus" dibanding aslinya, jadi jangan kaget. Kedua, dan lebih penting untuk dompet: Remini dihargai **mingguan** — paket Pro tercantum Rp169.000 per minggu, paket Lite Rp65.000–129.000 per minggu di App Store Indonesia. Sebulan penuh berlangganan Pro bisa menembus Rp700.000-an. Cobanya gratis, tapi perpanjangan otomatis — pasang pengingat atau langsung cek kebijakan langganannya.
+Remini berfokus pada rekonstruksi detail wajah dan peningkatan resolusi untuk foto lama atau buram. Dua hal yang wajib dicermati: (a) karena AI _merekonstruksi_ detail yang hilang, tekstur wajah bisa terlihat lebih halus atau sedikit berubah dibanding aslinya, dan (b) tarif mingguannya (**Rp65.000–169.000/minggu** di App Store Indonesia) sangat cepat membengkak jika lupa dimatikan.
 
-## Photoroom: Terbaik untuk Hapus Latar dan Foto Produk Jualan
+### 5. Photoroom — Fokus Foto Produk UMKM dan Hapus Latar
 
-Bagi pelaku usaha online, satu kebutuhan muncul setiap hari: foto produk dengan latar bersih, konsisten, dan cepat jadi. Photoroom dibangun persis untuk itu — developer-nya menyebut lebih dari 300 juta pengguna memakainya untuk katalog produk, lengkap dengan hapus-ganti latar, penyuntingan massal (batch), sampai latar gaya lifestyle dari satu foto produk. Untuk tugas "ganti latar" di kerangka uji kami, ini spesialisnya.
+Photoroom dirancang khusus bagi penjual online yang butuh latar bersih, konsisten, dan penyuntingan massal (batch) untuk katalog marketplace. Di App Store Indonesia, opsi pembeliannya berkisar mulai **Rp24.500 hingga Rp999.000/tahun** tergantung varian paket dan durasi. Di luar kebutuhan foto produk dan latar, alat retouch umumnya tidak selengkap suite kreator seperti Picsart.
 
-Aplikasinya gratis diunduh, dan fitur AI penuhnya terbuka lewat langganan: daftar harga pembelian dalam aplikasi di App Store Indonesia menunjukkan paket mulai Rp24.500 hingga Rp999.000 per tahun (varian PRO dan Max, mingguan sampai tahunan). Kelemahannya: di luar kebutuhan produk/latar, fitur editnya lebih tipis dibanding suite lengkap seperti Picsart atau Canva.
+### 6. Picsart — Suite Lengkap dengan Tarif Bulanan Relatif Terjangkau
 
-## Picsart: Terbaik untuk Kreator yang Mau Semua dalam Satu
+Picsart menggabungkan hapus latar, retouch, kolase, template, dan alat kreatif AI dalam satu aplikasi. Dibandingkan aplikasi berbasis tarif mingguan, paket **Plus/Gold Rp39.000/bulan** dan **Pro Rp50.000/bulan** (atau tahunan Rp299.000–389.000) tergolong lebih rasional bagi kreator rutin, meski antarmukanya lebih padat untuk pemula.
 
-Picsart adalah kotak peralatan paling lengkap di daftar ini: hapus latar, retouch, filter, kolase, template, sampai asisten kreatif berbasis chat (Picsart Aura) — developer-nya menyebut lebih dari 150 juta kreator memakainya, dan aplikasinya sendiri gratis dipakai dengan kredit AI terbatas. Kalau kamu seorang kreator konten yang tiap minggu butuh jenis edit berbeda, satu langganan Picsart bisa menggantikan tiga aplikasi kecil.
+### 7. Meitu — Fokus Retouch Potret dan Selfie
 
-Harganya justru termasuk yang paling wajar: paket Plus/Gold Rp39.000 per bulan, Picsart Pro Rp50.000 per bulan, dengan tarif tahunan Rp299.000–389.000 di App Store Indonesia. Kelemahannya: banyaknya menu bikin kurva belajarnya paling curam di daftar ini, dan beberapa fitur AI terbaiknya hanya bisa diakses lewat langganan.
+Meitu populer untuk filter potret dan retouch cepat. Versi gratisnya menyediakan alat dasar, sementara paket VIP dibanderol **Rp49.000/minggu**, **Rp84.000/bulan**, atau **Rp299.000–439.000/tahun**. Jika ingin hasil potret tetap natural, turunkan intensitas efek otomatis agar karakter wajah asli tidak hilang.
 
-## Meitu: Terbaik untuk Retouch Selfie dan Potret
+## Checklist Uji Mandiri 1 Foto Sebelum Membayar
 
-Meitu masih jadi rujukan utama retouch wajah di Indonesia — filter, efek AI, dan "instant beautification"-nya jadi standar yang ditiru aplikasi selfie lain. Developer-nya memasangkannya sebagai editor "free all-in-one", dan untuk pemakaian santai (filter harian, efek AI art, rapikan selfie) versi gratisnya memang cukup. Untuk pasar Indonesia, aplikasi ini mencatat lebih dari 17.000 penilaian di App Store Indonesia — di bawah Remini atau Picsart, tapi tetap salah satu yang paling dikenal namanya.
+Jangan berlangganan hanya karena iklan atau jumlah unduhan. Ambil **1 foto milikmu sendiri** yang agak menantang (ada rambut/tepi baju, latar ramai, dan tulisan kecil di baju atau kemasan), lalu uji di 2–3 aplikasi gratis selama 10 menit dan periksa 4 titik ini:
 
-Fitur premium-nya dibungkus VIP: Rp49.000 per minggu, Rp84.000 per bulan, atau paket tahunan Rp299.000–439.000 (tergantung varian) di App Store Indonesia. Kelemahan jujurnya: hasil beautification bawaannya cenderung "rata" ala standar kecantikan — kalau mau hasil yang tidak mengubah identitas wajah, atur levelnya rendah atau pilih aplikasi lain.
+1. **Tepi objek dan rambut:** perbesar (zoom 200%) di bagian rambut, kacamata, atau pegangan cangkir. Apakah tepinya bergerigi atau ikut terpotong?
+2. **Konsistensi identitas dan teks:** pastikan wajah tidak berubah jadi "orang lain" dan tulisan pada kemasan produk tidak berubah menjadi huruf acak.
+3. **Kewajaran cahaya dan bayangan:** saat mengganti latar, periksa apakah arah cahaya pada subjek cocok dengan latar baru atau terlihat seperti tempelan.
+4. **Resolusi ekspor dan watermark:** simpan hasilnya ke galeri dan cek ukuran piksel aslinya — beberapa aplikasi menampilkan pratinjau tajam di layar tetapi menurunkan resolusi atau menempelkan watermark pada versi gratis.
 
-## Pilih Sesuai Kebutuhanmu
+## Batasan Etika yang Wajib Dijaga
 
-Kalau harus meringkas seluruh artikel ini dalam satu paragraf: mulai dari yang gratis dulu. **Gemini gratis** untuk edit foto lewat instruksi biasa, **Canva gratis** untuk merapikan dan mengemas hasilnya, dan **Remini** untuk foto lama yang ingin diselamatkan. Baru setelah kamu benar-benar merasa terbata-bata kuota harian, naik ke langganan — dan pilih satu yang paling sering kamu pakai: ChatGPT Go kalau kamu pengguna ChatGPT rutin, Google AI Plus kalau kamu pengguna Gemini, Canva Pro untuk kreator, Photoroom untuk penjual online, Picsart untuk kreator serbaguna, dan VIP Meitu untuk penggemar selfie.
-
-Dua hal yang sebaiknya dipegang sebelum membayar apa pun:
-
-- **Waspadai harga mingguan.** Remini, Meitu, dan beberapa paket Photoroom dihargai per minggu. Angkanya tampak kecil di layar, tapi dikali 52 minggu bisa melampaui langganan tahunan aplikasi lain. Kalau mencoba, matikan perpanjangan otomatis setelah tagihan pertama.
-- **Jangan dua langganan sekaligus.** Kebutuhan edit foto hampir selalu bisa ditutup satu layanan; langganan kedua biasanya cuma kebiasaan, bukan kebutuhan.
-
-Terakhir, satu pengingat etika yang berlaku di semua aplikasi di atas: jangan edit foto orang lain tanpa izin, dan jauh-jauh dari mengubah dokumen resmi seperti KTP atau ijazah — selain berisiko hukum, sebagian besar aplikasi juga menolak permintaan semacam itu. Untuk kebutuhan di luar edit foto, [direktori AI tools](/ai-tools/) kami memetakan pilihan AI 2026 per kategori — chatbot, video, musik, produktivitas — lengkap dengan catatan harganya.
+Apa pun aplikasi yang dipilih: jangan mengedit foto orang lain tanpa izin, dan jangan memakai alat edit AI untuk mengubah dokumen resmi seperti KTP, SIM, ijazah, atau bukti transfer. Selain berisiko hukum, sebagian besar penyedia layanan juga memblokir permintaan tersebut. Untuk kebutuhan AI di luar edit foto, lihat [direktori AI tools TeknoPulse](/ai-tools/).
 
 ---
 
-_Panduan ini terakhir dicek 20 September 2026: fitur dari halaman resmi tiap penyedia, harga aplikasi HP dari daftar pembelian dalam aplikasi App Store Indonesia, dan harga ChatGPT/Gemini dari halaman resmi keduanya untuk pasar Indonesia (dicek 14–15 September 2026). Harga dan batas versi gratis bisa berubah sewaktu-waktu; artikel ini dijadwalkan ditinjau ulang tiap 30 hari dan tidak memuat tautan afiliasi._
+_Panduan ini memetakan fitur dari halaman resmi penyedia dan daftar harga App Store Indonesia yang dicek pada 20 September 2026 (harga Google AI dan ChatGPT dicek 14–15 September 2026). Artikel ini tidak memuat tautan afiliasi._
