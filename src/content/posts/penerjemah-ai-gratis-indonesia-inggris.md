@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: true
 coverImage: '../../assets/images/penerjemah-ai-gratis-indonesia-inggris-16x9.png'
-coverImageAlt: 'Dua cangkir putih berdampingan di meja kayu dekat jendela, dengan buku catatan, kabel, dan ponsel'
+coverImageAlt: 'Ponsel di atas meja kayu menampilkan ikon DeepL, di sampingnya laptop menampilkan ikon Google Translate'
 format: 'panduan-pembaca'
 source:
   - name: 'Google — Cara menerjemahkan teks'
