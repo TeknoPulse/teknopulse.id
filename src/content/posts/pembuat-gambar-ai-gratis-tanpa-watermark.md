@@ -8,6 +8,8 @@ tags: ['AI gratis', 'Gambar AI', 'ChatGPT', 'Gemini']
 category: AI
 author: 'TeknoPulse Redaksi'
 draft: true
+coverImage: '../../assets/images/pembuat-gambar-ai-gratis-tanpa-watermark-16x9.png'
+coverImageAlt: 'Ilustrasi gambar dengan nama Adobe Firefly, Gemini, dan ChatGPT'
 format: 'panduan-pembaca'
 source:
   - name: 'Adobe — Pembuat gambar Firefly dari teks'
