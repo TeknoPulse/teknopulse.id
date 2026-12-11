@@ -16,7 +16,7 @@ export const categories: Record<string, Category> = {
     color: 'hsl(270, 80%, 60%)', // Purple
     bgColor: 'hsl(270, 80%, 60% / 0.1)',
     hoverColor: 'hsl(270, 80%, 60% / 0.2)',
-    description: 'Machine learning, model AI, riset, dan tools AI',
+    description: 'Cara memakai alat AI untuk kerja dan belajar.',
   },
   Developer: {
     name: 'Developer',
@@ -24,8 +24,7 @@ export const categories: Record<string, Category> = {
     color: 'hsl(140, 70%, 45%)', // Green
     bgColor: 'hsl(140, 70%, 45% / 0.1)',
     hoverColor: 'hsl(140, 70%, 45% / 0.2)',
-    description:
-      'Bahasa pemrograman, API, library, IDE, dan development tools untuk membangun software',
+    description: 'Panduan menulis kode dan memakai asisten AI dalam proyek perangkat lunak.',
   },
   Software: {
     name: 'Software',
@@ -33,8 +32,7 @@ export const categories: Record<string, Category> = {
     color: 'hsl(200, 80%, 55%)', // Light blue
     bgColor: 'hsl(200, 80%, 55% / 0.1)',
     hoverColor: 'hsl(200, 80%, 55% / 0.2)',
-    description:
-      'Aplikasi, platform, operating systems, databases, frameworks, dan perkembangan software',
+    description: 'Panduan memasang patch, mengelola sertifikat, dan mengganti kredensial.',
   },
   Automation: {
     name: 'Automation',
@@ -42,8 +40,7 @@ export const categories: Record<string, Category> = {
     color: 'hsl(40, 85%, 55%)', // Yellow-orange
     bgColor: 'hsl(40, 85%, 55% / 0.1)',
     hoverColor: 'hsl(40, 85%, 55% / 0.2)',
-    description:
-      'Otomasi workflow, integrasi, API, agent, dan sistem no-code/low-code yang menghubungkan berbagai tools',
+    description: 'Cara mengotomatiskan tugas dengan n8n dan merancang alur kerja berbantuan AI.',
   },
   Experiments: {
     name: 'Experiments',
@@ -60,7 +57,8 @@ export const categories: Record<string, Category> = {
     color: 'hsl(180, 70%, 50%)', // Teal
     bgColor: 'hsl(180, 70%, 50% / 0.1)',
     hoverColor: 'hsl(180, 70%, 50% / 0.2)',
-    description: 'Explainer, analisis, dan konteks di balik perkembangan teknologi',
+    description:
+      'Contoh penggunaan AI untuk berlatih keterampilan, membuat konten, dan menilai alat coding.',
   },
 };
 

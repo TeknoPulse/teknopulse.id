@@ -62,6 +62,11 @@ test('listing page landmarks', async (t) => {
         for (const name of ['Misi kami', 'Cara kami menyusun panduan', 'Fokus konten']) {
           assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 1);
         }
+        assert.match(
+          await main.locator('a[href="/category/ai/"]').innerText(),
+          /Cara memakai alat AI untuk kerja dan belajar/
+        );
+        assert.equal(await main.locator('a[href="/category/experiments/"]').count(), 0);
         for (const name of ['Sekilas', 'Tautan']) {
           assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 0);
         }
