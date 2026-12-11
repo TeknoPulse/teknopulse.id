@@ -7,7 +7,7 @@ updatedAt: 2026-12-11T07:00:00+07:00
 tags: ['Penerjemah AI', 'Bahasa Indonesia', 'Google Translate', 'DeepL']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: true
+draft: false
 coverImage: '../../assets/images/penerjemah-ai-gratis-indonesia-inggris-16x9.png'
 coverImageAlt: 'Ponsel di atas meja kayu menampilkan ikon DeepL, di sampingnya laptop menampilkan ikon Google Translate'
 format: 'panduan-pembaca'
@@ -28,7 +28,7 @@ source:
 
 Terjemahan yang terdengar lancar belum tentu mempertahankan maksud. Permintaan “kalau berkenan” bisa kehilangan nuansa, dan permintaan yang bersyarat bisa berubah menjadi janji. Uji kedua arah bahasa dengan teks yang memuat konteks, bukan hanya kata lepas.
 
-**Dokumentasi terakhir dicek: 11 Desember 2026.** Laman resmi Google dan DeepL mendokumentasikan pilihan bahasa dan cara menerjemahkan teks. Draf ini belum memuat hasil uji penerjemahan atau pilihan pemenang. Cek kembali dokumentasi sebelum terbit dan setiap 2–3 bulan sesudahnya.
+**Dokumentasi terakhir dicek: 11 Desember 2026.** Laman resmi Google dan DeepL mendokumentasikan pilihan bahasa dan cara menerjemahkan teks. Panduan ini tidak memilih pemenang karena hasil tiap alat bergantung pada teks yang kamu uji. Cek kembali dokumentasi setiap 2–3 bulan.
 
 ## Siapkan bahan uji yang sama
 
