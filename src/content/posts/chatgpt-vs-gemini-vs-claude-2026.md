@@ -1,9 +1,10 @@
 ---
-title: 'ChatGPT vs Gemini vs Claude: Bagus Mana? (Uji 2026)'
+title: 'ChatGPT vs Gemini vs Claude: Perbandingan Fitur & Harga 2026'
 slug: 'chatgpt-vs-gemini-vs-claude-2026'
-summary: 'Perbandingan ChatGPT vs Gemini vs Claude untuk pembaca Indonesia: kualitas jawaban per kebutuhan, fasih tidaknya bahasa Indonesia, batas versi gratis, dan harga rupiah resmi.'
-metaDescription: 'ChatGPT, Gemini, atau Claude? Bandingkan kualitas jawaban, bahasa Indonesia, versi gratis, dan harga rupiahnya — plus rekomendasi per kebutuhanmu.'
+summary: 'Perbandingan ChatGPT vs Gemini vs Claude berdasarkan fitur resmi, batas versi gratis, dan harga rupiah di Indonesia — lengkap dengan kit uji mandiri 3 prompt setara.'
+metaDescription: 'ChatGPT, Gemini, atau Claude? Bandingkan fitur resmi, batas versi gratis, harga rupiah di Indonesia, dan pakai kit uji mandiri 3 prompt untuk memilih.'
 publishedAt: 2026-09-19T07:00:00+07:00
+updatedAt: 2026-12-11
 tags: ['ChatGPT', 'Gemini', 'Claude', 'review']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -12,13 +13,13 @@ coverImage: '../../assets/images/chatgpt-vs-gemini-vs-claude-2026-16x9.png'
 format: 'panduan-pembaca'
 faq:
   - question: 'ChatGPT, Gemini, dan Claude, mana yang paling bagus di 2026?'
-    answer: 'Tidak ada pemenang tunggal. Pola paling aman di 2026: Gemini untuk belajar dan ekosistem Google, ChatGPT untuk serbaguna sehari-hari, dan Claude untuk dokumen panjang serta coding. Pilih berdasarkan tugas yang paling sering kamu kerjakan, bukan berdasarkan skornya di internet.'
+    answer: 'Tidak ada pemenang tunggal. Berdasarkan ekosistem dan struktur paket resminya: Gemini praktis bagi pengguna Google Docs/Drive dan pelajar, ChatGPT serbaguna dengan opsi pembayaran lokal yang mudah, dan Claude banyak dipakai untuk meninjau dokumen panjang serta coding. Uji ketiganya lewat akun gratis memakai tugasmu sendiri sebelum berlangganan.'
   - question: 'Apakah ketiganya bisa dipakai gratis sekaligus?'
-    answer: 'Bisa. ChatGPT gratis sudah tanpa batas untuk chat teks, Gemini gratis dipakai lewat aplikasi dan web, dan Claude gratis dengan batas pemakaian yang direset tiap lima jam. Kombinasi ketiganya tanpa biaya sudah menutup sebagian besar kebutuhan harian.'
+    answer: 'Bisa. Per pengecekan 14–15 September 2026, ChatGPT, Gemini, dan Claude sama-sama menyediakan akses gratis di web/aplikasi dengan batas kuota yang berbeda-beda (Claude memakai jendela reset tiap 5 jam). Kamu bisa mencoba ketiganya tanpa kartu kredit.'
   - question: 'Berapa total biaya kalau berlangganan ketiganya sekaligus di Indonesia?'
-    answer: 'Per 15 September 2026: ChatGPT Plus Rp349.000, Google AI Pro Rp309.000 (belum termasuk pajak), dan Claude Pro sekitar Rp352.000 (20 dolar AS). Totalnya sekitar Rp1 juta per bulan — tapi untuk kebanyakan orang, satu langganan saja sudah lebih dari cukup.'
-  - question: 'Mana yang paling fasih berbahasa Indonesia?'
-    answer: 'Ketiganya fasih untuk tugas umum. Yang membedakan, Gemini diluncurkan resmi di Indonesia dengan penyetelan khusus untuk bahasa dan konteks lokal, sehingga paling peka pada istilah sehari-hari. ChatGPT dan Claude tetap mengikuti gaya bahasa yang kamu pakai di prompt.'
+    answer: 'Per 14–15 September 2026: ChatGPT Plus Rp349.000, Google AI Pro Rp309.000 (belum termasuk pajak), dan Claude Pro sekitar Rp352.000 (20 USD). Totalnya sekitar Rp1 juta per bulan — namun bagi mayoritas pengguna, satu langganan saja sudah cukup.'
+  - question: 'Apakah artikel ini menyajikan hasil uji prompt sendiri dari ketiganya?'
+    answer: 'Tidak. Perbandingan ini berbasis dokumentasi fitur, batas gratis, dan harga resmi per 14–15 September 2026. Di bagian bawah kami menyediakan 3 prompt setara dan rubrik penilaian agar kamu bisa langsung menguji kualitas jawaban ketiganya di akun gratis.'
 source:
   - name: 'OpenAI — ChatGPT Pricing (lokal id-ID)'
     url: 'https://chatgpt.com/id-ID/pricing/'
@@ -37,109 +38,116 @@ source:
     primary: false
 ---
 
-ChatGPT vs Gemini vs Claude — bagus mana? Pertanyaan ini tidak punya jawaban tunggal; siapa pun yang menunjuk satu juara absolut sedang menjual sesuatu. Setelah membandingkan kualitas jawaban per tugas, bahasa Indonesia, batas versi gratis, dan harga resmi rupiah, polanya jelas: masing-masing menang di arena berbeda. Semua angka dicek per 15 September 2026 — rekomendasi lengkapnya ada di bawah.
+Memilih antara **ChatGPT, Gemini, dan Claude** sering terasa membingungkan karena ketiganya sama-sama fasih berbahasa Indonesia dan menyediakan paket gratis. Daripada mengklaim satu pemenang mutlak tanpa bukti benchmark, panduan ini membandingkan ketiganya dari sisi yang bisa kamu verifikasi langsung: **ekosistem kerja, batas versi gratis, harga rupiah di Indonesia (dicek 14–15 September 2026)**, lalu menutupnya dengan **kit uji mandiri 3 prompt setara** agar kamu bisa menilai kualitas keluarannya sendiri dalam 10 menit.
 
-## Kesimpulan Cepat: ChatGPT vs Gemini vs Claude, Siapa Cocok ke Mana
+## Ringkasan Cepat: Cocok untuk Kebutuhan Mana?
 
-Kalau buru-buru, begini peta hasil perbandingan ChatGPT vs Gemini vs Claude versi TeknoPulse:
+| Kebutuhan utama                | Kandidat paling relevan | Dasar pertimbangan (berdasarkan fitur & paket resmi)                                             |
+| ------------------------------ | ----------------------- | ------------------------------------------------------------------------------------------------ |
+| Tugas sekolah & ekosistem Docs | **Gemini**              | Terintegrasi di Gmail, Docs, dan Drive; konteks hingga 1 juta token; ada penawaran mahasiswa     |
+| Kerja harian & bayar lokal     | **ChatGPT**             | Serbaguna untuk teks & gambar; paket masuk Go Rp75.000 resmi rupiah dan mendukung dompet digital |
+| Dokumen panjang & review kode  | **Claude**              | Dirancang kuat untuk analisis teks panjang dan alur kerja pemrograman; tagihan dalam USD         |
+| Anggaran nol (tanpa langganan) | **Kombinasi gratis**    | Gabungkan akses gratis ketiganya sesuai batas kuota masing-masing                                |
 
-| Kebutuhanmu                    | Pilihan terbaik        | Alasan singkat                                                                                     |
-| ------------------------------ | ---------------------- | -------------------------------------------------------------------------------------------------- |
-| Tugas sekolah & kuliah         | **Gemini**             | Gratis, konteks 1 juta token, hidup di Docs dan Drive; mahasiswa bisa klaim AI Plus gratis setahun |
-| Kerja kantoran & tulis-menulis | **ChatGPT**            | Paling serbaguna untuk tugas campuran; paket Go Rp75.000 jadi titik masuk termurah                 |
-| Coding                         | **Claude**             | Model andalannya pernah duduk di puncak peringkat agregat Artificial Analysis; gaya kodenya rapi   |
-| Edit foto & gambar             | **ChatGPT**            | Editor gambar berbasis perintah paling ramah pemula                                                |
-| Dokumen panjang & analisis     | **Claude**             | Nyaman untuk kontrak, laporan riset, dan dokumen kebijakan                                         |
-| Nol budget                     | **ChatGPT + DeepSeek** | Chat teks ChatGPT tanpa batas; DeepSeek gratis penuh di aplikasi                                   |
+Jika kamu juga ingin melihat kategori lain seperti gambar artistik, video, musik, atau DeepSeek, lihat [peta 10 layanan AI 2026](/posts/ai-terbaik-2026/) — halaman ini sengaja berfokus hanya pada tiga asisten utama tersebut.
 
-Satu catatan sebelum masuk ke detail: ketiganya bergerak cepat. Harga dan batas versi gratis di artikel ini adalah angka resmi yang kami cek ulang per 15 September 2026, dan halaman ini dijadwalkan ditinjau lagi tiap 30 hari.
+## Dasar Perbandingan dan Batasannya
 
-## Cara Kami Menguji
+Agar ekspektasi tetap jelas, berikut sumber data yang dipakai di halaman ini:
 
-Kami tidak punya laboratorium, jadi perbandingan ini dibangun dari tiga bahan yang semuanya bisa kamu verifikasi sendiri:
+1. **Halaman resmi penyedia (dicek 14–15 September 2026).** Seluruh batas paket gratis, fitur integrasi, dan banderol rupiah diambil dari halaman harga resmi OpenAI, Google Indonesia, dan Anthropic.
+2. **Konteks pemakaian di Indonesia.** Kemudahan pembayaran lokal (GoPay/DANA/QRIS vs kartu bertransaksi dolar), ketersediaan harga rupiah resmi, dan tips mengarahkan bahasa Indonesia.
+3. **Batas transparansi:** Artikel ini **bukan** uji laboratorium dengan pasangan sampel keluaran model terbaru yang dibekukan pada satu tanggal, karena model di balik ChatGPT, Gemini, dan Claude diperbarui berkala sepanjang tahun. Karena itu, kami menyertakan kit uji mandiri di bawah agar kamu dapat menguji versi model yang aktif saat ini langsung pada tugasmu.
 
-1. **Dokumen resmi penyedia.** Halaman harga, batas pemakaian, dan fitur yang diumumkan secara resmi oleh OpenAI, Google, dan Anthropic — semua kami cek ulang pada 14–15 September 2026. Angka rupiah diambil dari harga resmi pasar Indonesia kalau tersedia.
-2. **Hasil pengujian pihak ketiga yang bisa ditelusuri.** Untuk soal kualitas model, kami memakai rujukan publik seperti peringkat agregat Artificial Analysis, bukan kesan pribadi yang tak bisa dibuktikan.
-3. **Konteks pemakaian di Indonesia.** Metode pembayaran lokal, penyetelan bahasa Indonesia, dan kebiasaan tugas harian pembaca TeknoPulse — dari mengetik tugas kuliah sampai menyusun laporan kerja.
+## Versi Gratis: Batas Nyata (Cek 14–15 September 2026)
 
-Untuk pemakaian harian yang tidak menuntut perbandingan model, [cara memanfaatkan ChatGPT untuk pekerjaan](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/) lebih langsung ke intinya.
+| Aspek       | ChatGPT                               | Gemini                                                               | Claude                                                            |
+| ----------- | ------------------------------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Chat teks   | Gratis dengan akses chat teks longgar | Gratis di aplikasi dan web                                           | Gratis dengan batas pemakaian berkala                             |
+| Gambar      | Bisa, kuota harian kecil              | Bisa, jatah lebih longgar bagi pelanggan                             | Terbatas                                                          |
+| Batas resmi | Kuota gambar tidak diumumkan angkanya | Pelanggan berbayar dapat akses 2× (Plus) hingga 4× (Pro) lebih besar | Semua paket direset tiap 5 jam; Pro minimal 5× lipat versi gratis |
 
-Kami tidak menerima komisi dari penyedia mana pun di artikel ini, jadi rekomendasinya murni mengikuti kebutuhanmu.
+Pola batasnya berbeda di tiap layanan:
 
-Satu batasan yang perlu kami akui dengan jujur: ini bukan pengujian laboratorium dengan ribuan prompt terstandar, dan model ketiganya bisa berubah beberapa kali setahun. Anggap artikel ini sebagai peta awal yang cepat — cukup akurat untuk mengambil keputusan, tapi keputusan final tetap lewat mencoba versi gratis masing-masing selama beberapa hari. Tidak ada cara yang lebih jujur untuk menilai cocok atau tidaknya sebuah asisten AI daripada memakainya untuk pekerjaanmu sendiri.
+- **ChatGPT** terasa paling longgar untuk percakapan teks biasa, tetapi cepat mentok bila kamu sering membuat atau mengedit gambar di akun gratis (rinciannya ada di [panduan edit foto pakai ChatGPT](/posts/cara-edit-foto-chatgpt/)). Jika ingin mencoba tanpa akun, cek juga [batas akses ChatGPT tanpa login](/posts/chatgpt-gratis-tanpa-login/).
+- **Gemini** tidak menyebut angka pesan harian, tetapi membedakan jatah akses fitur berat antara pengguna gratis dan pelanggan berbayar.
+- **Claude** memakai jendela reset lima jam; percakapan dengan lampiran dokumen besar akan lebih cepat menghabiskan jatah dibanding obrolan singkat.
 
-## Bahasa Indonesia: Uji Khusus untuk Pembaca Lokal
+## Harga di Indonesia: Rupiah per Bulan (Cek 14–15 September 2026)
 
-Ini bagian yang jarang dibahas ulasan internasional, padahal paling menentukan untuk kita. Kabar baiknya: ketiganya fasih berbahasa Indonesia untuk tugas umum — kamu tidak akan menemukan kalimat kaku yang mencengangkan di mana pun pilihanmu.
+| Paket          | Harga resmi                   | Catatan pajak & pembayaran                                               |
+| -------------- | ----------------------------- | ------------------------------------------------------------------------ |
+| ChatGPT Go     | **Rp75.000/bulan**            | Sudah termasuk PPN; mendukung metode lokal                               |
+| ChatGPT Plus   | **Rp349.000/bulan**           | Sudah termasuk PPN                                                       |
+| Google AI Plus | **Rp75.000/bulan**            | Belum termasuk pajak; termasuk 400 GB penyimpanan Google                 |
+| Google AI Pro  | **Rp309.000/bulan**           | Belum termasuk pajak (±Rp343.000 dengan PPN 11%); termasuk 5 TB          |
+| Claude Pro     | **20 USD/bulan (±Rp352.000)** | Tagihan USD (kurs acuan BI Rp17.600/USD per 11/9/2026); atau 200 USD/thn |
 
-Yang membedakan ada di lapisan halusnya. Gemini punya nilai tambah yang belum dimiliki pesaingnya di pasar kita: Google meluncurkannya resmi di Indonesia dengan penyetelan khusus untuk bahasa dan konteks lokal. Hasilnya paling terasa pada istilah sehari-hari — istilah kuliner, ungkapan santai, atau nama instansi lokal yang tidak selalu dimengerti model lain.
+Dari sisi kemudahan bayar di Indonesia:
 
-ChatGPT adalah pengikut gaya terbaik: ia menyesuaikan diri dengan bahasa yang kamu pakai di prompt. Tulis santai, jawabannya santai; minta gaya email resmi, dia mengformalkan diri. Claude cenderung tampil rapi dan hati-hati — gaya yang pas untuk dokumen resmi, kadang terasa kaku untuk obrolan santai.
+- **ChatGPT** paling ramah dompet lokal — lihat langkahnya di [cara bayar ChatGPT pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/).
+- **Google AI** ditagih lewat akun Google (Play Store/kartu) dan menyertakan kapasitas penyimpanan Google One.
+- **Claude** menagih dalam dolar AS sehingga nominal akhir mengikuti kurs dan biaya transaksi internasional penerbit kartu.
 
-Tips praktis kami: tulis prompt dalam bahasa sehari-hari yang kamu pakai, lalu sebutkan gaya yang diinginkan ("bahasakan santai untuk presentasi kelas"). Ketiga asisten ini sama-sama merespons arahan gaya dengan baik.
+## Kecocokan per Skenario (Berdasarkan Fitur Resmi)
 
-Ada juga detail kecil yang jarang disadari: format angka dan tanggal. Ketiganya kadang menulis "September 15, 2026" mengikuti kebiasaan format asingnya — sekali kamu minta "pakai format tanggal Indonesia", semuanya menyesuaikan. Hal serupa berlaku untuk istilah teknis: sebutkan padanan yang kamu mau di prompt, misalnya "sebut istilahnya dalam bahasa Indonesia, di dalam kurung cantumkan istilah Inggrisnya". Arahan sekecil ini membuat hasil ketiganya jauh lebih konsisten untuk kebutuhan dokumen lokal.
+### 1. Tugas sekolah, kuliah, dan riset dokumen Google → Gemini
 
-## Versi Gratis: Batas Nyata per 15 September 2026
+Jika catatan, tugas, dan slide-mu sudah tersimpan di Google Drive dan Docs, Gemini memotong banyak langkah salin-tempel. Jendela konteks hingga 1 juta token memungkinkan satu percakapan menampung materi panjang sekaligus. Sebelum membayar, pelajar dan mahasiswa sebaiknya mengecek dulu ketersediaan promo verifikasi mahasiswa di [halaman paket Google AI Indonesia](https://one.google.com/intl/id_id/about/google-ai-plans/).
 
-Inilah bagian yang paling sering berubah — dan paling sering disalahkutip. Begini kondisi terkini:
+### 2. Kerja kantoran serbaguna & draf harian → ChatGPT
 
-|             | ChatGPT                               | Gemini                                                             | Claude                                                            |
-| ----------- | ------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| Chat teks   | **Tanpa batas** sejak Agustus 2026    | Gratis di aplikasi dan web                                         | Gratis, dengan batas pemakaian                                    |
-| Gambar      | Bisa, kuota harian kecil              | Bisa, lebih longgar bagi pelanggan                                 | Terbatas                                                          |
-| Batas resmi | Kuota gambar tidak diumumkan angkanya | Pelanggan berbayar dapat akses 2×–4× lipat dibanding non-pelanggan | Semua paket direset tiap 5 jam; Pro minimal 5× lipat versi gratis |
+Untuk campuran tugas harian — dari merangkum catatan rapat, menulis draf email, hingga membuat visual ringan — ChatGPT menawarkan alur serbaguna dengan paket masuk **Rp75.000/bulan (ChatGPT Go)** yang setara dengan Google AI Plus. Panduan langkah demi langkahnya tersedia di [cara menggunakan ChatGPT untuk kerja dan belajar sehari-hari](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/).
 
-Tiga catatan penting dari tabel di atas. Pertama, ChatGPT gratis kini tanpa batas untuk chat teks — kebijakan yang mengubah persaingan di pasar Indonesia — tetapi pembuatan gambar tetap punya kuota harian kecil tanpa angka resmi (kami bahas detailnya di [panduan edit foto pakai ChatGPT](/posts/cara-edit-foto-chatgpt/)). Kedua, Gemini tidak mengumumkan angka kuota versi gratisnya; yang resmi hanya perbandingannya — pelanggan Google AI mendapat akses "2× lipat" (paket Plus) atau "4× lipat" (paket Pro) dibanding yang bukan pelanggan. Ketiga, Claude secara resmi tidak menyebut jumlah pesan; yang dijamin hanya jendela reset lima jam dan fakta bahwa paket Pro memberi setidaknya lima kali lipat pemakaian versi gratis.
+### 3. Analisis dokumen panjang dan pemrograman → Claude
 
-Praktisnya untuk kamu: buat chat teks dan tugas tulis-menulis, versi gratis ChatGPT adalah yang paling longgar. Untuk pemakaian berat tanpa biaya sama sekali, tambahkan DeepSeek — nanti kami bahas di bawah. Jika kamu tidak ingin membuat akun ChatGPT, cek juga [fakta dan batas akses ChatGPT tanpa login](/posts/chatgpt-gratis-tanpa-login/).
+Claude banyak dipilih untuk meninjau dokumen terstruktur (kontrak, spesifikasi teknis, kebijakan) serta membantu review dan penulisan kode. Jika kebutuhan utamamu adalah coding di editor, baca juga [panduan memilih AI untuk coding berdasarkan dokumentasi resmi](/posts/ai-terbaik-untuk-coding/).
 
-Kapan gratisan mulai terasa sempit? Di tempat yang berbeda untuk masing-masing. Di ChatGPT, temboknya muncul di gambar — kuota harian kecilnya habis setelah beberapa hasil, meski chat teks tetap mengalir. Di Gemini, tidak ada tembok eksplisit; yang terjadi adalah jatah aksesmu lebih kecil dibanding pelanggan berbayar, dan itu terasa saat kamu memakai fitur yang lebih berat. Di Claude, jendela reset lima jam membuat sesi kerja panjang dengan dokumen besar paling cepat menggerus jatah. Ketiganya tetap longgar untuk mencoba — batasnya baru terasa saat pemakaianmu benar-benar intensif, dan di situlah langganan mulai masuk hitungan.
+## Kit Uji Mandiri: 3 Prompt Setara untuk Mencoba Sendiri
 
-## Harga di Indonesia: Rupiah per Bulan
+Karena performa tiap model terus berubah mengikuti pembaruan berkala, jalankan **3 prompt yang sama persis** di akun gratis ChatGPT, Gemini, dan Claude pada hari yang sama. Gunakan data publik atau data rekaan — jangan unggah dokumen rahasia.
 
-Semua harga resmi, dicek 14–15 September 2026:
+### Uji 1 — Ekstraksi fakta tanpa mengarang (Bahasa Indonesia formal)
 
-| Paket          | Harga                         | Catatan                                                                |
-| -------------- | ----------------------------- | ---------------------------------------------------------------------- |
-| ChatGPT Go     | **Rp75.000/bulan**            | Sudah termasuk PPN                                                     |
-| ChatGPT Plus   | **Rp349.000/bulan**           | Sudah termasuk PPN                                                     |
-| Google AI Plus | **Rp75.000/bulan**            | Belum termasuk pajak; termasuk 400 GB penyimpanan                      |
-| Google AI Pro  | **Rp309.000/bulan**           | Belum termasuk pajak — sekitar Rp343.000 dengan PPN 11%; 5 TB          |
-| Claude Pro     | **20 USD/bulan (±Rp352.000)** | Dibayar dalam dolar; atau 200 USD/tahun (±Rp3,5 juta, dibayar di muka) |
+```text
+Bacalah teks berikut dan buat tabel berisi: Syarat | Batas Waktu | Catatan Khusus.
+Aturan: gunakan hanya informasi yang tertulis di teks. Jika batas waktu tidak disebut,
+tulis "Tidak tercantum". Gunakan format tanggal Indonesia (misal: 11 Desember 2026).
 
-Konversi Claude memakai kurs acuan Bank Indonesia Rp17.600 per dolar AS (11 September 2026), dibulatkan. Perlu diingat, Anthropic menagih dalam dolar AS, jadi total di tagihan kartumu bisa sedikit berbeda mengikuti kurs harian penerbit kartu.
+[Tempel 2–3 paragraf pengumuman publik atau aturan lomba di sini]
+```
 
-Cara membayarnya juga berbeda tingkat kemudahannya. ChatGPT paling ramah dompet lokal — [bisa dibayar pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/) tanpa kartu kredit, plus solusinya kalau pembayaran ditolak. Google AI ditagih lewat akun Google kamu, dan Claude menuntut kartu yang mendukung transaksi dolar.
+### Uji 2 — Adaptasi nada Bahasa Indonesia lokal
 
-Bagaimana membacanya? Paket masuk Rp75.000 — ChatGPT Go maupun Google AI Plus — setara sekitar Rp2.500 per hari. Di harga segelas air botol premium ini, pertanyaannya bukan lagi "mampu atau tidak", tapi "dipakai atau tidak". Naik kelas ke ChatGPT Plus atau Google AI Pro baru masuk akal kalau kamu pemakai berat yang menggerus batas versi gratis hampir tiap hari — jangan bayar Rp349.000 untuk fitur yang tidak kamu sentuh. Khusus pelajar dan mahasiswa: cek dulu penawaran Google AI Plus gratis setahun di halaman resminya sebelum membeli apa pun, dan khusus Claude, langganan tahunan 200 USD menghemat sekitar 17% dibanding bulanan (240 USD) — layak dipertimbangkan kalau kamu sudah yakin memakainya jangka panjang.
+```text
+Tulis ulang pesan berikut menjadi 2 versi:
+(A) Pesan WhatsApp santai namun sopan ke rekan satu tim, maksimal 45 kata.
+(B) Surel resmi ke klien korporat di Indonesia, maksimal 100 kata.
+Jangan tambahkan janji tenggat baru.
 
-## Uji per Skenario: Tugas Sehari-hari
+Pesan asli: "Maaf pengiriman katalog mundur ke hari Kamis karena revisi foto produk."
+```
 
-Teori sudah cukup — berikut hasilnya untuk empat tugas yang paling sering dikerjakan pembaca TeknoPulse. Pola yang terbentuk konsisten dengan [roundup 10 AI Terbaik](/posts/ai-terbaik-2026/) kami: tidak ada yang dominan di semua lini, yang ada spesialis di tiap arena.
+### Uji 3 — Penalaran & penjelasan langkah (untuk tugas teknis/analitis)
 
-### Tugas Sekolah dan Kuliah: Gemini
+```text
+Sebuah usaha kecil menjual kopi botolan Rp22.000/botol dengan biaya bahan Rp9.500/botol
+dan biaya tetap Rp3.750.000/bulan. Hitung titik impas (break-even) dalam jumlah botol
+per bulan, tunjukkan rumus langkah demi langkah, lalu sebutkan 2 asumsi yang belum
+masuk ke hitungan ini.
+```
 
-Untuk pelajar dan mahasiswa, Gemini menang karena tiga hal yang saling menguatkan. Gratisannya paling nyaman dipakai harian, jendela konteksnya sampai 1 juta token — praktisnya, satu percakapan bisa menampung materi kuliah satu semester — dan ia tinggal di dalam Gmail, Docs, dan Drive, jadi meringkas lampiran tugas atau menyusun draf makalah tidak perlu pindah aplikasi. Bonus terbesarnya baru saja muncul: mahasiswa yang memverifikasi identitas bisa mengklaim Google AI Plus [gratis setahun](https://one.google.com/intl/id_id/about/google-ai-plans/). Sulit dikalahkan dengan harga nol.
+### Rubrik Penilaian 4 Poin
 
-Cara memerasnya di tugas kuliah: lempar seluruh materi — PDF, slide, catatan kuliah — ke satu percakapan, lalu minta ringkasan per bab, daftar istilah penting, dan contoh soal latihan. Untuk penulisan makalah, pakai Gemini untuk menyusun kerangka dan mencari arah riset, lalu tulis dengan suara sendiri. Dan satu kebiasaan yang tidak boleh dilepas: verifikasi ulang setiap rujukan yang disebut AI — sebagaimana seharusnya kamu lakukan terhadap sumber mana pun.
+Beri skor sederhana `1` (kurang) sampai `3` (memuaskan) pada tiap layanan:
 
-### Kerja Kantoran dan Tulis-Menulis: ChatGPT
+1. **Kepatuhan aturan:** apakah model benar-benar menulis "Tidak tercantum" saat data kosong, atau malah menebak?
+2. **Kewajaran bahasa Indonesia:** apakah pilihan kata dan format tanggal terasa alami tanpa terjemahan kaku?
+3. **Ketepatan hitungan & logika:** pada Uji 3, apakah angka titik impas benar (`3.750.000 / 12.500 = 300 botol`) dan asumsi tambahannya masuk akal (misalnya biaya ongkir, kemasan rusak, atau pajak)?
+4. **Kenyamanan alur kerja:** apakah batas kuota gratis dan integrasi ke aplikasi harianmu terasa cukup nyaman?
 
-Tugas kantoran jarang tunggal: pagi meringkas laporan, siang menyusun email ke klien, sore membuat slide. Di campuran tugas seperti inilah ChatGPT paling stabil — [panduan kerja dan belajar pakai ChatGPT](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/) kami memuat contoh nyatanya, dari draf email sampai rangkuman rapat. Model andalannya, GPT-6 "Astra", resmi dirilis awal September dan jadi otak di balik fleksibilitas ini. Kalau versi gratisnya terasa sempit, paket Go Rp75.000 per bulan adalah langganan AI termurah dengan fasilitas penuh di pasar Indonesia — sejajar dengan Google AI Plus, tapi khusus untuk satu asisten.
+Layanan yang mendapat skor tertinggi pada **tugas yang paling sering kamu kerjakan** itulah yang paling layak dipertimbangkan bila kelak butuh berlangganan. Untuk opsi lain di luar tiga besar ini — termasuk DeepSeek atau alat spesialis lainnya — cek [peta 10 AI 2026](/posts/ai-terbaik-2026/) dan [direktori AI tools TeknoPulse](/ai-tools/).
 
-Alur yang paling ekonomis untuk karyawan: kerjakan semua draf kasar di versi gratis, dan angkat langganan hanya saat volumenya benar-benar naik — musim laporan tahunan, penanganan banyak klien sekaligus, atau periode uji coba pekerjaan baru. Berlangganan di momen yang tepat membuat biayanya terasa seperti investasi, bukan iuran bulanan yang menganggur.
+---
 
-### Coding: Claude, dengan DeepSeek sebagai Gratisan
-
-Di meja developer, urutannya berubah. Claude layak jadi andalan pertama: model Claude Opus 5-nya sempat duduk di puncak peringkat agregat Artificial Analysis saat dirilis Agustus lalu, dan gaya kodenya cenderung rapi serta mudah direview. Untuk yang membangun [AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) — program yang menjalankan tugas multi-langkah sendiri — rilis Claude Fable 5.1 menurunkan biaya tugas agent hingga 45%. Pemula yang tak mau bayar sepeser pun bisa mulai dari DeepSeek: gratis penuh di aplikasi dengan kemampuan coding yang masuk jajaran teratas. Dan kalau kebutuhanmu spesifik menulis kode di dalam editor — bukan tanya-jawab umum — [GitHub Copilot](/posts/ai-terbaik-2026/) tetap pilihan praktis yang dibahas lengkap di roundup kami. Untuk membandingkan fitur dan batas paket berdasarkan dokumentasi resmi, baca [panduan memilih AI untuk coding](/posts/ai-terbaik-untuk-coding/).
-
-### Edit Foto dan Gambar: ChatGPT
-
-Untuk kebutuhan visual sehari-hari, ChatGPT saat ini paling ramah pemula: unggah foto, tulis perintah dalam bahasa biasa, hasil jadi. Langkah lengkapnya dari persiapan sampai batasan versi gratis sudah kami bedah di [panduan edit foto pakai ChatGPT](/posts/cara-edit-foto-chatgpt/). Gemini punya kemampuan multimodal yang kuat dan makin longgar bagi pelanggan berbayar, tapi untuk alur kerja edit foto sederhana yang langsung jadi, alur ChatGPT paling sedikit langkahnya. Satu pengingat yang tidak boleh terlewat: kemudahan ini bukan berarti bebas untuk segalanya — jangan edit dokumen resmi atau foto orang lain tanpa izin. Batasan dan etikanya kami bahas tuntas di panduan tersebut.
-
-## Kapan Pilih DeepSeek atau Grok?
-
-Perbandingan tiga asisten ini belum menutup peta. **DeepSeek** masuk hitungan kalau kamu mengutip soal biaya: aplikasinya gratis penuh tanpa kuota chat yang menyiksa, kemampuan coding dan penalarannya teratas, dan Bahasa Indonesianya fasih — konsekuensinya, server sesekali penuh di jam sibuk dan kebijakan penyimpanan datanya perlu dipertimbangkan untuk dokumen sensitif. Ulasan lengkapnya ada di [10 AI Terbaik 2026](/posts/ai-terbaik-2026/), dan kalau kamu baru mau mulai memakainya, ikuti [panduan cara pakai DeepSeek](/posts/cara-pakai-deepseek/) kami — dari daftar akun sampai catatan privasinya. Sementara **Grok** dari xAI layak dicoba kalau kamu mengutamakan informasi real-time dari media sosial X — itu diferensiasinya sejak awal — meski untuk tugas tulis-menulis umum di Indonesia, ia belum punya keunggulan yang membuat wajib pindah.
-
-Jadi, mulai dari mana? Dari versi gratis, tentu saja — ketiganya bisa dicoba hari ini tanpa bayar sepeser pun. Pakai masing-masing seminggu untuk tugasmu yang paling sering muncul, lalu lihat mana yang paling sering kamu buka tanpa disuruh. Langganan hanya layak dibeli di asisten itu. Dan kalau jawabannya ternyata ChatGPT, cek dulu [cara bayarnya pakai GoPay atau DANA](/posts/cara-bayar-chatgpt-gopay-dana/) — tidak perlu kartu kredit. Setelah memilih, [direktori AI tools TeknoPulse](/ai-tools/) bisa jadi peta lanjutanmu: tool AI lain per kategori dengan catatan harga dan panduan pemakaianya.
+_Seluruh harga dan batas paket gratis merujuk pada halaman resmi penyedia yang dicek 14–15 September 2026 dan dapat berubah sewaktu-waktu. Artikel ini tidak memuat tautan afiliasi._

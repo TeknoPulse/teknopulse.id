@@ -1,10 +1,10 @@
 ---
-title: '10 AI Terbaik 2026: Gratis vs Berbayar, Harga Rupiah'
+title: '10 AI Terbaik 2026: Peta Fitur, Versi Gratis, dan Harga Rupiah'
 slug: 'ai-terbaik-2026'
-summary: 'Panduan AI terbaik 2026 versi TeknoPulse: 10 pilihan untuk kerja, belajar, coding, edit foto, video, dan musik — lengkap dengan versi gratis dan harga rupiah.'
-metaDescription: '10 AI terbaik 2026: mulai Rp 0. ChatGPT, Gemini, Claude, DeepSeek + mana yang gratis, harga rupiah, dan pilihan sesuai kebutuhanmu.'
+summary: 'Pemetaan 10 layanan AI populer di 2026 berdasarkan dokumentasi resmi, batas versi gratis, dan harga rupiah — lengkap dengan matriks anggaran dan panduan uji mandiri.'
+metaDescription: 'Peta 10 layanan AI populer 2026 mulai Rp 0: ChatGPT, Gemini, Claude, DeepSeek, Copilot, Canva, Midjourney — cek versi gratis dan harga rupiah.'
 publishedAt: 2026-09-15T07:00:00+07:00
-updatedAt: 2026-10-21T09:00:00+07:00
+updatedAt: 2026-12-11
 tags: ['AI', 'review']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -12,14 +12,14 @@ draft: false
 coverImage: '../../assets/images/ai-terbaik-2026-16x9.png'
 format: 'panduan-pembaca'
 faq:
-  - question: 'AI gratis mana yang paling layak dipakai di 2026?'
-    answer: 'Untuk chat dan tugas tulis-menulis, ChatGPT gratis kini tanpa batas chat teks, dan DeepSeek gratis penuh lewat aplikasinya. Untuk desain dan edit foto, Canva versi gratis sudah cukup untuk kebutuhan harian. Kombinasi keduanya menutup sebagian besar kebutuhan tanpa biaya.'
+  - question: 'AI gratis mana yang paling layak dicoba lebih dulu di 2026?'
+    answer: 'Untuk chat dan tulis-menulis, versi gratis ChatGPT dan DeepSeek menawarkan akses awal yang longgar. Untuk desain dan edit foto sederhana, Canva gratis sudah menutup banyak kebutuhan harian. Cek batas kuota terbaru di halaman resmi masing-masing sebelum dipakai rutin.'
   - question: 'Berapa harga ChatGPT Plus dalam rupiah?'
-    answer: 'ChatGPT Plus dijual Rp 349.000 per bulan untuk pasar Indonesia. Ada juga paket ChatGPT Go seharga Rp 75.000 per bulan (termasuk PPN) dengan batas pemakaian lebih ringan. Keduanya harga resmi pasar Indonesia, dicek 14 September 2026, dan bisa berubah.'
-  - question: 'Apakah AI di daftar ini fasih berbahasa Indonesia?'
-    answer: 'Ya. ChatGPT, Gemini, Claude, dan DeepSeek sama-sama fasih berbahasa Indonesia untuk tugas umum. Gemini bahkan sudah diluncurkan resmi di Indonesia dengan penyetelan khusus untuk bahasa dan konteks lokal.'
-  - question: 'Apakah daftar ini memuat tautan afiliasi?'
-    answer: 'Tidak. TeknoPulse tidak menerima komisi dari penyedia mana pun di daftar ini. Semua harga dan batas versi gratis dicek dari halaman resmi masing-masing pada 14 September 2026 dan bisa berubah; artikel ini dijadwalkan ditinjau ulang tiap 30 hari.'
+    answer: 'Per pengecekan 14 September 2026 di halaman resmi pasar Indonesia, ChatGPT Plus dibanderol Rp 349.000 per bulan dan ChatGPT Go Rp 75.000 per bulan (termasuk PPN). Harga bisa berubah sewaktu-waktu.'
+  - question: 'Apakah AI di daftar ini mendukung bahasa Indonesia?'
+    answer: 'Ya. ChatGPT, Gemini, Claude, dan DeepSeek sama-sama memahami instruksi dan menjawab dalam bahasa Indonesia untuk tugas umum. Untuk dokumen resmi, angka, atau istilah hukum, hasilnya tetap perlu diperiksa ulang.'
+  - question: 'Apakah daftar ini memakai uji laboratorium sendiri atau tautan afiliasi?'
+    answer: 'Tidak. Panduan ini memetakan fitur resmi, batas versi gratis, dan harga rupiah yang dicek pada 14 September 2026, bukan hasil benchmark laboratorium mandiri. TeknoPulse juga tidak menerima komisi afiliasi dari penyedia mana pun di daftar ini.'
 source:
   - name: 'OpenAI — ChatGPT Pricing (lokal id-ID)'
     url: 'https://chatgpt.com/id-ID/pricing/'
@@ -35,157 +35,113 @@ source:
     primary: true
   - name: 'Anthropic — Claude Pricing'
     url: 'https://claude.com/pricing'
-    primary: false
+    primary: true
   - name: 'GitHub — Copilot Plans & Pricing'
     url: 'https://github.com/features/copilot/plans'
-    primary: false
+    primary: true
   - name: 'Canva Indonesia — Harga'
     url: 'https://www.canva.com/id_id/harga/'
-    primary: false
+    primary: true
   - name: 'Midjourney — Comparing Midjourney Plans'
     url: 'https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans'
-    primary: false
+    primary: true
   - name: 'Perplexity — Pro'
     url: 'https://www.perplexity.ai/pro'
-    primary: false
+    primary: true
   - name: 'DeepSeek — Models & Pricing'
     url: 'https://api-docs.deepseek.com/quick_start/pricing/'
-    primary: false
+    primary: true
   - name: 'Suno — Pricing'
     url: 'https://suno.com/pricing'
-    primary: false
+    primary: true
   - name: 'Bank Indonesia — Kurs Transaksi'
     url: 'https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/default.aspx'
     primary: false
 ---
 
-Pertanyaan soal AI terbaik 2026 tidak punya satu jawaban tunggal — yang ada, AI terbaik untuk tiap kebutuhan. Setelah membandingkan sepuluh layanan, polanya jelas: ChatGPT paling serbaguna untuk kerja, Gemini untuk belajar, Copilot dan DeepSeek untuk coding, Canva untuk edit foto, Midjourney untuk gambar, Wan untuk video, dan Suno untuk musik — lengkap dengan harga rupiah per 14 September 2026.
+Tidak ada satu layanan AI yang cocok untuk semua pekerjaan. Daripada menunjuk satu "juara mutlak", panduan ini memetakan **10 layanan AI populer** menurut jenis tugas, batas versi gratis, dan harga rupiah untuk pembaca Indonesia.
 
-## Cara Kami Memilih dan Menilai
+**Catatan metodologi:** pemetaan ini disusun dari **dokumentasi fitur dan halaman harga resmi** masing-masing penyedia yang dicek pada **14 September 2026**, bukan hasil uji laboratorium dengan skor numerik sendiri. Untuk perbandingan mendalam antar-layanan di kategori tertentu, kami menautkan langsung ke panduan khusus TeknoPulse agar kamu bisa mengevaluasi detailnya tanpa pengulangan.
 
-Daftar ini bukan peringkat "siapa paling pintar", melainkan pemetaan "siapa terbaik untuk apa". Setiap layanan dinilai dengan lima kriteria yang sama:
+## Dasar Pemetaan dan Batasannya
 
-1. **Kemampuan di tugas sehari-hari** — menulis, merangkum, mencari informasi, membuat gambar/video, atau menulis kode sesuai fokus layanannya, dinilai dari rilis resmi dan pengamatan pemberitaan hingga 14 September 2026.
-2. **Kedermawanan versi gratis** — seberapa jauh kamu bisa memakainya tanpa bayar, termasuk batas harian yang sering berubah.
-3. **Harga resmi terbaru** — semua angka diambil dari halaman harga resmi tiap penyedia per 14 September 2026. Layanan yang punya banderol resmi rupiah (ChatGPT, Gemini, Canva) memakai harga pasar Indonesia; sisanya dikonversi dari dolar AS dengan kurs Rp 17.600 per dolar AS (kurs acuan Bank Indonesia, 11 September 2026) dan dibulatkan.
-4. **Dukungan bahasa Indonesia** — karena target utama kami adalah pengguna Indonesia.
-5. **Kemudahan akses dari Indonesia** — termasuk soal metode pembayaran yang tersedia.
+Setiap layanan di halaman ini dilihat dari lima aspek yang bisa kamu verifikasi sendiri:
 
-Satu catatan transparansi: harga, kuota, dan batas versi gratis adalah klaim yang paling sering berubah. Artikel ini dijadwalkan ditinjau ulang setiap 30 hari, dan tanggal pengecekan terakhir selalu kami cantumkan.
+1. **Fokus fitur resmi** — apakah layanan dirancang untuk chat serbaguna, riset bersitasi, editor kode, desain, gambar artistik, video, atau audio.
+2. **Batas versi gratis** — apa yang benar-benar bisa dicoba tanpa kartu kredit.
+3. **Harga pasar Indonesia** — layanan dengan banderol rupiah resmi (ChatGPT, Gemini, Canva) memakai angka resmi lokal; layanan berbahasa dolar dikonversi memakai kurs acuan Bank Indonesia **Rp 17.600 per dolar AS (11 September 2026)** dan dibulatkan.
+4. **Dukungan bahasa Indonesia dan akses pembayaran** — termasuk ketersediaan pembayaran lokal atau kebutuhan kartu bertransaksi dolar.
+5. **Tautan ke panduan khusus** — rincian cara pakai, batas teknis, dan checklist evaluasi untuk masing-masing kategori dibahas di artikel terpisah yang ditautkan di bawah.
 
-## Tabel Ringkas: 10 AI Terbaik 2026
+## Tabel Ringkas: 10 Layanan AI dan Harga Rupiah (Cek 14 September 2026)
 
-| AI                   | Terbaik untuk                     | Versi gratis                      | Harga berbayar (per bulan)             |
-| -------------------- | --------------------------------- | --------------------------------- | -------------------------------------- |
-| ChatGPT              | Kerja serbaguna & tulis-menulis   | Chat teks tanpa batas             | Go Rp 75 ribu; Plus Rp 349 ribu        |
-| Gemini               | Belajar & riset, ekosistem Google | Ya, gratis                        | AI Plus Rp 75 ribu; AI Pro Rp 309 ribu |
-| Claude               | Dokumen panjang & analisis        | Terbatas per hari                 | Pro ±Rp 352 ribu                       |
-| DeepSeek             | Pengguna gratis & coding          | Gratis penuh di aplikasi          | API dari ±Rp 2 ribu per juta token     |
-| Perplexity           | Riset dengan sumber jelas         | ±5 pencarian Pro/hari             | Pro ±Rp 352 ribu                       |
-| GitHub Copilot       | Coding di editor                  | Terbatas (gratis untuk mahasiswa) | Pro ±Rp 176 ribu                       |
-| Canva (Magic Studio) | Edit foto & desain cepat          | Ya, cukup untuk harian            | Pro mulai Rp 95 ribu                   |
-| Midjourney           | Gambar artistik kualitas tinggi   | Tidak ada                         | Basic ±Rp 176 ribu                     |
-| Wan 3.0 (Alibaba)    | Video AI bersuara                 | Kredit harian (check-in)          | Dari ±Rp 88 ribu                       |
-| Suno                 | Musik & lagu instant              | 50 kredit/hari (±10 lagu)         | Paket Pro berbayar                     |
+| Layanan              | Fokus utama (berdasarkan fitur resmi) | Versi gratis (cek 14/9/2026)       | Harga berbayar (per bulan)             |
+| -------------------- | ------------------------------------- | ---------------------------------- | -------------------------------------- |
+| ChatGPT              | Kerja serbaguna, draf, gambar ringan  | Chat teks longgar; gambar dibatasi | Go Rp 75 ribu; Plus Rp 349 ribu        |
+| Gemini               | Belajar, riset, ekosistem Google Docs | Ya, gratis di web dan aplikasi     | AI Plus Rp 75 ribu; AI Pro Rp 309 ribu |
+| Claude               | Dokumen panjang, analisis, coding     | Terbatas (reset tiap 5 jam)        | Pro ±Rp 352 ribu (20 USD)              |
+| DeepSeek             | Chat gratis & bantuan coding hemat    | Gratis di web dan aplikasi         | API mulai ±Rp 2 ribu/juta token\*      |
+| Perplexity           | Pencarian jawaban dengan sitasi       | Sekitar 5 pencarian Pro/hari       | Pro ±Rp 352 ribu (20 USD)              |
+| GitHub Copilot       | Coding langsung di dalam editor       | Paket Free (gratis utk mahasiswa)  | Pro ±Rp 176 ribu (10 USD)              |
+| Canva (Magic Studio) | Desain cepat & edit foto konten       | Ya, fitur dasar gratis             | Pro mulai Rp 95 ribu                   |
+| Midjourney           | Pembuatan gambar artistik             | Tidak ada                          | Basic ±Rp 176 ribu (10 USD)            |
+| Wan 3.0 (Alibaba)    | Pembuatan klip video AI bersuara      | Kredit harian (check-in)           | Mulai ±Rp 88 ribu (5 USD)              |
+| Suno                 | Pembuatan lagu & audio dari teks      | 50 kredit/hari (±10 lagu standar)  | Paket Pro berbayar                     |
 
-## ChatGPT: AI Serbaguna untuk Kerja Sehari-hari
+\*Tarif API DeepSeek bervariasi menurut model dan jam pemakaian; cek halaman resmi API DeepSeek sebelum menghitung biaya produksi.
 
-ChatGPT tetap jadi pilihan default kalau kamu hanya mau punya satu AI. Rangkum laporan, susun email, brainstorm ide konten, buat tabel dari data mentah, sampai belajar hal baru — semuanya bisa dimulai dari satu kotak chat. Sejak 4 September 2026, model andelannya adalah GPT-6 Astra yang diklaim OpenAI mampu menjalankan tugas secara otonom, dari mengisi formulir sampai menyusun presentasi, dan digulirkan bertahap ke pengguna berbayar.
+## Kategori 1: Chatbot Serbaguna (ChatGPT, Gemini, Claude, DeepSeek)
 
-Versi gratisnya justru salah satu yang paling dermawan: sejak Agustus 2026 OpenAI menghapus batas chat teks gratis, sehingga kamu bisa mengobrol tanpa kuota harian memakai model yang lebih ringan. Batas mulai muncul saat kamu memakai fitur berat: model terbaru, mode agent, suara lanjutan, dan pembuatan gambar dalam jumlah besar. Untuk pengguna Indonesia, harganya resmi dalam rupiah: ChatGPT Go Rp 75.000 per bulan (termasuk PPN) dan ChatGPT Plus Rp 349.000 per bulan — harga langganan pasar Indonesia, bukan konversi dolar. Mau langsung berlangganan? [Begini cara bayar ChatGPT pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/) sampai langganan aktif.
+Keempat layanan ini sama-sama bisa dipakai untuk menulis draf, merangkum dokumen, dan belajar dalam bahasa Indonesia. Perbedaan utamanya ada pada ekosistem, batas gratis, dan struktur harga:
 
-Kelemahannya: ChatGPT kadang terlalu percaya diri menjawab hal yang salah. Untuk berlangganan, pembayaran bisa lewat Google Play/App Store atau langsung di web — metodenya sesekali berubah, jadi cek pilihan terbaru sebelum bayar. Jika masih bingung mulai dari mana, baca dulu [cara menggunakan ChatGPT untuk kerja dan belajar sehari-hari](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/).
+- **ChatGPT:** Paling praktis untuk tugas campuran sehari-hari dengan harga rupiah resmi mulai **ChatGPT Go Rp 75.000/bulan** (termasuk PPN) hingga **Plus Rp 349.000/bulan**. Untuk panduan mulai dari nol, baca [cara menggunakan ChatGPT untuk kerja dan belajar sehari-hari](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/); untuk opsi dompet digital, baca [cara bayar ChatGPT pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/).
+- **Gemini:** Cocok jika pekerjaanmu sehari-hari sudah berada di Gmail, Google Docs, dan Drive, dengan jendela konteks besar dan paket lokal **Google AI Plus Rp 75.000/bulan** (400 GB, belum termasuk pajak) atau **AI Pro Rp 309.000/bulan** (5 TB, belum termasuk pajak).
+- **Claude:** Banyak dipilih untuk meninjau dokumen panjang dan tugas pemrograman, dengan paket **Pro 20 USD/bulan (±Rp 352.000)** atau 200 USD/tahun. Batas versi gratisnya memakai jendela reset 5 jam, sehingga lebih cepat terasa saat memproses dokumen besar.
+- **DeepSeek:** Alternatif tanpa biaya awal yang kuat untuk chat dan penalaran kode, dengan catatan server sesekali padat di jam sibuk dan kebijakan penyimpanan data lintas negara perlu dipertimbangkan untuk dokumen sensitif. Langkah daftar dan pengaturan privasinya dibahas di [panduan cara pakai DeepSeek](/posts/cara-pakai-deepseek/).
 
-## Gemini: Terbaik untuk Belajar dan Riset
+Untuk membandingkan ketiganya secara lebih rinci — lengkap dengan **kit uji mandiri 3 prompt setara** agar kamu bisa menilai kualitas jawabannya sendiri — buka [perbandingan ChatGPT vs Gemini vs Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/).
 
-Bagi pelajar, mahasiswa, dan siapa pun yang hidupnya menyala di Google Docs, Gemini adalah AI paling nyaman. Ia tinggal di dalam Gmail, Docs, dan Drive, jadi kamu bisa meminta ringkasan lampiran 40 halaman atau draf email tanpa pindah aplikasi. Jendela konteksnya hingga 1 juta token berarti satu percakapan bisa menampung materi kuliah satu semester.
+## Kategori 2: Riset dengan Sitasi (Perplexity)
 
-Untuk pasar Indonesia, Gemini punya nilai tambah yang jarang dimiliki pesaing: Google meluncurkannya resmi di Indonesia dengan penyetelan khusus bahasa dan konteks lokal, sehingga jawabannya terasa lebih "ngeh" pada istilah sehari-hari. Aplikasinya gratis; kalau mau lebih, ada Google AI Plus Rp 75 ribu per bulan (dengan 400 GB penyimpanan) atau Google AI Pro Rp 309 ribu per bulan (5 TB) — belum termasuk pajak, jadi total di tagihan sekitar Rp 343 ribu dengan PPN 11%.
+**Perplexity** dirancang sebagai mesin jawaban yang menyertakan tautan sumber di setiap klaim, sehingga lebih cepat untuk pengecekan awal dibanding chatbot biasa. Versi gratisnya menyediakan sekitar lima pencarian Pro per hari; paket Pro dibanderol **20 USD/bulan (±Rp 352.000)**. Kelemahannya: kualitas jawaban sangat bergantung pada sumber web yang terindeks, sehingga tautan rujukan tetap wajib kamu buka dan cek sendiri.
 
-Kelemahannya: kualitas jawaban sangat bergantung pada prompt, dan beberapa fitur riset terbaiknya hanya nyaman dipakai di aplikasi web, bukan ponsel kentang.
+## Kategori 3: Coding (GitHub Copilot)
 
-## Claude: Andalan untuk Dokumen Panjang dan Analisis
+**GitHub Copilot** bekerja langsung di dalam editor seperti VS Code untuk pelengkapan kode, penjelasan error, hingga mode agent pada beberapa berkas sekaligus. Paket **Copilot Free** tersedia tanpa kartu kredit (2.000 completions dan 50 permintaan chat/bulan per cek 18 September 2026), **Copilot Pro** dibanderol **10 USD/bulan (±Rp 176.000)**, dan gratis bagi pelajar/mahasiswa terverifikasi lewat GitHub Education.
 
-Kalau pekerjaanmu berat membaca dan menulis dokumen serius — kontrak, laporan riset, dokumen kebijakan — Claude dari Anthropic layak jadi langganan kedua setelah ChatGPT. Gaya bahasanya cenderung hati-hati dan rapi, dan model andalannya Claude Opus 5 sempat duduk di puncak peringkat agregat Artificial Analysis saat dirilis Agustus lalu, dengan harga API setengah dari pesaing sekelas.
+Perbandingan lengkap alat coding (Cursor, Windsurf, Claude Code, GitHub Copilot, dan alternatif lain berdasarkan dokumentasi resmi) kami pisahkan di [panduan memilih AI untuk coding](/posts/ai-terbaik-untuk-coding/).
 
-Claude juga jadi motor di balik banyak [AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) (program yang menjalankan tugas multi-langkah sendiri) — rilis Claude Fable 5.1 awal September menurunkan biaya tugas agent hingga 45%. Untuk pengguna umum, paket Pro dijual 20 dolar AS per bulan (±Rp 352 ribu) atau 200 dolar AS per tahun.
+## Kategori 4: Edit Foto, Desain, dan Gambar Artistik (Canva & Midjourney)
 
-Kelemahannya: versi gratisnya paling cepat "kena pagu" di antara chatbot besar — untuk pemakaian rutin, hampir pasti butuh langganan. Minus lainnya, harganya dihitung dolar tanpa harga resmi rupiah, jadi nominal tagihan bisa bergeser mengikuti kurs.
+- **Canva (Magic Studio):** Praktis untuk kebutuhan konten harian — poster, presentasi, hapus objek, dan ganti latar — langsung dari browser atau ponsel. Versi gratisnya cukup untuk dasar; **Canva Pro** mulai **Rp 95.000/bulan** (atau Rp 769.000/tahun). Untuk perbandingan 7 aplikasi edit foto beserta hitungan biaya tahunan dan checklist uji mandiri, baca [7 aplikasi edit foto AI](/posts/aplikasi-edit-foto-ai/).
+- **Midjourney:** Fokus pada generasi gambar artistik dan konsep visual bergaya editorial. Tidak ada paket gratis; paket **Basic 10 USD/bulan (±Rp 176.000)** dan **Standard 30 USD/bulan (±Rp 528.000)**. Perlu adaptasi antarmuka dan masih sering kurang presisi untuk teks panjang di dalam gambar.
 
-## DeepSeek: Terbaik untuk Pengguna Gratis dan Coding
+## Kategori 5: Video dan Musik AI (Wan 3.0 & Suno)
 
-DeepSeek adalah jawaban untuk pertanyaan "apa yang paling layak dipakai tanpa bayar". Aplikasi dan web-nya gratis penuh tanpa kuota chat harian yang menyiksa, kemampuan penalaran dan coding-nya masuk jajaran teratas, dan Bahasa Indonesianya fasih. Untuk developer, harganya yang benar-benar menawan: API model termurahnya dijual mulai sekitar 0,14–0,22 dolar AS per juta token input di jam sepi — setara belasan ribu rupiah per juta token, jauh di bawah rata-rata industri.
-
-Kelemahannya: server DeepSeek sesekali penuh di jam sibuk sehingga jawaban melambat, pilihan fitur multimodalnya lebih terbatas dibanding ChatGPT atau Gemini, dan sebagai perusahaan Tiongkok kebijakan penyimpanan datanya perlu dipertimbangkan kalau kamu memproses dokumen sensitif. Untuk tugas umum dan belajar, tetap pilihan paling ekonomis di 2026.
-
-## Perplexity: Terbaik untuk Riset dengan Sumber Jelas
-
-Perplexity bukan chatbot biasa — ia mesin jawaban yang selalu menyertakan sitasi. Tanyakan "kapan iPhone lipat masuk Indonesia" dan ia akan menjawab dengan tautan ke media yang menyebutnya. Ini menjadikannya alat riset tercepat untuk cek fakta, menyusun literatur awal, atau memantau berita, dan jawabannya bisa langsung kamu verifikasi satu per satu.
-
-Versi gratisnya dibatasi sekitar lima pencarian Pro per hari, selebihnya memakai model ringan. Paket Pro dijual 20 dolar AS per bulan (±Rp 352 ribu), dan ada diskon besar untuk pelajar lewat paket edukasi 10 dolar AS.
-
-Kelemahannya: kualitas jawaban bergantung pada sumber yang ada di web — kalau sumbernya sedikit atau bias, jawabannya ikut bias. Untuk tugas kreatif seperti menulis cerita atau membuat gambar, ini bukan alat utamanya.
-
-## GitHub Copilot: Terbaik untuk Coding
-
-Untuk menulis kode, dua nama di daftar ini paling relevan: GitHub Copilot untuk yang mau praktis, DeepSeek untuk yang mau gratis. Copilot hidup di dalam VS Code dan editor populer lain, melengkapi kode baris demi baris, menjelaskan error, dan kini bisa menjalankan tugas agent sederhana seperti memperbaiki bug dari deskripsi masalah.
-
-Harganya masuk akal: ada paket Copilot Free dengan batas pemakaian chat dan completion, lalu Copilot Pro 10 dolar AS per bulan (±Rp 176 ribu). Yang sering terlewat: Copilot Pro gratis untuk siswa, mahasiswa, dan pengelola proyek open source lewat program GitHub Education — kesempatan besar bagi mahasiswa Indonesia.
-
-Kelemahannya: saran Copilot kadang memakai pola lama yang sudah usang, dan untuk kode yang sangat spesifik dengan framework baru, ia butuh arahan konteks yang jelas. Anggap ia asisten junior yang cepat, bukan arsitek.
-
-## Canva (Magic Studio): Terbaik untuk Edit Foto dan Desain Cepat
-
-Mayoritas orang tidak butuh mesin gambar sekelas studio — mereka butuh foto profil rapi, feed Instagram konsisten, dan presentasi yang tidak membosankan. Di wilayah itu, Canva dengan paket fitur Magic Studio-nya adalah AI paling praktis: hapus objek dari foto, perbaiki gambar lama, ganti latar, dan buat desain dari prompt teks, semuanya dari browser HP.
-
-Versi gratisnya sudah cukup untuk kebutuhan harian; Canva Pro mulai Rp 95 ribu per bulan dengan harga tahunan lebih hemat (Rp 769 ribu per tahun) membuka fitur AI penuh, aset premium, dan latar transparan.
-
-Kelemahannya: untuk gambar artistik murni, hasilnya di bawah Midjourney, dan sebagian besar fitur "ajaib"-nya memang dikunci di paket Pro. Kalau kebutuhanmu justru mengedit foto yang sudah ada dengan bantuan chatbot, alur kerjanya sedikit berbeda — nanti kami bahas di panduan terpisah.
-
-## Midjourney: Terbaik untuk Gambar Artistik
-
-Untuk kualitas gambar murni, Midjourney 2026 masih sulit disaingi: pencahayaan sinematik, tekstur kaya, dan gaya visual yang langsung dikenali. Inilah pilihan ilustrator, perancang produk, dan kreator konten yang butuh visual yang terasa "mahal", bukan sekadar hasil generik.
-
-Perhatikan: Midjourney tidak punya versi gratis. Paket termurah Basic dijual 10 dolar AS per bulan (±Rp 176 ribu) dengan sekitar 200 generasi, dan Standard 30 dolar AS (±Rp 528 ribu) membuka mode generasi tanpa batas yang jauh lebih ekonomis untuk pemakaian rutin.
-
-Kelemahannya: tanpa uji coba gratis, kamu harus berlangganan dulu untuk mencoba; menulis teks di dalam gambar masih sering meleset; dan antarmukanya (lewat situs atau Discord) butuh masa adaptasi bagi pemula.
-
-## Wan 3.0 (Alibaba): Terbaik untuk Video AI
-
-Video adalah kategori yang paling cepat bergerak di 2026, dan saat ini pilihan paling menarik untuk pengguna umum adalah Wan 3.0 dari Alibaba — model yang sama yang membuat heboh karena mampu membuat klip hingga 30 detik lengkap dengan audio dan resolusi 1080p, dari teks atau gambar.
-
-Cara paling murah mencobanya lewat situs resminya (create.wan.video): ada kredit gratis lewat check-in harian, unduhan tanpa watermark, dan paket berbayar mulai sekitar 5 dolar AS per bulan (±Rp 88 ribu). Bobot modelnya juga dibuka sebagai open source, yang berarti ekosistem alat berbasis Wan akan tumbuh cepat.
-
-Kelemahannya: antrean generasi di jam sibuk bisa panjang, hasil terbaik menuntut prompt yang detail, dan konsistensi karakter antar-klip masih perlu trik khusus. Untuk kebutuhan video profesional jangka panjang, tonton perkembangan ini dekat.
-
-## Suno: Terbaik untuk Musik dan Audio
-
-Perlu lagu latar untuk video, jingle untuk usaha kecil, atau sekadar mewujudkan lirik yang sudah kamu tulis? Suno mengubah deskripsi teks jadi lagu lengkap dengan vokal, dalam dua menit. Ini alat "berkarya" paling menyenangkan di daftar ini — dan yang paling sering membuat orang kaget karena hasilnya tidak seburuk dugaan.
-
-Versi gratisnya memberi 50 kredit per hari, cukup untuk sekitar sepuluh lagu dengan model standar — tapi kredit hangus tiap hari dan lagu gratis tidak bisa diunduh sewaktu-waktu. Paket Pro membuka unduhan, model terbaik, dan hak penggunaan komersial.
-
-Kelemahannya: vokal AI kadang menghasilkan artefak aneh di lagu yang panjang, dan kalau kamu berencana memonetisasi hasilnya, baca syarat lisensi paket berbayarnya dulu — tidak semua penggunaan otomatis bebas masalah hak cipta.
+- **Wan 3.0 (Alibaba):** Menawarkan pembuatan klip video bersuara hingga resolusi 1080p dari teks atau gambar melalui `create.wan.video` dengan sistem kredit check-in harian dan paket berbayar mulai sekitar **5 USD/bulan (±Rp 88.000)**. Antrean di jam sibuk bisa panjang dan konsistensi karakter antar-klip tetap menuntut prompt detail.
+- **Suno:** Mengubah deskripsi teks atau lirik menjadi lagu lengkap dengan vokal. Versi gratis memberi **50 kredit per hari** (kredit hangus harian dan tidak mencakup hak komersial). Jika berniat memonetisasi audio, periksa ketentuan lisensi pada paket berbayar resminya sebelum publikasi.
 
 ## Langganan AI Terbaik 2026: Mana yang Layak Dibayar?
 
-Kalau setelah menikmati versi gratisnya kamu mulai menabrak batas, inilah pola langganan yang paling masuk akal di 2026 — satu keputusan per kebutuhan, bukan satu langganan untuk semua:
+Daripada berlangganan banyak layanan sekaligus, sesuaikan pilihan dengan **anggaran bulanan** dan jenis tugas paling rutin:
 
-- **Penggunaan umum: ChatGPT Go, Rp 75.000.** Titik masuk termurah yang harganya resmi rupiah dan cukup untuk mayoritas orang. Naik ke Plus (Rp 349.000) hanya kalau kamu benar-benar memakai model terbaru dan mode agent tiap hari — [cara bayarnya pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/) kami pandu sampai langganan aktif.
-- **Pelajar dan pengguna ekosistem Google: Google AI Plus, Rp 75.000.** Gemini di aplikasi Google yang sudah kamu buka setiap hari, plus 400 GB penyimpanan; mahasiswa ada jalur gratis setahun.
-- **Programmer: GitHub Copilot Pro, ±Rp 176.000.** Yang termurah untuk kebutuhan paling spesifik — menulis kode langsung di editor — dan gratis penuh bagi mahasiswa lewat GitHub Education.
-- **Kreator konten: Canva Pro, mulai Rp 95.000.** Edit foto, desain feed, dan presentasi dalam satu langganan; ini yang paling sering terpakai untuk pekerjaan visual sehari-hari.
-- **Kebutuhan visual kelas atas: Midjourney Basic, ±Rp 176.000.** Layak hanya kalau kualitas gambar memang bagian dari pekerjaanmu, bukan sekadar hobi akhir pekan.
+| Anggaran bulanan      | Kombinasi realistis                                          | Cocok untuk siapa                                      |
+| --------------------- | ------------------------------------------------------------ | ------------------------------------------------------ |
+| **Rp 0 (Gratis)**     | ChatGPT gratis + DeepSeek + Canva gratis                     | Pelajar, pemula, dan pekerjaan tulis/desain ringan     |
+| **±Rp 75.000/bulan**  | Pilih satu: ChatGPT Go **atau** Google AI Plus               | Karyawan atau mahasiswa yang mulai mentok kuota harian |
+| **Rp 95.000–176.000** | Canva Pro (kreator) **atau** GitHub Copilot Pro (developer)  | Pengguna spesialis desain atau pemrograman harian      |
+| **±Rp 350.000/bulan** | Pilih satu: ChatGPT Plus, Google AI Pro, **atau** Claude Pro | Pengguna berat dokumen panjang, riset, atau mode agent |
 
-Aturan mainnya sama untuk semuanya: habiskan dulu versi gratisnya sampai kena batas, baru bayar layanan yang paling sering kamu pakai, dan mulai dari paket termurahnya satu bulan sebelum berpikir soal tahunan. Dua langganan sekaligus biasanya sudah lebih dari cukup; sepuluh justru membuang uang.
+## Cara Menguji Sendiri dalam 15 Menit Sebelum Berlangganan
 
-## Kesimpulan: Pilih Berdasarkan Kebutuhanmu, Bukan Hype
+Karena panduan ini tidak memuat keluaran uji laboratorium, cara paling jujur sebelum mengeluarkan uang adalah menguji 2–3 kandidat di akun gratis memakai pekerjaanmu sendiri:
 
-Kalau harus diringkas dalam satu paragraf: mulai dari gratis dulu — ChatGPT gratis untuk tugas harian, DeepSeek untuk pengguna berat tanpa biaya, dan Canva gratis untuk desain. Kalau sudah harus memilih yang berbayar, rincian per kebutuhannya ada di [bagian langganan di atas](#langganan-ai-terbaik-2026-mana-yang-layak-dibayar). Dua langganan sekaligus biasanya lebih dari cukup; sepuluh justru membuang uang.
+1. **Ambil 1 tugas nyata yang boleh dibagikan** (bukan data rahasia) — misalnya merangkum dokumen publik 5 halaman, menulis draf surel bisnis, atau memperbaiki satu potongan kode.
+2. **Kirim prompt yang sama persis** ke dua layanan kandidat pada hari yang sama.
+3. **Nilai tiga hal sederhana:** (a) mana yang paling sedikit memerlukan revisi bahasa Indonesia, (b) mana yang paling jujur saat informasi tidak ada di teks sumber, dan (c) apakah batas kuota gratisnya memang sudah menghambat ritme kerjamu.
 
-Ingat juga: semua angka di artikel ini dicek 14 September 2026 dan pasti berubah sebagian dalam beberapa bulan ke depan. Simpan halaman ini — tabel di atas kami perbarui tiap 30 hari, dan perbandingan mendalam antar-chatbot besar akan menyusul di artikel terpisah. Kalau kamu ingin membandingkan pilihan lain di luar 10 besar — dari tool video, musik, sampai produktivitas — [direktori AI tools TeknoPulse](/ai-tools/) menghimpunnya per kategori lengkap dengan catatan harga dan panduan terkait.
+Jika versi gratisnya masih cukup untuk kebutuhan mingguanmu, tunda langganan. Untuk melihat daftar alat AI lain di luar 10 besar beserta catatan harganya, jelajahi [direktori AI tools TeknoPulse](/ai-tools/).
 
 ---
 
-_Artikel ini disusun dengan bantuan AI dan disunting serta diverifikasi redaksi TeknoPulse. Harga dan batas versi gratis dicek dari halaman resmi masing-masing layanan pada 14 September 2026; layanan dengan harga resmi rupiah memakai banderol Indonesia, dan nominal dolar dikonversi dengan kurs acuan Rp 17.600 per dolar AS. Artikel ini tidak memuat tautan afiliasi._
-
-_Untuk dasar-dasarnya dulu, baca [bedanya AI generatif dan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/)._
+_Pemetaan ini merujuk pada halaman resmi tiap penyedia yang dicek pada 14 September 2026 (kurs acuan Bank Indonesia Rp 17.600/USD per 11 September 2026 untuk layanan berdolar). Harga dan batas versi gratis dapat berubah sewaktu-waktu. Artikel ini tidak memuat tautan afiliasi. Untuk memahami konsep dasarnya lebih dulu, baca [AI generatif vs AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/)._
