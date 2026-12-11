@@ -39,13 +39,13 @@ python -m pip install -U openai-whisper
 
 ## Ubah rekaman menjadi teks dan penanda waktu
 
-Ganti nama berkas dalam contoh berikut dengan nama rekamanmu. Pilih model multibahasa seperti `base`, bukan model dengan akhiran `.en`.
+Ganti nama berkas dalam contoh berikut dengan nama rekamanmu. Pilih model multibahasa seperti `base`, bukan model dengan akhiran `.en`. Gunakan folder baru di `--output_dir` untuk setiap rekaman dan setiap kali menjalankan ulang perintah, misalnya `hasil-transkrip/rapat-tim-uji-02`. Dengan begitu, hasil lama tidak tertimpa, termasuk jika dua rekaman punya nama berkas yang sama.
 
 ```bash
-whisper "rapat.mp3" --model base --language Indonesian --task transcribe --output_format all --output_dir "hasil-transkrip"
+whisper "rapat.mp3" --model base --language Indonesian --task transcribe --output_format all --output_dir "hasil-transkrip/rapat-tim-uji-01"
 ```
 
-Pilih keluaran teks untuk menyunting isi. Gunakan berkas SRT untuk mencari waktu sebuah kutipan saat memutar ulang rekaman. Tandai bagian yang tidak jelas sebagai “[tidak terdengar]”, bukan mengisi kata yang kamu duga. Periksa ulang nama orang, angka, dan bagian saat beberapa orang bicara bersamaan. Tambahkan nama pembicara hanya setelah mengonfirmasinya dari rekaman atau catatan.
+Sebelum menyunting, salin keluaran teks (misalnya `rapat.txt`) ke berkas terpisah seperti `rapat-suntingan.txt`, lalu edit salinannya. Gunakan berkas SRT untuk mencari waktu sebuah kutipan saat memutar ulang rekaman. Tandai bagian yang tidak jelas sebagai “[tidak terdengar]”, bukan mengisi kata yang kamu duga. Periksa ulang nama orang, angka, dan bagian saat beberapa orang bicara bersamaan. Tambahkan nama pembicara hanya setelah mengonfirmasinya dari rekaman atau catatan.
 
 ## Kapan tool ini tidak cocok
 
