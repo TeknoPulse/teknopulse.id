@@ -14,10 +14,7 @@ type Tool = {
   related?: { title: string; href: string }[];
 };
 
-// Direktori ini adalah hub: selain daftar tool, ia menautkan semua artikel
-// panduan/review terkait yang sudah ada di situs (TEKAA-66 D4.3). Tiga artikel
-// harian ChatGPT lama bertopik & berjudul sama; yang dua judul kembar tidak
-// ditautkan bersamaan agar tidak ada anchor duplikat.
+// Direktori ini menautkan panduan dan review terkait (TEKAA-66 D4.3).
 type HubArticle = {
   title: string;
   href: string;
@@ -69,16 +66,10 @@ const hubArticles: HubArticle[] = [
     note: 'Mulai pakai asisten gratis yang paling irit.',
   },
   {
-    title: 'AI Terbaik untuk Coding 2026: Uji Nyata, Bukan Klaim',
+    title: 'AI untuk Coding 2026: Perbandingan Fitur dan Paket',
     href: '/posts/ai-terbaik-untuk-coding/',
-    kind: 'Review',
-    note: 'Hasil uji nyata asisten coding di tugas sehari-hari.',
-  },
-  {
-    title: 'Cara Memanfaatkan ChatGPT untuk Mempermudah Pekerjaan Sehari-hari',
-    href: '/posts/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari/',
     kind: 'Panduan',
-    note: 'Pola pemakaian ChatGPT untuk tugas kerja harian.',
+    note: 'Panduan memilih asisten coding berdasarkan dokumentasi resmi.',
   },
   {
     title: 'Cara Menggunakan ChatGPT untuk Kerja dan Belajar Sehari-hari',
@@ -377,7 +368,7 @@ const sections: Section[] = [
         why: 'Asisten coding langsung di dalam editor. Free tier resminya membuatnya jadi titik awal paling mudah.',
         related: [
           {
-            title: 'AI terbaik untuk coding 2026: hasil uji nyata',
+            title: 'AI untuk Coding 2026: Perbandingan Fitur dan Paket',
             href: '/posts/ai-terbaik-untuk-coding/',
           },
         ],
@@ -390,7 +381,7 @@ const sections: Section[] = [
         why: 'Code editor AI-first yang populer di kalangan developer. Mampu memahami konteks seluruh proyek untuk perubahan lintas file.',
         related: [
           {
-            title: 'AI terbaik untuk coding 2026: hasil uji nyata',
+            title: 'AI untuk Coding 2026: Perbandingan Fitur dan Paket',
             href: '/posts/ai-terbaik-untuk-coding/',
           },
         ],
@@ -403,7 +394,7 @@ const sections: Section[] = [
         why: 'Menghasilkan komponen UI siap pakai dari deskripsi teks. Praktis untuk prototipe frontend dalam hitungan menit.',
         related: [
           {
-            title: 'AI terbaik untuk coding 2026: hasil uji nyata',
+            title: 'AI untuk Coding 2026: Perbandingan Fitur dan Paket',
             href: '/posts/ai-terbaik-untuk-coding/',
           },
         ],
@@ -651,8 +642,8 @@ const faqSchema = {
           Panduan &amp; Review dari TeknoPulse
         </h2>
         <p class="mb-6 text-ink-muted">
-          Sudah punya kandidat tool? Dalami lewat panduan dan perbandingan yang sudah kami tulis
-          berdasarkan pemakaian nyata.
+          Sudah punya kandidat tool? Dalami fitur, pilihan paket, dan cara memakainya lewat panduan
+          dan perbandingan kami.
         </p>
         <ul class="grid gap-3 md:grid-cols-2">
           {

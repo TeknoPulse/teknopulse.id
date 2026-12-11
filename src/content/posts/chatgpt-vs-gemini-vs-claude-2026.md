@@ -62,7 +62,7 @@ Kami tidak punya laboratorium, jadi perbandingan ini dibangun dari tiga bahan ya
 2. **Hasil pengujian pihak ketiga yang bisa ditelusuri.** Untuk soal kualitas model, kami memakai rujukan publik seperti peringkat agregat Artificial Analysis, bukan kesan pribadi yang tak bisa dibuktikan.
 3. **Konteks pemakaian di Indonesia.** Metode pembayaran lokal, penyetelan bahasa Indonesia, dan kebiasaan tugas harian pembaca TeknoPulse — dari mengetik tugas kuliah sampai menyusun laporan kerja.
 
-Untuk pemakaian harian yang tidak menuntut perbandingan model, [cara memanfaatkan ChatGPT untuk pekerjaan](/posts/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari/) lebih langsung ke intinya.
+Untuk pemakaian harian yang tidak menuntut perbandingan model, [cara memanfaatkan ChatGPT untuk pekerjaan](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/) lebih langsung ke intinya.
 
 Kami tidak menerima komisi dari penyedia mana pun di artikel ini, jadi rekomendasinya murni mengikuti kebutuhanmu.
 
@@ -132,7 +132,7 @@ Alur yang paling ekonomis untuk karyawan: kerjakan semua draf kasar di versi gra
 
 ### Coding: Claude, dengan DeepSeek sebagai Gratisan
 
-Di meja developer, urutannya berubah. Claude layak jadi andalan pertama: model Claude Opus 5-nya sempat duduk di puncak peringkat agregat Artificial Analysis saat dirilis Agustus lalu, dan gaya kodenya cenderung rapi serta mudah direview. Untuk yang membangun [AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) — program yang menjalankan tugas multi-langkah sendiri — rilis Claude Fable 5.1 menurunkan biaya tugas agent hingga 45%. Pemula yang tak mau bayar sepeser pun bisa mulai dari DeepSeek: gratis penuh di aplikasi dengan kemampuan coding yang masuk jajaran teratas. Dan kalau kebutuhanmu spesifik menulis kode di dalam editor — bukan tanya-jawab umum — [GitHub Copilot](/posts/ai-terbaik-2026/) tetap pilihan praktis yang dibahas lengkap di roundup kami. Dan untuk perbandingan khusus dunia coding — lima layanan, protokol uji yang bisa kamu jalankan sendiri, batas versi gratis, dan harga rupiah — [AI Terbaik untuk Coding 2026](/posts/ai-terbaik-untuk-coding/) membahasnya lebih dalam.
+Di meja developer, urutannya berubah. Claude layak jadi andalan pertama: model Claude Opus 5-nya sempat duduk di puncak peringkat agregat Artificial Analysis saat dirilis Agustus lalu, dan gaya kodenya cenderung rapi serta mudah direview. Untuk yang membangun [AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) — program yang menjalankan tugas multi-langkah sendiri — rilis Claude Fable 5.1 menurunkan biaya tugas agent hingga 45%. Pemula yang tak mau bayar sepeser pun bisa mulai dari DeepSeek: gratis penuh di aplikasi dengan kemampuan coding yang masuk jajaran teratas. Dan kalau kebutuhanmu spesifik menulis kode di dalam editor — bukan tanya-jawab umum — [GitHub Copilot](/posts/ai-terbaik-2026/) tetap pilihan praktis yang dibahas lengkap di roundup kami. Untuk membandingkan fitur dan batas paket berdasarkan dokumentasi resmi, baca [panduan memilih AI untuk coding](/posts/ai-terbaik-untuk-coding/).
 
 ### Edit Foto dan Gambar: ChatGPT
 

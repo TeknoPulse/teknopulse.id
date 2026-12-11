@@ -7,7 +7,7 @@ tags:
   ['Cara Memanfaatkan ChatGPT', 'ChatGPT untuk pemula', 'tips produktivitas', 'kecerdasan buatan']
 category: Developer
 author: 'Tim Redaksi Teknopulse'
-draft: false
+draft: true
 coverImage: '../../assets/images/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari-16x9.png'
 format: panduan-pembaca
 ---

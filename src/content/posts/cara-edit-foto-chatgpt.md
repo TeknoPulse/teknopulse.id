@@ -55,7 +55,7 @@ ChatGPT bukan editor piksel seperti Photoshop — ia lebih mirip desainer instan
 | Ubah gaya jadi kartun, 3D, atau pas foto    | File RAW dan cetak ukuran besar         |
 | Tambahkan elemen sederhana (kacamata, topi) |                                         |
 
-Polanya begini: semakin spesifik perintahmu dan semakin bagus foto aslinya, semakin dekat hasilnya dengan bayanganmu. Sebaliknya, perintah yang samar tetap menghasilkan gambar yang tampak rapi — cuma saja bukan yang kamu maksud. Kalau kebutuhanmu lebih luas dari gambar, [cara memanfaatkan ChatGPT untuk pekerjaan sehari-hari](/posts/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari/) merangkum pemakaian teksnya.
+Polanya begini: semakin spesifik perintahmu dan semakin bagus foto aslinya, semakin dekat hasilnya dengan bayanganmu. Sebaliknya, perintah yang samar tetap menghasilkan gambar yang tampak rapi — cuma saja bukan yang kamu maksud. Kalau kebutuhanmu lebih luas dari gambar, [cara memanfaatkan ChatGPT untuk pekerjaan sehari-hari](/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/) merangkum pemakaian teksnya.
 
 ## Persiapan: Akun dan Foto Asli yang Baik
 

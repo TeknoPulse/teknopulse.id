@@ -9,7 +9,7 @@ const response = await fetch(new URL('/feed.json', preview));
 assert.ok(response.ok, `GET /feed.json returned ${response.status}`);
 const { items } = await response.json();
 
-test('retired fragments are not published and old paths redirect to live content', async () => {
+test('retired fragments and merged guides are not published and redirect to live content', async () => {
   const redirects = await readFile(new URL('../dist/_redirects', import.meta.url), 'utf8');
   const rules = new Set(redirects.split(/\r?\n/));
   const sitemap = await fetch(new URL('/sitemap-0.xml', preview));
@@ -31,6 +31,14 @@ test('retired fragments are not published and old paths redirect to live content
     ['investasi-global-ai-diproyeksi-capai-usd-100-miliar', '/category/ai/'],
     ['komdigi-gunakan-ai-untuk-patroli-siber-dan-deteksi-konten-negatif', '/category/ai/'],
     ['menko-airlangga-ai-jadi-mesin-pertumbuhan-baru-indonesia-menuju-2045', '/category/ai/'],
+    [
+      'cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari',
+      '/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/',
+    ],
+    [
+      'cara-menggunakan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari',
+      '/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/',
+    ],
   ];
 
   for (const [slug, destination] of retired) {

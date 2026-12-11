@@ -141,7 +141,7 @@ Bagi tim yang ingin masuk, langkah paling realistis adalah memilih satu momentum
 
 ---
 
-Ide sejenis untuk pasar yang lebih serius ada di [simulator karier berbasis AI](/posts/simulator-karier-ai-solusi-utang-kuliah/).
+Untuk contoh simulasi di luar permainan, lihat [latihan tugas analis data dengan AI](/posts/simulator-karier-ai-solusi-utang-kuliah/).
 
 ## Sumber Rujukan
 
