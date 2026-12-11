@@ -173,16 +173,18 @@ test('content_html contains rendered article markup', () => {
   }
 });
 
-test('JSON Feed and RSS use Indonesian rubric labels', async () => {
+test('JSON Feed and RSS use Indonesian rubric labels and preserve explicit tags', async () => {
   const slug = 'n8n-untuk-pemula';
   const item = items.find(({ id }) => id.endsWith(`/posts/${slug}/`));
   assert.equal(item?.tags[0], 'Otomasi');
+  assert.ok(item?.tags.includes('Automation'));
   const response = await fetch(new URL('/rss.xml', preview));
   assert.ok(response.ok);
   const entries = [...(await response.text()).matchAll(/<item>([\s\S]*?)<\/item>/g)];
   const article = entries.find(([, entry]) => entry.includes(`/posts/${slug}/</link>`));
   assert.ok(article, slug);
   assert.match(article[1], /<category>Otomasi<\/category>/);
+  assert.match(article[1], /<category>Automation<\/category>/);
 });
 
 test('content_html does not use root-relative href or src URLs', () => {

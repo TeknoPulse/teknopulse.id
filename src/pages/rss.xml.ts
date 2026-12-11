@@ -24,12 +24,7 @@ export async function GET() {
       description: post.data.summary,
       link: `/posts/${post.slug}/`,
       customData: `<dc:creator>${escapeXmlText(post.data.author)}</dc:creator>`,
-      categories: [
-        ...new Set([
-          getCategoryLabel(post.data.category),
-          ...post.data.tags.filter((tag) => tag !== post.data.category),
-        ]),
-      ],
+      categories: [...new Set([getCategoryLabel(post.data.category), ...post.data.tags])],
     })),
     customData: `
       <language>id-ID</language>

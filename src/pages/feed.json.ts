@@ -27,12 +27,7 @@ export async function GET() {
         author: {
           name: post.data.author,
         },
-        tags: [
-          ...new Set([
-            getCategoryLabel(post.data.category),
-            ...post.data.tags.filter((tag) => tag !== post.data.category),
-          ]),
-        ],
+        tags: [...new Set([getCategoryLabel(post.data.category), ...post.data.tags])],
         image: coverImage ? new URL(coverImage.src, site.url).href : undefined,
       };
     })
