@@ -11,6 +11,14 @@ const DUPLICATE_HOSTS = new Set(['www.teknopulse.id', 'teknopulse-id.pages.dev']
 
 const RETIRED_ARTICLES = new Map([
   [
+    '/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari',
+    '/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/',
+  ],
+  [
+    '/cara-menggunakan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari',
+    '/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/',
+  ],
+  [
     '/2026-08-03-claude-opus-5-anthropic-kuasai-puncak-peringkat-ai-global',
     '/posts/panduan-prompting-claude-opus-55/',
   ],

@@ -7,11 +7,11 @@ const articles = [
   {
     slug: 'keamanan-perangkat-lunak-ai-cve-panduan',
     published: '2026-10-31T00:00:00.000Z',
-    updated: '2026-11-24T00:00:00.000Z',
+    updated: '2026-12-11T00:00:00.000Z',
   },
   {
-    slug: 'claude-sonnet-55-rilis-lebih-cepat',
-    published: '2026-09-28T23:00:00.000Z',
+    slug: 'prompt-chatgpt-bikin-ppt',
+    published: '2026-09-24T00:00:00.000Z',
     updated: null,
   },
 ];
