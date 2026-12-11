@@ -64,7 +64,7 @@ const segments = [
 function validateEditPlan(orig, keepIds, allowReorder = false) {
   const byId = new Map(orig.map((s) => [s.id, s]));
   const kept = keepIds.map((id) => byId.get(id)).filter(Boolean);
-  const reordered = keepIds.some((id, i) => i > 0 && id < keepIds[i - 1]);
+  const reordered = kept.some((seg, i) => i > 0 && seg.start < kept[i - 1].start);
   const origDur = orig.reduce((a, s) => a + (s.end - s.start), 0);
   const keptDur = kept.reduce((a, s) => a + (s.end - s.start), 0);
   return {
