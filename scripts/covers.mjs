@@ -52,9 +52,12 @@ const COVERS_STYLE =
     'real-world documentary photograph, 35mm lens, natural available light, muted realistic colour, ' +
     'deep depth of field, believable real-world imperfection and ordinary clutter (scuffs, dust, ' +
     'uneven surfaces, cable ties, wear and tear, slightly messy), natural asymmetry, slightly ' +
-    'off-centre framing. Strictly avoid: text, letters, numbers, signage, logos, brand marks, ' +
+    'off-centre framing. Logos of the apps, services or products the article covers are allowed — ' +
+    'show them accurately and legibly on device screens or product surfaces so the topic reads at a ' +
+    'glance. Strictly avoid: invented or garbled body text, made-up signage and packaging copy, ' +
     'watermarks, people, faces, hands, glowing neon, lens flare, HDR, oversaturation, 3D render, CGI, ' +
-    'illustration, cartoon, sterile perfection, exaggerated symmetry, glowing orbs, hexagon patterns, sparkles.';
+    'illustration, cartoon, sterile perfection, exaggerated symmetry, glowing orbs, hexagon ' +
+    'patterns, sparkles.';
 
 // ── util ──────────────────────────────────────────────────────────────────────
 
