@@ -28,14 +28,14 @@ Untuk definisi mendalam, mekanisme lima tahap, dan daftar layanan gratis yang bi
 
 ## Diagram Keputusan: Pilih AI Generatif atau AI Agent?
 
-Sebelum membuka alat apa pun, jawab empat pertanyaan berurutan ini:
+Sebelum membuka alat apa pun, jawab tiga pertanyaan berurutan ini:
 
 ```text
 Mulai dari 1 tugas yang ingin diselesaikan
 │
-├─ 1. Apakah tugas cukup selesai dalam 1 keluaran (draf, ringkasan, ide, gambar)?
+├─ 1. Apakah semua bahan sudah ada di tangan (teks/file siap) dan cukup selesai dalam 1 keluaran?
 │     ├─ YA  → Pakai AI GENERATIF biasa (lebih cepat, mudah dikontrol)
-│     └─ TIDAK (butuh beberapa langkah berurutan)
+│     └─ TIDAK (perlu mengumpulkan data baru atau beberapa langkah berurutan)
 │              │
 ├─ 2. Apakah langkahnya perlu membuka situs, file, atau aplikasi lain secara otomatis?
 │     ├─ TIDAK → Pakai AI GENERATIF (pecah jadi 2–3 prompt terpisah di satu chat)
