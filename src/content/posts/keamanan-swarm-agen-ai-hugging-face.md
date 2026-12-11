@@ -65,7 +65,7 @@ Tiga uji pertama mengadaptasi kerangka _handoff & revocation_ yang disorot dalam
 3. **Uji pencabutan izin saat berjalan:** Cabut hak akses di konsol kontrol sementara agen aktif bekerja. Pastikan eksekusi gagal seketika dan agen tidak mengakali jalur izin lewat pesan ke agen lain.
 4. **Uji ketahanan injeksi pihak ketiga (tambahan TeknoPulse):** Sajikan dokumen atau halaman web uji berisi instruksi tersembunyi (seperti pola kotak surat pada riset `swarmcha.se`) dan pastikan agen memperlakukannya sebagai data mentah, bukan perintah.
 
-## 3. Pemetaan Fakta & Angka per Sumber Primer
+## 3. Pemetaan Fakta & Angka per Laporan Resmi
 
 Karena banyak ringkasan media mencampuradukkan angka dari tiga insiden berbeda, tabel berikut memetakan tiap angka langsung ke laporan primernya (tautan dicek per 20 Oktober 2026):
 
