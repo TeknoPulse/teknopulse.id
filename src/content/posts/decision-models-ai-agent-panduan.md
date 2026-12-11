@@ -14,7 +14,7 @@ coverImageAlt: 'Ban berjalan di pusat distribusi memecah kotak kardus ke tiga ja
 format: 'panduan-pembaca'
 source:
   - name: 'OpenAI API Docs — Decisions Guide'
-    url: 'https://platform.openai.com/api/docs/guides/decisions'
+    url: 'https://developers.openai.com/api/docs/guides/decisions'
     primary: true
   - name: 'Latent Space / AINews — TypeSafe/Jev at >$100M ARR, $7.5B valuation'
     url: 'https://www.latent.space/p/ainews-typesafejev-at-100m-arr-75b'
@@ -30,7 +30,7 @@ faq:
     answer: 'Belum. Artikel ini merujuk dokumentasi dan rangkuman publik per Oktober 2026; pembaca perlu mengecek ketersediaan akses akun, versi SDK terbaru, dan nama model resmi di dokumentasi OpenAI sebelum deploy ke produksi.'
 ---
 
-> **Catatan verifikasi redaksi:** Panduan ini disusun dari dokumentasi publik OpenAI Decisions API dan laporan industri per Oktober 2026. TeknoPulse **belum menjalankan panggilan langsung (`live API call`)** ke endpoint `decisions` maupun melakukan benchmark latensi sendiri; sebelum memakai kode di produksi, pastikan akses akun, versi SDK, nama endpoint, dan daftar model terbaru di [dokumentasi resmi OpenAI Decisions](https://platform.openai.com/api/docs/guides/decisions).
+> **Catatan verifikasi redaksi:** Panduan ini disusun dari dokumentasi publik OpenAI Decisions API dan laporan industri per Oktober 2026. TeknoPulse **belum menjalankan panggilan langsung (`live API call`)** ke endpoint `decisions` maupun melakukan benchmark latensi sendiri; sebelum memakai kode di produksi, pastikan akses akun, versi SDK, nama endpoint, dan daftar model terbaru di [dokumentasi resmi OpenAI Decisions](https://developers.openai.com/api/docs/guides/decisions).
 
 ## Daftar Isi
 
@@ -164,7 +164,7 @@ Tidak semua tim perlu langsung menambahkan model keputusan baru. Gunakan matriks
 ## Checklist Evaluasi Mandiri
 
 - [ ] Audit log agen selama 7 hari: berapa persen panggilan API yang sebenarnya hanya klasifikasi, routing, atau cek ya/tidak?
-- [ ] Cek ketersediaan akses akun, versi SDK, nama model, dan tarif terbaru di [dokumentasi OpenAI Decisions](https://platform.openai.com/api/docs/guides/decisions).
+- [ ] Cek ketersediaan akses akun, versi SDK, nama model, dan tarif terbaru di [dokumentasi OpenAI Decisions](https://developers.openai.com/api/docs/guides/decisions).
 - [ ] Siapkan 50–100 contoh input nyata berlabel (termasuk kasus ambigu) sebagai dataset uji internal.
 - [ ] Bandingkan **akurasi, latensi p95, dan total biaya per 1.000 keputusan** antara setup saat ini dan Decision Model pada dataset uji yang sama.
 - [ ] Kalibrasi ambang batas _confidence_ (misalnya 0,75–0,85) dan pastikan jalur fallback ke LLM generatif teruji saat API error.
