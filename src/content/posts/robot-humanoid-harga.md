@@ -1,9 +1,10 @@
 ---
-title: 'Robot Humanoid: Jenis, Harga 2026, dan Ada di Indonesia?'
+title: 'Robot Humanoid: Jenis, Harga 2026, Biaya Impor, dan Status di Indonesia'
 slug: 'robot-humanoid-harga'
-summary: 'Robot humanoid kini mulai dijual resmi: harga publiknya berkisar 4.900–29.900 dolar AS (sekitar Rp 87–531 juta), dan di Indonesia AiMOGA sudah membuka experience store di Jakarta.'
-metaDescription: 'Robot humanoid: jenis dan harga 2026 mulai Rp 87 juta, mana yang sudah bisa ditemui di Indonesia, dan apa artinya untuk pekerjaanmu.'
+summary: 'Harga pabrik robot humanoid 2026 mulai $4.900–$29.900 (belum termasuk kargo & bea impor), status stok per 20 September 2026, serta perbedaan demo pameran dan jalur resmi di Indonesia.'
+metaDescription: 'Harga robot humanoid 2026 mulai Rp 87 juta (FOB luar negeri), komponen biaya impor ke Indonesia, status stok per 20 Sep 2026, dan beda demo vs jual.'
 publishedAt: 2026-09-25T07:00:00+07:00
+updatedAt: 2026-12-11
 tags: ['Robotika', 'Humanoid', 'Tiongkok', 'Indonesia']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -12,13 +13,13 @@ coverImage: '../../assets/images/robot-humanoid-harga-16x9.png'
 format: 'panduan-pembaca'
 faq:
   - question: 'Sudah ada robot humanoid yang dijual resmi di Indonesia?'
-    answer: 'Ada satu jalur yang terdokumentasi media nasional: AiMOGA Experience Store di Agora Mall, Jakarta Pusat, yang menyediakan konsultasi, pembelian, dan penyewaan robot — termasuk humanoid Mornine. Sementara merek seperti Unitree atau Tesla belum memiliki jalur penjualan resmi di Indonesia; produk mereka dijual dari luar negeri. Data dicek 20 September 2026.'
+    answer: 'Per pengecekan 20 September 2026, jalur komersial lokal yang terdokumentasi media nasional adalah AiMOGA Experience Store di Agora Mall, Jakarta Pusat (konsultasi, pembelian, dan penyewaan, termasuk humanoid layanan Mornine). Merek seperti Unitree, Boston Dynamics, dan Tesla belum memiliki toko ritel resmi di Indonesia.'
   - question: 'Berapa harga robot humanoid termurah saat ini?'
-    answer: 'Yang paling murah dan bisa dibeli siapa pun adalah Unitree R1 AIR seharga 4.900 dolar AS atau sekitar Rp 87 juta (kurs 20 September 2026). Perlu dicatat: itu robot kelas riset dan pengembangan, bukan asisten rumah. Versi humanoid penuh seperti Unitree H2 dihargai 29.900 dolar AS atau sekitar Rp 531 juta.'
+    answer: 'Harga daftar luar negeri termurah yang dipublikasikan resmi per 20 September 2026 adalah Unitree R1 AIR sebesar $4.900 (± Rp 87 juta pada kurs hari itu). Angka tersebut adalah harga pabrik/ekspor luar negeri — belum termasuk ongkos kirim kargo baterai litium, asuransi, bea masuk, PPN impor, dan PPh impor saat masuk Indonesia.'
   - question: 'Apakah Tesla Optimus sudah bisa dibeli?'
-    answer: 'Belum. Sampai pengecekan 20 September 2026, Tesla masih menampilkan Optimus sebagai prototipe dan belum membuka halaman pemesanan maupun mengumumkan harga resmi. Hal serupa berlaku untuk robot Atlas milik Boston Dynamics yang baru dipakai pelanggan industri awal tanpa harga publik.'
-  - question: 'Robot humanoid akan menggantikan pekerjaan manusia di Indonesia?'
-    answer: 'Untuk jangka depan, robot humanoid lebih realistis mengambil tugas yang berulang, berbahaya, atau membosankan — misalnya memindahkan barang atau menyambut tamu di gerbang pabrik. Adopsi di Indonesia sendiri masih sangat awal, baru lewat pusat pengalaman dan penyewaan, sehingga pergeseran pekerjaan berskala besar masih jauh.'
+    answer: 'Belum. Sampai pengecekan 20 September 2026, Tesla masih menampilkan Optimus sebagai prototipe tanpa halaman pemesanan atau harga resmi publik.'
+  - question: 'Apakah robot humanoid yang tampil di mal Indonesia berarti sudah dijual bebas?'
+    answer: 'Belum tentu. Banyak penampilan robot humanoid di pusat perbelanjaan atau pameran merupakan unit demo/sewa acara (EO) atau program uji terbatas, bukan penjualan ritel dengan garansi lokal.'
 source:
   - name: 'Unitree — Halaman resmi R1 (daftar harga varian)'
     url: 'https://www.unitree.com/R1/'
@@ -46,65 +47,60 @@ source:
     primary: true
 ---
 
-Video robot humanoid yang bisa jalan dan menari memang memukau — tapi bisakah dibeli, dan berapa harganya di rupiah? Bisa, untuk sebagian model: harga robot humanoid yang dijual resmi berkisar Rp 87–531 juta per unit (cek 20 September 2026), dan Indonesia baru saja mendapat toko pengalaman resmi pertama di Jakarta. Ini rangkuman jenis, harga, dan kenyataannya.
+Video robot humanoid yang berjalan dan menari memang mudah viral, tetapi pertanyaan praktisnya lebih konkret: **model mana yang benar-benar sudah dijual, berapa harga luar negeri vs total biaya masuk ke Indonesia, dan apa bedanya demo pameran dengan jalur penjualan resmi?**
+
+Seluruh harga daftar dan status ketersediaan di bawah ini dicek dari halaman resmi produsen dan liputan media nasional pada **20 September 2026** (kurs acuan saat pengecekan: `1 USD ≈ Rp 17.768`).
 
 ## Robot Humanoid Adalah…
 
-Robot humanoid adalah robot yang bentuk tubuhnya meniru manusia: berjalan dengan dua kaki, punya dua lengan, kepala, dan umumnya jari yang bisa menggenggam. Tujuannya bukan sekadar menyerupai manusia secara bentuk, tetapi supaya robot itu bisa bekerja di dunia yang memang didesain untuk manusia — naik tangga, memakai alat kerja kita, dan bergerak di gudang atau toko tanpa harus merombak lingkungannya.
+Robot humanoid adalah robot berbentuk menyerupai tubuh manusia (dua kaki, dua lengan, sensor kepala) yang dirancang agar dapat beroperasi di ruang yang dibangun untuk manusia — menaiki tangga, menyapa pengunjung, atau memindahkan barang di gudang tanpa merombak tata letak ruangan.
 
-Yang penting dibedakan sejak awal: yang viral di media sosial sering kali **prototipe** (dibuat untuk demo, belum dijual), sedangkan yang sudah benar-benar **dijual** umumnya robot kelas riset atau kelas layanan dengan kemampuan yang lebih terbatas. Melompat dari "canggih di video" ke "canggih di ruang keluarga" masih jauh — dan perbedaan itulah yang paling sering membingungkan publik.
+Hal pertama yang wajib dibedakan saat membaca berita robotika: **prototipe demo** (tampil di video/pameran, belum dijual) sangat berbeda dari **unit komersial/riset** yang sudah punya halaman pemesanan dan spesifikasi resmi.
 
-## Jenis Robot Humanoid: dari Industri ke Serbaguna
+## Tiga Kelompok Robot Humanoid 2026
 
-Kalau disederhanakan, dunia robot humanoid 2026 terbagi menjadi tiga kelompok besar:
+- **Humanoid riset & pengembang:** Dijual terbuka secara daring oleh produsen (seperti Unitree R1, G1, H2) untuk universitas, laboratorium, dan tim pengembang — bukan asisten rumah tangga siap pakai.
+- **Humanoid layanan (_service robot_):** Dirancang untuk tugas resepsionis, informasi produk, dan penyambut tamu di ruang komersial. Contohnya **Mornine** dari AiMOGA (Chery Group).
+- **Humanoid industri & prototipe tertutup:** Ditujukan untuk pabrik/logistik lewat kontrak B2B tanpa harga ritel (misalnya Boston Dynamics Atlas), atau masih berstatus prototipe belum dijual ke publik (seperti Tesla Optimus).
 
-- **Humanoid industri.** Dirancang bekerja di pabrik dan gudang: memindahkan komponen, menyortir barang, mengerjakan tugas berulang di samping manusia. Contohnya Atlas dari Boston Dynamics yang saat ini baru dipakai sejumlah pelanggan industri awal, Walker dari UBTECH, dan IRON dari XPeng yang baru menuju produksi massal. Kelompok ini dijual lewat kontrak bisnis — harganya tidak dipublikasikan.
-- **Humanoid riset dan pengembangan.** Ini yang dijual terbuka dan menjadi sumber harga "resmi" di artikel ini: Unitree R1 dan G1, serta H2 yang lebih besar. Pembelinya umumnya laboratorium, universitas, perusahaan teknologi, dan penghobi serius — bukan karena kebutuhan rumah tangga.
-- **Humanoid layanan.** Diposisikan sebagai pegawai pendukung: menyambut tamu, memberi informasi, menjelaskan produk. Contoh nyatanya Mornine dari AiMOGA — humanoid ber-AI multimodal dengan kamera, sensor, dan LiDAR yang kini bisa dilihat langsung di Jakarta.
+## Harga Daftar Luar Negeri & Status Stok (Dicek 20 September 2026)
 
-Di luar tiga kelompok itu ada kategori keempat yang paling sering muncul di berita: prototipe raksasa seperti Optimus milik Tesla dan robot buatan Figure AI. Keduanya belum dijual ke publik dan belum punya harga resmi, jadi berhati-hatilah ketika menemukan artikel yang menyebut "harga Optimus" — angka yang beredar biasanya target atau spekulasi, bukan harga jual.
+Tabel berikut memisahkan **harga daftar resmi di luar negeri** dari **status stok/jalur pemesanan** per tanggal pengecekan **20 September 2026**:
 
-## Harga Robot Humanoid 2026: Mulai dari Rp 87 Juta
+| Robot                   | Kelas             | Harga Daftar Luar Negeri (FOB) | Konversi Mentah\* | Status Stok & Jalur (per 20 Sep 2026)         |
+| ----------------------- | ----------------- | ------------------------------ | ----------------- | --------------------------------------------- |
+| Unitree R1 AIR          | Riset / hobi      | $4.900                         | ± Rp 87 juta      | Pemesanan daring internasional (non-ritel ID) |
+| Unitree R1              | Riset             | $5.900                         | ± Rp 105 juta     | Pemesanan daring internasional (non-ritel ID) |
+| Unitree G1              | Riset / developer | Mulai $13.500                  | ± Rp 240 juta     | Pemesanan daring internasional (non-ritel ID) |
+| Unitree H2              | Humanoid penuh    | $29.900                        | ± Rp 531 juta     | Pemesanan daring internasional (non-ritel ID) |
+| Unitree R1 EDU / H2 EDU | Edukasi / riset   | Via kontak penjualan           | —                 | Kutipan B2B / institusi                       |
+| AiMOGA Mornine          | Layanan komersial | Tidak dipublikasikan           | —                 | Konsultasi beli/sewa di Jakarta (Agora Mall)  |
+| Boston Dynamics Atlas   | Industri          | Tidak dipublikasikan           | —                 | Pilot pelanggan industri terpilih             |
+| Tesla Optimus           | Prototipe         | Belum dijual                   | —                 | Belum dibuka untuk pemesanan publik           |
 
-Berikut harga yang bisa dipertanggungjawabkan, diambil langsung dari halaman resmi produsen pada 20 September 2026. Konversi rupiah memakai kurs 1 dolar AS ≈ Rp 17.768 (kurs hari yang sama), dan semua produsen menyebut pajak serta biaya pengiriman belum termasuk.
+_\*Konversi mentah memakai kurs 20 September 2026 (`1 USD ≈ Rp 17.768`) **sebelum** ongkos kirim internasional, asuransi, dan pajak impor Indonesia._
 
-| Robot                   | Kelas                  | Harga resmi                | Setara rupiah               |
-| ----------------------- | ---------------------- | -------------------------- | --------------------------- |
-| Unitree R1 AIR          | Riset/hobi             | $4.900                     | ± Rp 87 juta                |
-| Unitree R1              | Riset                  | $5.900                     | ± Rp 105 juta               |
-| Unitree G1              | Riset/developer, mulai | $13.500                    | ± Rp 240 juta               |
-| Unitree H2              | Humanoid penuh         | $29.900                    | ± Rp 531 juta               |
-| Unitree R1 EDU / H2 EDU | Edukasi/riset          | Harga via kontak penjualan | —                           |
-| AiMOGA Mornine          | Layanan (beli/sewa)    | Tidak dipublikasikan       | Konsultasi di store Jakarta |
-| Boston Dynamics Atlas   | Industri               | Tidak dipublikasikan       | Kontrak bisnis              |
-| Tesla Optimus           | Prototipe              | Belum dijual               | —                           |
+## Harga Luar Negeri vs Biaya Impor ke Indonesia
 
-Beberapa catatan yang membuat tabel ini tidak bisa dibaca sekilas:
+Kesalahan paling sering saat membaca judul "robot humanoid Rp 87 juta" adalah mengira angka konversi USD itu sama dengan harga sampai di depan pintu rumah di Indonesia. Untuk pembelian lintas negara seperti seri Unitree, **total biaya mendarat (_landed cost_)** mencakup beberapa lapis tambahan di luar harga pabrik:
 
-- **Rentang "Rp 87–531 juta" itu untuk robot yang benar-benar dijual publik.** Robot industri seperti Atlas atau Walker dipatok lewat kontrak dan tidak diumumkan; secara umum biayanya jauh di atas seri riset karena mencakup integrasi, pelatihan operator, dan layanan.
-- **Varian "EDU" artinya harga negosiasi.** Unitree membuka harga publik hanya untuk varian konsumen/riset; varian edukasi dan kustom dihitung lewat kontak penjualan.
-- **Harga bisa bergerak cepat.** Kompetisi Tiongkok sangat ketat — Unitree sendiri baru melantai di bursa dengan kenaikan harga saham yang dramatis, dan pendanaan besar terus mengalir, seperti Rp100 triliun untuk robot IRON milik XPeng. Skala produksi massal adalah cara mereka menekan harga ke bawah.
+1. **Kargo khusus & asuransi pengiriman:** Robot humanoid berisi baterai litium berkapasitas besar dan dikirim dalam peti kayu berat, sehingga memerlukan kargo udara/laut khusus (_dangerous goods handling_) plus asuransi.
+2. **Bea masuk, PPN impor, dan PPh impor:** Besaran tarif bergantung pada klasifikasi kode HS kepabeanan, status importir (perorangan vs perusahaan dengan NIB/API), serta aturan kepabeanan yang berlaku saat barang tiba.
+3. **Sertifikasi radio/telekomunikasi (jika relevan) & jasa _customs clearance_:** Perangkat dengan modul Wi-Fi/Bluetooth/seluler yang diimpor komersial dapat terkena ketentuan sertifikasi perangkat telekomunikasi (DJID/Postel) serta biaya _broker_ kepabeanan.
+4. **Suku cadang & layanan purnajual:** Tanpa pusat servis resmi di dalam negeri, perbaikan aktuator atau pengiriman balik unit rusak ke luar negeri menambah biaya operasional jangka panjang.
 
-## Robot Humanoid di Indonesia: Sudah Sampai Mana?
+Karena komponen di atas berbeda tiap metode impor dan status pembeli, **jangan menyamakan konversi kurs USD mentah dengan harga beli final di Indonesia** — mintalah penawaran resmi (_proforma invoice_ + estimasi _forwarder_) sebelum menganggarkan pembelian.
 
-Bagian ini yang paling sering disalahpahami. Jawaban jujurnya: **robot humanoid sudah bisa ditemui di Indonesia, tetapi belum dalam bentuk "dijual di toko elektronik".**
+## Status di Indonesia: Bedakan Demo, Sewa Komersial, dan Penjualan Ritel
 
-Bukti paling konkret terdokumentasi di media nasional: **AiMOGA Robotics — perusahaan robotika di bawah naungan Chery Group — membuka AiMOGA Experience Store di Agora Mall, Jakarta Pusat**, pada September 2026, dan disebut sebagai store semacam itu yang pertama di dunia. Toko ini bukan sekadar pameran: layanannya mencakup konsultasi, pembelian, hingga **penyewaan robot** untuk kebutuhan personal maupun industri, lengkap dengan operator terlatih, dukungan teknis, dan pemeliharaan. Dua robot andalannya: **Mornine**, humanoid ber-AI multimodal yang bertugas menyambut tamu, memberi informasi, dan menjelaskan produk (sudah menyandang sertifikasi CE-MD, EN 18031, CE-RED, dan FCC), serta **Argos**, robot berkaki empat yang bisa mengikuti penggunanya.
+Kabar "robot humanoid sudah hadir di Indonesia" perlu dibaca dalam tiga kategori yang berbeda:
 
-Skala globalnya juga bukan main-main: AiMOGA mencatat pengiriman kumulatif lebih dari 2.000 unit ke lebih dari 60 negara dan wilayah — termasuk Indonesia. Jadi klaim "sudah ada di Indonesia" berlaku untuk robot layanan lewat jalur distributor resmi ini, bukan sekadar demo musiman di pameran.
+- **Demo & pameran (bukan penjualan ritel):** Unit humanoid yang tampil di mal, konferensi, atau acara promosi sering kali merupakan unit pinjaman _event organizer_ atau demo sementara yang tidak dijual ke konsumen umum.
+- **Jalur konsultasi, pembelian B2B, dan penyewaan resmi:** Per liputan detikOto (10 September 2026), **AiMOGA Robotics** (di bawah Chery Group) membuka **AiMOGA Experience Store di Agora Mall, Jakarta Pusat** dengan layanan konsultasi, pembelian, dan penyewaan robot (termasuk humanoid layanan **Mornine** dan robot berkaki empat **Argos**) lengkap dengan operator dan pemeliharaan. Laporan detikOto terpisah juga mencatat pengiriman global AiMOGA melampaui 2.000 unit ke 60+ negara/wilayah.
+- **Penjualan ritel lokal merek lain (belum tersedia):** Per 20 September 2026, Unitree, Boston Dynamics, dan Tesla belum memiliki jalur ritel resmi di Indonesia.
 
-Untuk merek lain, kenyataannya lebih sederhana: sampai pengecekan 20 September 2026, tidak ada dokumentasi jalur penjualan resmi Unitree, Boston Dynamics, atau Tesla di media nasional. Produk kelas riset Unitree memang bisa dibeli orang Indonesia secara perorangan, tetapi lewat pengecer atau distributor luar negeri — dengan semua risiko garansi dan layanan purnajual yang menyertainya. Kalau kamu melihat video "robot humanoid di mall Indonesia", periksa dulu: apakah itu unit milik event organizer yang sedang dipinjam untuk pameran, atau memang bagian dari jaringan penjualan resmi.
+## Apa Artinya untuk Pekerjaan dan Rumah?
 
-## Apa Artinya untuk Pekerjaan dan Rumah
+Di sektor industri dan ritel, robot humanoid dan lengan robotik lebih dulu masuk ke tugas berulang atau penyambutan tamu — sebagaimana kita lihat juga pada [physical AI dan robotika industri](/posts/physical-ai-robotika-industri-standard-bots/) serta konsep [perbedaan AI generatif dan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/). Untuk rumah tangga biasa di Indonesia, dengan harga luar negeri mulai puluhan hingga ratusan juta rupiah di luar biaya impor dan keterbatasan fungsi harian, pembelian pribadi masih lebih relevan bagi laboratorium, kampus, dan pengembang perangkat lunak robotika dibanding konsumen umum.
 
-Dua pertanyaan yang biasanya mengikuti pembahasan robot humanoid: apakah ini ancaman pekerjaan, dan kapan saya bisa punya satu di rumah?
-
-Untuk pekerjaan, pola adopsinya cukup jelas dari yang terjadi di pabrik-pabrik Tiongkok: humanoid dipakai dulu untuk tugas yang **berulang, berbahaya, atau membosankan** — memindahkan kotak, inspeksi, patroli. Robot humanoid sebenarnya adalah wujud fisik dari [perbedaan AI generatif dan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/): bukan hanya menjawab pertanyaan, tetapi menjalankan tugas di dunia nyata. Pekerjaan yang menuntut penilaian, keterampilan tangan yang rumit, atau interaksi sosial mendalam masih aman untuk waktu yang lama — dan pemilik robot sendiri mengakui teknologinya masih tahap awal. Sisi pabriknya dibahas lebih dalam di [physical AI dan robotika industri](/posts/physical-ai-robotika-industri-standard-bots/), terutama soal kualitas data dan cara mengumpulkan data spesifik pabrik.
-
-Untuk rumah, bersabarlah. Dengan harga termurah di kisaran Rp 87 juta untuk robot riset yang belum dirancang sebagai asisten rumah tangga, humanoid rumahan belum punya kasus penggunaan yang sepadan dengan harganya. Yang lebih realistis dalam beberapa tahun: kamu akan lebih dulu **bertemu** robot humanoid — sebagai penyambut tamu di toko, petugas informasi di gedung, atau pembantu logistik di gudang tempatmu bekerja — sebelum menjumpainya di ruang keluarga. Bahkan tren di perangkat jauh lebih kecil seperti smartphone dengan AI agen di dalamnya pun masih tahap pembuktian.
-
-Satu hal yang bisa dipastikan: harga akan turun seiring skala produksi, persis seperti yang terjadi pada mobil listrik dan drone. Saat artikel ini ditinjau ulang 30 hari ke depan, angka-angka di atas layak dicek lagi.
-
----
-
-_Artikel ini terakhir dicek 20 September 2026: harga dari halaman resmi Unitree (R1, G1, H2), status penjualan Atlas (Boston Dynamics) dan Optimus (Tesla) dari situs resmi keduanya, serta berita lokal detikOto untuk AiMOGA Experience Store Jakarta. Konversi rupiah memakai kurs 20 September 2026 (± Rp 17.768 per dolar AS). Harga, ketersediaan, dan jalur penjualan bisa berubah; artikel ini dijadwalkan ditinjau ulang tiap 30 hari._
+_Catatan verifikasi: Harga daftar luar negeri, kurs acuan (`± Rp 17.768/USD`), dan status stok/jalur resmi di artikel ini dicek terakhir pada **20 September 2026** dan dapat berubah sewaktu-waktu._
