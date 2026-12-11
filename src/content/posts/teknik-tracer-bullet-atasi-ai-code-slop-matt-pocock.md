@@ -1,9 +1,10 @@
 ---
 title: 'Teknik Tracer Bullet: Menjinakkan AI Code Slop dengan Disiplin Pemrograman Klasik'
 slug: 'teknik-tracer-bullet-atasi-ai-code-slop'
-summary: 'AI cenderung menghasilkan kode instan dalam skala masif tanpa menguji jalur kritis. Belajar dari The Pragmatic Programmer, Matt Pocock membedah mengapa teknik tracer bullet adalah rem paling efektif melawan halusinasi arsitektur agen AI.'
-metaDescription: 'Cara mengatasi AI code slop menggunakan teknik tracer bullet dari The Pragmatic Programmer: buat irisan vertikal end-to-end dengan loop umpan balik cepat.'
+summary: 'Mengapa coding agent sering menghasilkan tumpukan kode horizontal yang gagal jalan, dan bagaimana irisan vertikal (tracer bullet) plus contoh tes E2E Node.js mencegahnya.'
+metaDescription: 'Cara mengatasi AI code slop dengan teknik tracer bullet dari The Pragmatic Programmer: buat irisan vertikal end-to-end plus contoh tes Node.js.'
 publishedAt: 2026-10-16
+updatedAt: 2026-12-11
 category: Developer
 tags:
   - AI Coding
@@ -21,104 +22,153 @@ source:
   - name: 'AI Hero — Tracer Bullets: Keeping AI Slop Under Control'
     url: 'https://www.aihero.dev/tracer-bullets'
     primary: true
+  - name: 'The Pragmatic Programmer (20th Anniversary Edition)'
+    url: 'https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/'
+    primary: true
 ---
 
-_Catatan: Esai ini membedah panduan teknis Matt Pocock di AI Hero mengenai penerapan prinsip rekayasa perangkat lunak klasik pada era coding agents._
+_Catatan: Artikel ini mengulas penerapan konsep Tracer Bullets dari buku The Pragmatic Programmer dan panduan Matt Pocock (AI Hero) pada coding agent, disertai contoh irisan vertikal dan tes end-to-end buatan TeknoPulse yang dapat dijalankan langsung di Node.js._
 
-Pernahkah Anda meminta agen AI (_coding agent_) untuk membangun sebuah fitur baru, lalu beberapa menit kemudian mendapati ratusan baris kode baru yang tampak meyakinkan namun sama sekali tidak bisa dijalankan saat dites?
+Pernahkah Anda meminta _coding agent_ membangun fitur baru, lalu beberapa menit kemudian mendapati ratusan baris kode baru yang tampak rapi namun langsung gagal saat pertama kali dijalankan?
 
-Fenomena ini kian lumrah di kalangan perekayasa perangkat lunak modern. Agen AI memiliki kecenderungan bawaan untuk bersikap menyenangkan (_sycophantic_). Begitu menerima instruksi, model langsung bersemangat merancang solusi menyeluruh sekaligus: membuat skema database, mendefinisikan puluhan _endpoint_ API (GET, POST, PUT, DELETE), menambahkan _middleware_, otentikasi, pembatas laju (_rate limiting_), hingga _logging_.
+Pola itu sering terjadi ketika agen dibiarkan membangun **semua lapisan sekaligus tanpa verifikasi awal**: skema database, puluhan endpoint API, middleware auth, _rate limiting_, dan komponen UI ditulis dalam satu tarikan napas. Begitu dites, koneksi penyimpanan atau kontrak data di lapisan paling bawah ternyata keliru, sehingga seluruh lapisan di atasnya ikut rusak.
 
-Namun, ketika kode dijalankan, koneksi database gagal karena format _connection string_ keliru atau tipe data kolom tidak cocok. Model membangun terlalu banyak hal di ruang gelap tanpa pernah memvalidasi asumsi dasar. Andrew Hunt dan David Thomas dalam buku legendaris _The Pragmatic Programmer_ menyebut kondisi ini sebagai **"outrunning your headlights"**—melaju lebih cepat daripada jangkauan lampu sorot mobil di malam hari.
+Andrew Hunt dan David Thomas dalam _The Pragmatic Programmer_ menyebut situasi ini **"outrunning your headlights"** — melaju lebih cepat daripada jangkauan lampu sorot mobil di malam hari. Matt Pocock di [AI Hero](https://www.aihero.dev/tracer-bullets) mengangkat kembali solusi klasiknya untuk era coding agent: **Tracer Bullets**.
 
-Dalam edisi terbaru [AI Hero](https://www.aihero.dev/tracer-bullets), Matt Pocock mengingatkan kita pada satu solusi klasik yang terbukti ampuh menjinakkan kekacauan ini: **Tracer Bullets**.
+## 1. Anatomi "AI Slop": Jebakan Lapisan Horizontal
 
----
+Tanpa batasan lingkup yang jelas, coding agent cenderung mengerjakan fitur secara **horizontal**:
 
-## 1. Anatomi "AI Slop": Mengapa Agen AI Terjebak Lapisan Horizontal?
-
-Ketika manusia menginstruksikan AI tanpa pagar pembatas yang ketat, model secara alami menyusun kode secara **horizontal**:
-
-```
-Pendekatan Horizontal (AI Alami - Rawan Slop):
+```text
+Pendekatan Horizontal (Rawan Code Slop):
 ┌────────────────────────────────────────────────────────┐
 │ Lapisan 1: 10 Endpoint API & Router                    │
 ├────────────────────────────────────────────────────────┤
-│ Lapisan 2: Skema Validasi Zod & DTO                    │
+│ Lapisan 2: Skema Validasi & DTO                        │
 ├────────────────────────────────────────────────────────┤
 │ Lapisan 3: Middleware Auth & Rate Limiting             │
 ├────────────────────────────────────────────────────────┤
-│ Lapisan 4: Driver Database & ORM (Titik Kegagalan!)   │
+│ Lapisan 4: Driver Database / Storage (Titik Gagal!)    │
 └────────────────────────────────────────────────────────┘
-Semua lapisan dibangun bersamaan sebelum ada satu pun yang teruji jalan.
+Semua lapisan ditulis bersamaan sebelum satu jalur pun terbukti jalan.
 ```
 
-Beban terberat dari pola horizontal ini jatuh ke pundak manusia: _review burden_. Developer harus menyisir tumpukan kode yang rumit hanya untuk menemukan bahwa fondasi awalnya cacat.
-
----
+Akibatnya, beban review berpindah ke manusia: developer harus menyisir ratusan baris diff hanya untuk menemukan bahwa asumsi di lapisan terbawah tidak cocok.
 
 ## 2. Solusi Pragmatis: Irisan Vertikal Tipis (_Vertical Slices_)
 
-Konsep _tracer bullet_ (peluru penjejak) diambil dari dunia militer: peluru berkomposisi piroteknik yang menyala dalam gelap di antara rentetan amunisi biasa untuk menunjukkan lintasan tembakan secara langsung ke sasaran.
+Dalam pengembangan perangkat lunak, **tracer bullet** adalah satu irisan fungsionalitas paling tipis yang menembus **seluruh lapisan sistem dari ujung ke ujung (_end-to-end_)**:
 
-Dalam rekayasa perangkat lunak, **tracer bullet** adalah irisan fungsionalitas yang sangat kecil namun menembus **seluruh lapisan sistem dari ujung ke ujung (_end-to-end_)**:
-
-```
+```text
 Pendekatan Tracer Bullet (Vertikal Tipis):
-        UI / Trigger
-             │
-             ▼
-        Endpoint API
-             │
-             ▼
-        Logika Bisnis
-             │
-             ▼
-      Database / Driver
-             │
-             ▼
-    [Validasi Seketika!] ──► Jalur terbukti hidup, baru kembangkan fitur lain.
+   HTTP Request / UI Trigger
+              │
+              ▼
+        Endpoint API (1 rute)
+              │
+              ▼
+        Validasi Bisnis
+              │
+              ▼
+      Penyimpanan Data
+              │
+              ▼
+  [Tes Otomatis E2E Lulus!] ──► Jalur terbukti hidup, baru perluas fitur.
 ```
 
-Siklus kerjanya sangat terukur:
+Siklus kerjanya empat langkah:
 
-1. Bangun satu skenario fitur mini yang menembus backend hingga UI.
-2. Uji langsung dengan pengujian otomatis (_automated feedback loop_).
-3. Evaluasi hasil dan perbaiki kekeliruan arsitektur sedini mungkin.
-4. Buka jendela konteks baru (_fresh context window_), lalu lanjutkan ke irisan berikutnya.
+1. Bangun **satu** jalur mini yang menyentuh input, validasi, dan penyimpanan nyata.
+2. Jalankan tes end-to-end otomatis segera setelah jalur pertama selesai.
+3. Perbaiki ketidaksesuaian kontrak data atau environment sedini mungkin.
+4. Setelah hijau, baru perluas ke endpoint lain, auth, pagination, atau tampilan UI tambahan.
 
----
+## 3. Contoh Reproduksi: Irisan Vertikal `POST /orders` + Tes E2E (Node.js)
 
-## 3. Studi Kasus Nyata: Mengimplementasikan Fitur Sistem Berkas
+Sebagai pembanding konkret dari studi kasus editor video Windows/WSL milik Matt Pocock, berikut contoh irisan vertikal netral yang kami susun dan uji langsung di Node.js tanpa dependensi eksternal. Tujuannya membuktikan satu jalur penuh (**HTTP → validasi → tulis berkas JSON → respons HTTP**) sebelum menulis fitur auth, daftar pesanan, atau antarmuka web:
 
-Matt Pocock mendemonstrasikan teknik ini saat menangani isu riil (Issue #161) pada editor videonya, yaitu menambahkan fitur _"Reveal in File System"_:
+```javascript
+// tracer-order-e2e.mjs — jalankan dengan: node tracer-order-e2e.mjs
+import http from 'node:http';
+import assert from 'node:assert/strict';
+import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
-Alih-alih langsung menyuruh AI menambahkan menu konteks di empat lokasi UI sekaligus, ia memecahnya ke dalam instruksi terstruktur:
+const dir = mkdtempSync(join(tmpdir(), 'tracer-'));
+const dbPath = join(dir, 'orders.json');
+writeFileSync(dbPath, '[]');
 
-1. **Tracer bullet:** Bangun _endpoint_ backend yang mengeksekusi perintah PowerShell untuk membuka Windows Explorer dari WSL, lalu sambungkan ke satu tombol uji di UI.
-2. Tambahkan aksi ke menu konteks video mandiri.
-3. Tambahkan aksi ke dropdown editor video.
-4. Tambahkan aksi ke menu konteks video pada bilah samping (_sidebar_).
+// Irisan vertikal minimal: 1 endpoint, validasi inti, dan persistensi nyata
+const server = http.createServer((req, res) => {
+  if (req.method === 'POST' && req.url === '/orders') {
+    let body = '';
+    req.on('data', (chunk) => (body += chunk));
+    req.on('end', () => {
+      const { item, qty } = JSON.parse(body || '{}');
+      if (!item || typeof qty !== 'number' || qty <= 0) {
+        res.writeHead(400, { 'content-type': 'application/json' });
+        return res.end(JSON.stringify({ error: 'item dan qty > 0 wajib diisi' }));
+      }
+      const rows = JSON.parse(readFileSync(dbPath, 'utf8'));
+      const order = { id: rows.length + 1, item, qty };
+      rows.push(order);
+      writeFileSync(dbPath, JSON.stringify(rows));
+      res.writeHead(201, { 'content-type': 'application/json' });
+      res.end(JSON.stringify(order));
+    });
+    return;
+  }
+  res.writeHead(404).end();
+});
 
-Dengan menguji langkah pertama terlebih dahulu, Pocock memastikan jembatan antara WSL dan sistem operasi host Windows berjalan mulus sebelum menduplikasi antarmuka di berbagai tempat.
+await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+const { port } = server.address();
+const base = `http://127.0.0.1:${port}`;
 
----
+// Uji 1: jalur sukses menembus HTTP → validasi → file JSON
+const r1 = await fetch(`${base}/orders`, {
+  method: 'POST',
+  headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({ item: 'Kopi Susu', qty: 2 }),
+});
+assert.equal(r1.status, 201);
+assert.deepEqual(await r1.json(), { id: 1, item: 'Kopi Susu', qty: 2 });
+assert.equal(JSON.parse(readFileSync(dbPath, 'utf8')).length, 1);
 
-Kalau Anda memakai lebih dari satu model sekaligus, pemilihan model per tugas kini ikut diotomatiskan, seperti pada GitHub Copilot HydraFusion.
+// Uji 2: jalur gagal (qty <= 0) ditolak sebelum menyentuh storage
+const r2 = await fetch(`${base}/orders`, {
+  method: 'POST',
+  headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({ item: 'Kopi Susu', qty: 0 }),
+});
+assert.equal(r2.status, 400);
 
-## 4. Prompt Siap Pakai untuk Menahan Laju Agen AI
+server.close();
+rmSync(dir, { recursive: true, force: true });
+console.log('PASS: 2/2 tracer-bullet E2E assertions (201 persisted + 400 invalid qty)');
+```
 
-Untuk memaksa agen AI berpikir dalam skala kecil dan bertahap, sisipkan instruksi berikut ke dalam _system prompt_ atau berkas skill agen Anda:
+Hasil aktual saat dijalankan di lingkungan uji Node.js:
+
+```text
+PASS: 2/2 tracer-bullet E2E assertions (201 persisted + 400 invalid qty)
+```
+
+Dalam kurang dari 60 baris, seluruh jalur krusial sudah terbukti berjalan dan punya tes regresi. Ketika Anda nanti mengganti berkas JSON dengan PostgreSQL atau menambahkan middleware autentikasi, dua tes E2E yang sama langsung memberi tahu jika ada kontrak yang pecah.
+
+## 4. Studi Kasus Matt Pocock: Fitur Sistem Berkas
+
+Pola yang sama dipakai Matt Pocock saat menambahkan fitur _"Reveal in File System"_ (Issue #161) pada editor videonya. Alih-alih langsung menyuruh agen memasang menu konteks di empat tempat UI sekaligus, ia memecahnya:
+
+1. **Tracer bullet:** Buat satu endpoint backend yang memanggil Windows Explorer dari WSL, lalu sambungkan ke **satu** tombol uji di UI dan verifikasi langsung.
+2. Baru setelah jembatan WSL → Windows terbukti jalan, tambahkan tombolnya ke menu konteks video, dropdown editor, dan sidebar.
+
+## 5. Prompt Siap Pakai untuk Menahan Laju Agen AI
+
+Sisipkan aturan ini di berkas instruksi proyek (`AGENTS.md`, `CLAUDE.md`, atau system prompt agen Anda):
 
 > **Tracer Bullets Rule:**  
-> _"When building features, do not build horizontal layers in isolation. Build a tiny, end-to-end slice of the feature first that touches all layers (from UI/API down to data storage). Test and seek feedback immediately before expanding out. Validate assumptions early so we never outrun our headlights."_
+> _"When building features, do not build horizontal layers in isolation. Build a tiny, end-to-end slice of the feature first that touches all layers (from UI/API down to data storage). Write and run an automated end-to-end test for that single slice before expanding to other endpoints, edge cases, or UI surfaces."_
 
----
-
-Kalau istilah arsitektur di atas terasa asing, [64 konsep AI untuk software engineer](/posts/64-konsep-ai-software-engineer-bagian-1/) memberi peta dasarnya.
-
-## Sumber dan Rujukan Terkait
-
-- [AI Hero — Tracer Bullets: Keeping AI Slop Under Control](https://www.aihero.dev/tracer-bullets)
-- [Andrew Hunt & David Thomas — The Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/)
-- [Matt Pocock Official AI Engineering Resources](https://www.aihero.dev)
+Jika Anda ingin memahami fondasi arsitektur LLM, RAG, dan agen AI secara lebih luas, lanjutkan ke [4 Fondasi Arsitektur AI untuk Software Engineer (Bagian 1)](/posts/64-konsep-ai-software-engineer-bagian-1/).
