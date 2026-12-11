@@ -1,253 +1,170 @@
 ---
 title: 'Decision Models untuk Agen AI: Panduan Model Luaran Bertipe yang Cepat dan Murah'
-summary: 'Decision Models mengubah cara agen AI membuat keputusan: dari generasi teks lambat ke output terstruktur instan. Panduan ini bedah arsitektur, manfaat biaya, dan cara mulai pakai Decisions API, Cloudflare Clef, atau model open-source.'
-metaDescription: 'Panduan Decision Models untuk agen AI: model yang menjawab ya/tidak, pilihan, atau skor hingga 10x lebih cepat. Cara kerja dan cara memakainya.'
+summary: 'Memahami konsep Decision Models untuk routing, klasifikasi, dan validasi agen AI — beda dari LLM generatif, peta vendor, catatan verifikasi API, dan pola fallback lokal.'
+metaDescription: 'Panduan Decision Models untuk agen AI: beda luaran bertipe vs LLM generatif, peta produk, catatan verifikasi akses API, dan pola fallback.'
 publishedAt: 2026-10-11
-updatedAt: 2026-11-24
+updatedAt: 2026-12-11
 tags: ['ai', 'decision-models', 'ai-agents', 'model-optimization', 'llm-cost-reduction']
 category: 'AI'
-readingTime: 12
+readingTime: 10
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/decision-models-ai-agent-panduan-16x9.png'
 coverImageAlt: 'Ban berjalan di pusat distribusi memecah kotak kardus ke tiga jalur berbeda'
 format: 'panduan-pembaca'
 source:
+  - name: 'OpenAI API Docs — Decisions Guide'
+    url: 'https://platform.openai.com/api/docs/guides/decisions'
+    primary: true
   - name: 'Latent Space / AINews — TypeSafe/Jev at >$100M ARR, $7.5B valuation'
     url: 'https://www.latent.space/p/ainews-typesafejev-at-100m-arr-75b'
     primary: true
 faq:
   - question: 'Apa itu Decision Model dan bedanya dengan LLM biasa?'
-    answer: 'Decision Model mengembalikan output terstruktur (probabilitas, pilihan kategorikal, skor) dalam satu forward pass, tanpa generasi token sekuensial. LLM biasa menghasilkan teks autoregresif yang lambat dan mahal untuk tugas keputusan biner.'
+    answer: 'Decision Model dirancang untuk mengembalikan output terstruktur (probabilitas, pilihan kategorikal, atau skor) dalam satu forward pass tanpa generasi teks panjang token demi token.'
   - question: 'Seberapa besar penghematan biaya pakai Decision Model?'
-    answer: 'Angka 64% yang sering dikutip tidak berasal dari Decision Model: LangChain melaporkan median biaya per tugas di Open SWE turun 64% karena tiap tugas dirutekan ke model termurah yang masih memadai, alih-alih selalu memakai model frontier. Decision Model cocok untuk langkah routing seperti itu, tapi penghematannya sendiri belum diukur terpisah.'
+    answer: 'Angka 64% yang sering dikutip berasal dari laporan LangChain pada Open SWE karena routing tugas ke model lebih murah, bukan benchmark khusus Decision Model. Penghematan riil bergantung pada rasio langkah routing vs langkah generatif di workflow Anda.'
   - question: 'Kapan sebaiknya pakai Decision Model vs LLM generatif?'
-    answer: 'Pakai Decision Model untuk tugas klasifikasi, routing, evaluasi pass/fail, dan pemilihan tool. Pakai LLM generatif untuk menulis kode, konten kreatif, reasoning kompleks, dan tugas butuh konteks panjang.'
-  - question: 'Apakah Decision Model bisa dijalankan on-premise?'
-    answer: 'Ya. Cloudflare merilis clef-omni dengan bobot terbuka di Hugging Face. Komunitas open-source juga punya panduan melatih model kecil seperti Qwen3.5-4B via Unsloth menjadi model keputusan, cukup dengan GPU 8GB VRAM, sehingga bisa dijalankan sendiri di lingkungan air-gapped.'
-  - question: 'Apakah Decision Model cocok untuk pemula yang baru belajar AI agent?'
-    answer: 'Cocok banget untuk dipelajari awal karena konsepnya sederhana (input → structured output) tapi dampaknya besar. Mulai dari OpenAI Decisions API yang paling mudah aksesnya.'
+    answer: 'Gunakan Decision Model untuk klasifikasi, routing tool, cek pass/fail, dan penilaian rubrik bervolume tinggi. Gunakan LLM generatif untuk menulis kode, ringkasan, dan penalaran multi-langkah.'
+  - question: 'Apakah contoh OpenAI Decisions API di artikel ini sudah diuji langsung?'
+    answer: 'Belum. Artikel ini merujuk dokumentasi dan rangkuman publik per Oktober 2026; pembaca perlu mengecek ketersediaan akses akun, versi SDK terbaru, dan nama model resmi di dokumentasi OpenAI sebelum deploy ke produksi.'
 ---
 
-> **TL;DR** Decision Models adalah kategori model AI baru yang mengembalikan output terstruktur (probabilitas, pilihan, skor) dalam satu forward pass — bukan teks berantai. OpenAI mengklaim Decisions API hingga 10x lebih cepat dibanding API obrolan biasa, tanpa biaya token output. Artikel ini bedah konsep, player besar (TypeSafe Jev, OpenAI Decisions API, Cloudflare Clef), dan cara mulai menggunakannya.
+> **Catatan verifikasi redaksi:** Panduan ini disusun dari dokumentasi publik OpenAI Decisions API dan laporan industri per Oktober 2026. TeknoPulse **belum menjalankan panggilan langsung (`live API call`)** ke endpoint `decisions` maupun melakukan benchmark latensi sendiri; sebelum memakai kode di produksi, pastikan akses akun, versi SDK, nama endpoint, dan daftar model terbaru di [dokumentasi resmi OpenAI Decisions](https://platform.openai.com/api/docs/guides/decisions).
 
 ## Daftar Isi
 
-- [Mengapa Decision Models Jadi Game-Changer](#mengapa-decision-models-jadi-game-changer)
+- [Mengapa Decision Models Muncul di Arsitektur Agen](#mengapa-decision-models-muncul-di-arsitektur-agen)
 - [Konsep Inti: Output Bertipe vs Generasi Teks](#konsep-inti-output-bertipe-vs-generasi-teks)
-- [Arsitektur Agen AI: Di Mana Decision Model Masuk](#arsitektur-agen-ai-di-mana-decision-model-masuk)
-- [Peta Persaingan: TypeSafe Jev, OpenAI, Cloudflare, Microsoft](#peta-persaingan-typesafe-jev-openai-cloudflare-microsoft)
-- [Langkah Mulai: Coba OpenAI Decisions API Hari Ini](#langkah-mulai-coba-openai-decisions-api-hari-ini)
-- [Tips Lanjutan & Troubleshooting](#tips-lanjutan--troubleshooting)
-- [Checklist Ringkas](#checklist-ringkas)
+- [Di Mana Decision Model Masuk dalam Workflow Agen](#di-mana-decision-model-masuk-dalam-workflow-agen)
+- [Peta Produk dan Klaim Vendor (Per Oktober 2026)](#peta-produk-dan-klaim-vendor-per-oktober-2026)
+- [Pola Integrasi dan Fallback yang Aman di Produksi](#pola-integrasi-dan-fallback-yang-aman-di-produksi)
+- [Kapan Migrasi Layak vs Cukup Pakai Structured Outputs Biasa](#kapan-migrasi-layak-vs-cukup-pakai-structured-outputs-biasa)
+- [Checklist Evaluasi Mandiri](#checklist-evaluasi-mandiri)
 
----
+## Mengapa Decision Models Muncul di Arsitektur Agen
 
-## Mengapa Decision Models Jadi Game-Changer
+Sebagian besar langkah di dalam agen AI sebenarnya bukan tugas menulis paragraf panjang, melainkan **percabangan keputusan berulang**: memilih tool mana yang dipanggil, mengecek apakah keluaran terminal gagal, atau menyaring input yang melanggar kebijakan.
 
-Selama tiga tahun terakhir, perlombaan LLM berfokus pada siapa yang menghasilkan teks paling fasih, paling panjang, paling "manusia". Tapi di lapisan bawah — di mana agen AI benar-benar kerja — kebutuhannya beda banget.
-
-Aku sendiri pernah bangun workflow agen yang memanggil GPT-4 berulang kali cuma buat nanya "apakah output ini valid?" atau "tool mana yang harus dipilih?". Tagihan API membengkak, latency ngejar detik per langkah. Nah, Decision Models lahir exactly buat masalah ini.
-
-Pemicunya: Oktober 2026, **TypeSafe** meluncurkan model **Jev** dan tembus **$100M ARR dalam 3 pekan** (valuasi $7.5B). Hari yang sama, OpenAI drop **Decisions API**, Microsoft launch **Microsoft-Decision-1**, Cloudflare release **clef-omni**, Perplexity show **pplx-decider**. Semua raksasa teknologi gerak serentak — itu bukan kebetulan, itu sinyal pasar.
-
-> **Catatan TeknoPulse:** Kalau kamu bangun AI agent hari ini dan belum evaluasi Decision Models, kamu bayar biaya 2-10x lebih mahal untuk tugas yang sama. Waktu untuk migrasi sudah tiba.
-
----
+Ketika langkah-langkah percabangan itu dijalankan dengan LLM generatif penuh, sistem membayar dua hal yang tidak dibutuhkan: latensi generasi token berurutan dan biaya token output. Pada Oktober 2026, kategori **Decision Models** mencuat setelah beberapa penyedia — termasuk TypeSafe (Jev), OpenAI (Decisions API), Cloudflare (`clef-omni`), Microsoft (`Microsoft-Decision-1`), dan Perplexity (`pplx-decider`) — merilis model khusus untuk luaran bertipe dalam satu _forward pass_.
 
 ## Konsep Inti: Output Bertipe vs Generasi Teks
 
-### LLM Konvensional (Autoregressive Text Generation)
+### LLM Generatif Konvensional
 
-- Proses: prediksi token berikutnya → token berikutnya → ... sampai selesai
-- Output: string teks bebas (`"Ya, email ini spam karena..."`)
-- Latency: beberapa detik per response
-- Biaya: input + output token pricing
+- **Mekanisme:** Memprediksi token satu per satu secara autoregresif hingga respons selesai.
+- **Keluaran:** Teks bebas (atau JSON yang tetap dihasilkan token demi token).
+- **Biaya:** Dihitung dari token input ditambah token output.
 
-### Decision Model (Structured Output in One Forward Pass)
+### Decision Model (Single Forward Pass)
 
-- Proses: single forward pass → output terstruktur langsung
-- Output tipe data:
-  - **Probabilitas** — confidence score 0.0-1.0 (misal: `0.97` untuk "ini spam")
-  - **Categorical Pick** — pilih satu dari opsi (misal: `"tool_a" | "tool_b" | "tool_c"`)
-  - **Skor Terkalibrasi** — nilai berdasarkan rubrik (misal: `8.5/10` untuk quality check)
-- Latency: hingga **10x lebih cepat** (tidak ada loop generasi token)
-- Biaya: **hanya input token** (OpenAI Decisions API: $0.10/1M input, **$0 output**)
+- **Mekanisme:** Mengevaluasi input dalam satu _forward pass_ untuk langsung memproduksi keputusan terstruktur tanpa menyusun kalimat penjelasan.
+- **Tipe keluaran umum:**
+  - **Predikat / Probabilitas:** nilai kepercayaan 0,0–1,0 (misalnya `is_spam: 0.97`).
+  - **Pilihan Kategorikal (_Choice_):** memilih satu opsi dari daftar terbatas (misalnya nama tool).
+  - **Skor Rubrik:** angka penilaian terkalibrasi pada rentang tertentu.
+- **Klaim efisiensi:** OpenAI memposisikan Decisions API hingga 10x lebih cepat dibanding panggilan chat biasa dengan skema biaya berbasis token input saja (cek halaman harga resmi untuk tarif terbaru sesuai tier akun).
 
-Perbandingan alurnya untuk cek spam:
+## Di Mana Decision Model Masuk dalam Workflow Agen
 
-- **LLM konvensional:** email masuk → model menulis jawaban token demi token ("Ya, ini spam karena…") → kode kamu masih harus mem-parsing teks itu.
-- **Decision Model:** email masuk → model menjawab dalam satu langkah (misalnya `is_spam` dengan probabilitas 0,97) → hasilnya langsung dipakai kode.
+| Langkah Agen                         | Jenis Tugas         | Cocok untuk Decision Model?       |
+| ------------------------------------ | ------------------- | --------------------------------- |
+| Cek apakah output tes/terminal gagal | Klasifikasi biner   | Ya — probabilitas pass/fail       |
+| Pilih 1 tool dari 5 kandidat         | Routing kategorikal | Ya — pilih satu opsi              |
+| Screening awal kepatuhan kebijakan   | Penilaian rubrik    | Ya — skor + ambang batas          |
+| Menulis implementasi fitur baru      | Generasi kode       | Tidak — tetap butuh LLM generatif |
+| Merangkum dokumen panjang            | Sintesis teks       | Tidak — tetap butuh LLM generatif |
+| Penalaran multi-langkah yang rumit   | Chain-of-thought    | Tidak — tetap butuh LLM generatif |
 
----
+Sebagai referensi dampak arsitektur routing, LangChain melaporkan median biaya per tugas di _Open SWE_ turun **64%** ketika tugas dirutekan ke model yang lebih hemat bila masih memadai, alih-alih selalu memakai model frontier. Angka tersebut mengukur **efek model routing secara keseluruhan**, bukan benchmark tunggal satu Decision Model — tetapi menunjukkan mengapa memisahkan langkah routing dari langkah penalaran berdampak besar pada biaya.
 
-## Arsitektur Agen AI: Di Mana Decision Model Masuk
+## Peta Produk dan Klaim Vendor (Per Oktober 2026)
 
-Kalau kita pecah workflow agen AI typical, mayoritas langkah bukan "nulis esai" tapi **keputusan percabangan**:
+| Penyedia       | Produk / Model         | Klaim Utama dalam Pengumuman Publik (Oktober 2026)                    |
+| -------------- | ---------------------- | --------------------------------------------------------------------- |
+| **OpenAI**     | Decisions API          | Luaran predikat/pilihan/skor tanpa biaya token output; cek akses docs |
+| **TypeSafe**   | Jev                    | Diposisikan sebagai pionir kategori; dilaporkan >$100M ARR di AINews  |
+| **Cloudflare** | `clef-omni`            | Mendukung multimodal dengan bobot terbuka di Hugging Face             |
+| **Microsoft**  | `Microsoft-Decision-1` | Diposisikan untuk LLM judge dan penyaringan hipotesis ilmiah          |
+| **Perplexity** | `pplx-decider` (27B)   | Klaim 94,5% pada Decision Bench (1.071 kasus)                         |
 
-| Langkah Agen                            | Jenis Tugas           | Cocok untuk Decision Model?        |
-| --------------------------------------- | --------------------- | ---------------------------------- |
-| Cek apakah terminal output sukses/gagal | Binary classification | ✅ **Ya** — probabilitas pass/fail |
-| Pilih tool dari 5 opsi                  | Categorical routing   | ✅ **Ya** — pick one               |
-| Evaluasi kode lolos standar keamanan    | Scoring rubrik        | ✅ **Ya** — skor 0-10              |
-| Tulis implementasi fitur baru           | Generative coding     | ❌ Butuh LLM generatif             |
-| Ringkas laporan panjang                 | Summarization         | ❌ Butuh LLM generatif             |
-| Reasoning multi-step kompleks           | Chain-of-thought      | ❌ Butuh LLM generatif             |
+## Pola Integrasi dan Fallback yang Aman di Produksi
 
-**Data nyata:** LangChain melaporkan median biaya per tugas di _Open SWE_ turun **64%** dengan merutekan tiap tugas ke model termurah yang masih memadai, alih-alih selalu memakai model frontier. Decision Model cocok untuk langkah routing seperti itu.
+Sebelum menulis integrasi ke vendor tertentu, pastikan Anda selalu membungkus pemanggilan Decision Model di balik **antarmuka adaptor** dan **fallback ke LLM generatif**. Tujuannya agar perubahan nama endpoint, batas akses beta, atau _low-confidence score_ tidak menghentikan alur agen Anda.
 
-Artinya: biarkan LLM generatif (Claude, GPT-4, dll) handle tugas kreatif & reasoning. Serahkan semua _classification, routing, scoring, validation_ ke Decision Model. Arsitektur hybrid inilah yang jadi best practice 2026.
+### Contoh Konseptual Pemanggilan Decisions API
 
----
-
-## Peta Persaingan: TypeSafe Jev, OpenAI, Cloudflare, Microsoft
-
-| Provider       | Model/Produk               | Yang diklaim (per Oktober 2026)                                         |
-| -------------- | -------------------------- | ----------------------------------------------------------------------- |
-| **TypeSafe**   | Jev                        | Pionir kategori; >$100M ARR 3 pekan setelah rilis, valuasi $7,5 miliar  |
-| **OpenAI**     | Decisions API (GPT-6 Luna) | Tanpa biaya token output, $0,10 per 1 juta token input, 10x lebih cepat |
-| **Cloudflare** | clef-omni                  | Multimodal (audio/video/gambar/teks), bobot terbuka di Hugging Face     |
-| **Microsoft**  | Microsoft-Decision-1       | Diposisikan untuk LLM judge dan screening hipotesis ilmiah              |
-| **Perplexity** | pplx-decider (27B)         | 94,5% di Decision Bench (1.071 kasus uji), $0,017 per 1.000 keputusan   |
-
-### Rekomendasi TeknoPulse untuk Pemula
-
-1. **Mulai dengan OpenAI Decisions API** — API publik tanpa biaya token output, jadi eksperimen murah
-2. **Evaluasi Cloudflare clef-omni** kalau butuh multimodal atau self-host (bobot terbuka di Hugging Face)
-3. **Pantau TypeSafe Jev** — pionir kategori ini, layak diikuti perkembangannya
-
----
-
-## Langkah Mulai: Coba OpenAI Decisions API Hari Ini
-
-### Prasyarat
-
-- Akun OpenAI dengan API key (gratis $5 credit untuk baru daftar)
-- Node.js 18+ atau Python 3.10+
-- 15 menit waktu
-
-### Langkah 1: Install SDK
-
-```bash
-npm install openai
-# atau
-pip install openai
-```
-
-### Langkah 2: Contoh Classification Spam Email
+Cuplikan di bawah mengilustrasikan pola _predicate_ dan _choice_ berdasarkan dokumentasi konseptual OpenAI Decisions API. **Verifikasi nama method SDK, ID model, dan skema respons terbaru di dokumentasi resmi OpenAI sebelum menjalankannya:**
 
 ```typescript
-// decision-spam-check.ts
+// Ilustrasi skema pemanggilan (verifikasi versi SDK & model ID terbaru di docs OpenAI)
 import OpenAI from 'openai';
 
 const client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
-async function checkSpam(emailContent: string) {
+export async function pickToolWithDecisionModel(task: string, availableTools: string[]) {
   const decision = await client.decisions.create({
-    model: 'gpt-6-luna',
-    input: emailContent,
-    questions: [
-      {
-        type: 'predicate',
-        name: 'is_spam',
-        instructions: 'Apakah email ini spam, penipuan, atau promosi yang tidak diminta?',
-      },
-    ],
-  });
-
-  const answer = decision.answers[0];
-  if (answer.type !== 'predicate') throw new Error(`Tidak ada jawaban untuk ${answer.name}`);
-  return { isSpam: answer.probability >= 0.5, probability: answer.probability };
-}
-
-// Test
-const result = await checkSpam('Congratulations! You won $1,000,000. Click here to claim!');
-console.log(result);
-// contoh: { isSpam: true, probability: 0.98 }
-```
-
-### Langkah 3: Contoh Routing Tool Selection
-
-```typescript
-// decision-tool-router.ts
-async function pickTool(task: string, availableTools: string[]) {
-  const decision = await client.decisions.create({
-    model: 'gpt-6-luna',
+    model: process.env.OPENAI_DECISION_MODEL ?? 'gpt-6-luna',
     input: task,
     questions: [
       {
         type: 'choice',
         name: 'tool',
-        instructions: 'Tool mana yang paling tepat untuk mengerjakan tugas ini?',
-        choices: availableTools.map((tool) => ({ value: tool, description: `Pakai tool ${tool}` })),
+        instructions: 'Pilih satu tool paling tepat untuk mengerjakan tugas ini.',
+        choices: availableTools.map((tool) => ({
+          value: tool,
+          description: `Gunakan tool ${tool}`,
+        })),
       },
     ],
   });
 
   const answer = decision.answers[0];
-  if (answer.type !== 'choice') throw new Error(`Tidak ada jawaban untuk ${answer.name}`);
+  if (answer?.type !== 'choice') {
+    throw new Error('Respons Decision Model tidak memuat pilihan valid');
+  }
   return { selectedTool: answer.choice, confidence: answer.confidence };
 }
 ```
 
-### Langkah 4: Integrasi ke Workflow Agen Kamu
+### Pola Hybrid dengan Ambang Batas & Fallback
 
-Ganti pemanggilan LLM generatif untuk tugas klasifikasi/routing dengan Decisions API. Contoh pola hybrid:
+Pola inilah yang dapat Anda terapkan hari ini baik memakai Decision API resmi, model lokal, maupun classifier sementara:
 
 ```typescript
-// Hybrid agent workflow
-async function agentStep(state: AgentState) {
-  // 1. Decision Model untuk routing (cepat, murah)
-  let route;
+// Pola kontrol yang aman: Decision Model untuk jalur cepat, LLM untuk kasus ambigu
+async function routeAgentStep(task: string, threshold = 0.75) {
   try {
-    route = await pickTool(state.currentTask, ['search', 'code', 'analyze', 'write']);
-  } catch {
-    // Refusal atau error API: jangan berhenti, lanjut ke LLM generatif
-    return await llmReasoning(state);
+    const route = await pickToolWithDecisionModel(task, ['search', 'code', 'analyze', 'write']);
+    if (route.confidence >= threshold) {
+      return { mode: 'decision-fast-path', tool: route.selectedTool, confidence: route.confidence };
+    }
+    return {
+      mode: 'fallback-low-confidence',
+      reason: `confidence ${route.confidence} < ${threshold}`,
+    };
+  } catch (err) {
+    // Jika endpoint belum aktif di tier akun atau terjadi timeout, jangan hentikan agen
+    return { mode: 'fallback-api-error', reason: err instanceof Error ? err.message : 'unknown' };
   }
-
-  if (route.confidence < 0.7) {
-    // Fallback ke LLM generatif untuk reasoning kompleks
-    return await llmReasoning(state);
-  }
-
-  // 2. Eksekusi tool yang dipilih
-  const result = await executeTool(route.selectedTool, state);
-
-  // 3. Decision Model untuk validasi output (cepat, murah)
-  const validation = await validateOutput(result, state.expectedSchema);
-
-  if (!validation.pass) {
-    return await retryWithFeedback(state, validation.issues);
-  }
-
-  return result;
 }
 ```
 
----
+## Kapan Migrasi Layak vs Cukup Pakai Structured Outputs Biasa
 
-## Tips Lanjutan & Troubleshooting
+Tidak semua tim perlu langsung menambahkan model keputusan baru. Gunakan matriks berikut sebelum menambah dependensi baru:
 
-- **Tip 1: Batch decision calls** — Kumpulkan beberapa classification sekaligus dalam satu request (banyak Decision API support batch) untuk hemat round-trip latency.
-- **Tip 2: Cache hasil decision** — Untuk input yang sering muncul (misal: cek tipe error yang sama), cache decision hasilnya. Decision Model deterministik untuk input identik.
-- **Tip 3: Kalibrasi confidence threshold** — Jangan pakai default 0.5. Test di data production kamu, cari threshold yang balance precision/recall. Untuk safety-critical, naikkan ke 0.8+.
-- **Tip 4: Fallback strategy** — Selalu siapkan fallback ke LLM generatif kalau confidence < threshold atau Decision API error. Jangan biarkan agent stuck.
-- **Troubleshooting: "Model returns low confidence untuk input valid"** — Cek apakah `instructions` di question terlalu sempit atau `choices` kurang lengkap. Perjelas instruksi atau tambah opsi biar model punya ruang jawab.
-- **Troubleshooting: "Latency tetap tinggi"** — Pastikan pakai model Decisions-specific (`gpt-6-luna`), bukan chat model biasa. Chat model dengan structured output tetap pakai generasi token.
+| Kondisi Sistem Anda                                      | Pilihan Lebih Masuk Akal                                                 |
+| -------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Volume < 10.000 keputusan/bulan dan latensi 1–2 dtk aman | Tetap pakai model kecil dengan JSON/Structured Outputs yang sudah ada    |
+| Volume tinggi (> 100.000 routing/validasi/bulan)         | Uji Decision Model untuk memangkas biaya token output dan p99            |
+| Data sensitif / wajib berjalan on-premise                | Evaluasi model bobot terbuka (misalnya `clef-omni` atau fine-tune kecil) |
+| Aturan keputusan 100% deterministik (regex/SQL/enum)     | Jangan pakai AI sama sekali — tulis kode deterministik                   |
 
----
+## Checklist Evaluasi Mandiri
 
-## Checklist Ringkas
-
-- [ ] Pahami perbedaan fundamental: Decision Model = structured output single pass, LLM = autoregressive text
-- [ ] Identifikasi tugas-tugas di workflow agen kamu yang klasifikasi/routing/scoring (bukan generatif)
-- [ ] Daftar OpenAI account dan coba Decisions API dengan contoh spam check di atas
-- [ ] Benchmark: bandingkan latency & cost Decisions API vs GPT-4o untuk tugas yang sama
-- [ ] Rencanakan migrasi hybrid: LLM generatif untuk reasoning, Decision Model untuk control flow
-- [ ] Setup monitoring: track cost per task, latency p99, confidence distribution
-- [ ] Evaluasi Cloudflare clef-omni kalau butuh multimodal atau self-host
-
----
-
-> **TeknoPulse** — Tips teknologi untuk orang awam. Ikuti [Threads @teknopulse.id](https://threads.net/@teknopulse.id) & [IG @teknopulse.id](https://instagram.com/teknopulse.id) untuk tip harian.
+- [ ] Audit log agen selama 7 hari: berapa persen panggilan API yang sebenarnya hanya klasifikasi, routing, atau cek ya/tidak?
+- [ ] Cek ketersediaan akses akun, versi SDK, nama model, dan tarif terbaru di [dokumentasi OpenAI Decisions](https://platform.openai.com/api/docs/guides/decisions).
+- [ ] Siapkan 50–100 contoh input nyata berlabel (termasuk kasus ambigu) sebagai dataset uji internal.
+- [ ] Bandingkan **akurasi, latensi p95, dan total biaya per 1.000 keputusan** antara setup saat ini dan Decision Model pada dataset uji yang sama.
+- [ ] Kalibrasi ambang batas _confidence_ (misalnya 0,75–0,85) dan pastikan jalur fallback ke LLM generatif teruji saat API error.
