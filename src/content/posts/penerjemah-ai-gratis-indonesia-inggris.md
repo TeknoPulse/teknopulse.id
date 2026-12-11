@@ -8,6 +8,8 @@ tags: ['Penerjemah AI', 'Bahasa Indonesia', 'Google Translate', 'DeepL']
 category: AI
 author: 'TeknoPulse Redaksi'
 draft: true
+coverImage: '../../assets/images/penerjemah-ai-gratis-indonesia-inggris-16x9.png'
+coverImageAlt: 'Ilustrasi percakapan dengan nama Google Translate dan DeepL'
 format: 'panduan-pembaca'
 source:
   - name: 'Google — Cara menerjemahkan teks'
