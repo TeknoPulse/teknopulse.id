@@ -62,7 +62,9 @@ test('listing page landmarks', async (t) => {
         for (const name of ['Misi kami', 'Cara kami menyusun panduan', 'Fokus konten']) {
           assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 1);
         }
-        assert.equal(await main.getByRole('heading', { name: 'Sekilas', exact: true }).count(), 1);
+        for (const name of ['Sekilas', 'Tautan']) {
+          assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 0);
+        }
         assert.equal(
           await main.getByRole('heading', { name: 'Sumber terbuka', exact: true }).count(),
           0
