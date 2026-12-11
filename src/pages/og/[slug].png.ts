@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import OgTemplate from '../../components/og-template';
+import { getCategoryLabel } from '../../utils/categories';
 
 // Prerendered at build time: one PNG per non-draft post. @resvg/resvg-js runs
 // under Node during `astro build`; the emitted PNGs are served statically, so
@@ -36,7 +37,7 @@ export async function GET({ props }: { props: { entry: CollectionEntry<'posts'> 
     const svg = await satori(
       OgTemplate({
         title: post.data.title,
-        category: post.data.category,
+        category: getCategoryLabel(post.data.category),
         author: post.data.author,
         publishedAt: new Date(post.data.publishedAt).toLocaleDateString('id-ID', {
           day: 'numeric',

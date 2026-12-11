@@ -9,6 +9,8 @@ const paths = [
   '/baca-nanti/',
   '/category/',
   '/category/ai/',
+  '/category/studi-kasus/',
+  '/category/studi-kasus/2/',
   '/tags/',
   '/tags/openai/',
   '/authors/',
@@ -62,6 +64,26 @@ test('listing page landmarks', async (t) => {
         for (const name of ['Misi kami', 'Cara kami menyusun panduan', 'Fokus konten']) {
           assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 1);
         }
+        assert.match(
+          await main.locator('a[href="/category/ai/"]').innerText(),
+          /Cara memakai alat AI untuk kerja dan belajar/
+        );
+        assert.match(
+          await main.locator('a[href="/category/studi-kasus/"]').textContent(),
+          /Studi Kasus/
+        );
+        assert.equal(await main.locator('a[href="/category/eksperimen/"]').count(), 0);
+        for (const name of ['Sekilas', 'Tautan']) {
+          assert.equal(await main.getByRole('heading', { name, exact: true }).count(), 0);
+        }
+        assert.equal(
+          await main.getByRole('heading', { name: 'Sumber terbuka', exact: true }).count(),
+          0
+        );
+        assert.doesNotMatch(
+          await main.innerText(),
+          /Kami menggunakan perangkat lunak sumber terbuka/
+        );
         assert.equal(
           await main.getByRole('link', { name: 'Kontak', exact: true }).getAttribute('href'),
           '/contact/'
@@ -71,6 +93,13 @@ test('listing page landmarks', async (t) => {
         assert.doesNotMatch(
           description + (await main.innerText()),
           /agent-native|AI agents?|agen AI/i
+        );
+      }
+      if (path === '/category/studi-kasus/') {
+        assert.match(await main.getByRole('heading', { level: 1 }).innerText(), /^Studi Kasus/);
+        assert.equal(
+          await main.getByRole('link', { name: 'Ke halaman 2', exact: true }).getAttribute('href'),
+          '/category/studi-kasus/2/'
         );
       }
     });

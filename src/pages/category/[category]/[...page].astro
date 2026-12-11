@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { getAllCategories, getCategoryBySlug, getCategoryUrl } from '../../../utils/categories';
+import { getCategoryUrl as categoryUrl } from '../../../utils/urls.mjs';
 import Layout from '../../../layouts/Layout.astro';
 import PostRow from '../../../components/PostRow.astro';
 import Pagination from '../../../components/Pagination.astro';
@@ -28,7 +29,7 @@ export async function getStaticPaths({ paginate }) {
 const { page, categoryCount = 0 } = Astro.props;
 const { category } = Astro.params;
 const categoryMeta = getCategoryBySlug(category);
-const categoryName = categoryMeta?.name ?? category;
+const categoryName = categoryMeta?.label ?? category;
 
 // Judul unik per paginasi (TEKAA-3 P1-8); paginasi & kategori kosong
 // noindex,follow dan dikeluarkan dari sitemap (scripts/sitemap-exclusions.mjs).
@@ -95,7 +96,7 @@ const otherCategories = getAllCategories().filter((item) => item.slug !== catego
       <Pagination
         currentPage={page.currentPage}
         totalPages={page.lastPage}
-        baseUrl={getCategoryUrl(categoryName)}
+        baseUrl={categoryUrl(category)}
       />
 
       <section class="mt-12 border-t border-rule pt-5" aria-labelledby="rubrik-lain">
@@ -107,7 +108,7 @@ const otherCategories = getAllCategories().filter((item) => item.slug !== catego
                 href={getCategoryUrl(item.name)}
                 class="kicker border border-rule px-3 py-2 text-ink-soft transition-colors hover:border-cobalt hover:text-cobalt"
               >
-                {item.name}
+                {item.label}
               </a>
             ))
           }

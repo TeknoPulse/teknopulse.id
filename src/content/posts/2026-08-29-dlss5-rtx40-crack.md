@@ -85,7 +85,7 @@ Sebagai penutup, jika kamu termasuk yang sabar menanti teknologi baru, mungkin s
 
 Tetap pantau terus untuk perkembangan selanjutnya, dan sampai jumpa di berita berikutnya!
 
-Pengembangan DLSS 5 hanyalah satu sisi kegiatan NVIDIA belakangan: di sisi riset ada [AVO, arsitektur yang membuat model AI melompat performanya](/posts/2026-08-24-nvidia-arc-agi-3-avo/), dan di sisi infrastruktur ada [alliansi energi AI NVIDIA–Google](/posts/2026-09-17-nvidia-google-alliansi-energi-ai/). Kabar seputar alat dan teknologi pengembangan lainnya kami kumpulkan di [kategori Developer](/category/developer/).
+Pengembangan DLSS 5 hanyalah satu sisi kegiatan NVIDIA belakangan: di sisi riset ada [AVO, arsitektur yang membuat model AI melompat performanya](/posts/2026-08-24-nvidia-arc-agi-3-avo/), dan di sisi infrastruktur ada [alliansi energi AI NVIDIA–Google](/posts/2026-09-17-nvidia-google-alliansi-energi-ai/). Kabar seputar alat dan teknologi pengembangan lainnya kami kumpulkan di [kategori Pemrograman](/category/pemrograman/).
 
 ## Sumber
 

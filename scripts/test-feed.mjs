@@ -9,6 +9,51 @@ const response = await fetch(new URL('/feed.json', preview));
 assert.ok(response.ok, `GET /feed.json returned ${response.status}`);
 const { items } = await response.json();
 
+test('old category URLs redirect directly to the renamed rubrics', async () => {
+  const renamed = [
+    ['automation', 'otomasi'],
+    ['developer', 'pemrograman'],
+    ['devtools', 'pemrograman'],
+    ['experiments', 'eksperimen'],
+    ['insights', 'studi-kasus'],
+    ['software', 'perangkat-lunak'],
+  ];
+  for (const [oldSlug, newSlug] of renamed) {
+    for (const page of ['', '1', '2']) {
+      for (const slash of ['', '/']) {
+        for (const query of ['', '?ref=archive&sort=asc']) {
+          const path = `/category/${oldSlug}${page ? `/${page}` : ''}${slash}${query}`;
+          const response = await onRequest({
+            request: new Request(`https://pr-preview.teknopulse-id.pages.dev${path}`),
+            next: () => assert.fail(`No category redirect for ${path}`),
+          });
+          assert.equal(response.status, 301, path);
+          const expected = `/category/${newSlug}/${page === '2' ? '2/' : ''}${query}`;
+          assert.equal(response.headers.get('location'), expected, path);
+        }
+      }
+    }
+  }
+
+  const sitemap = await fetch(new URL('/sitemap-0.xml', preview));
+  assert.ok(sitemap.ok);
+  const sitemapXml = await sitemap.text();
+  for (const [slug, indexed] of [
+    ['otomasi', true],
+    ['pemrograman', true],
+    ['eksperimen', false],
+    ['studi-kasus', true],
+    ['perangkat-lunak', true],
+    ['studi-kasus/2', false],
+  ]) {
+    const path = `/category/${slug}/`;
+    const target = await fetch(new URL(path, preview), { redirect: 'manual' });
+    assert.equal(target.status, 200, path);
+    await target.body.cancel();
+    assert.equal(sitemapXml.includes(`${path}</loc>`), indexed, path);
+  }
+});
+
 test('retired fragments and merged guides are not published and redirect to live content', async () => {
   const redirects = await readFile(new URL('../dist/_redirects', import.meta.url), 'utf8');
   const rules = new Set(redirects.split(/\r?\n/));
@@ -126,6 +171,20 @@ test('content_html contains rendered article markup', () => {
       `Expected rendered HTML: ${item.id}`
     );
   }
+});
+
+test('JSON Feed and RSS use Indonesian rubric labels and preserve explicit tags', async () => {
+  const slug = 'n8n-untuk-pemula';
+  const item = items.find(({ id }) => id.endsWith(`/posts/${slug}/`));
+  assert.equal(item?.tags[0], 'Otomasi');
+  assert.ok(item?.tags.includes('Automation'));
+  const response = await fetch(new URL('/rss.xml', preview));
+  assert.ok(response.ok);
+  const entries = [...(await response.text()).matchAll(/<item>([\s\S]*?)<\/item>/g)];
+  const article = entries.find(([, entry]) => entry.includes(`/posts/${slug}/</link>`));
+  assert.ok(article, slug);
+  assert.match(article[1], /<category>Otomasi<\/category>/);
+  assert.match(article[1], /<category>Automation<\/category>/);
 });
 
 test('content_html does not use root-relative href or src URLs', () => {

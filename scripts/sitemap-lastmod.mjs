@@ -14,7 +14,7 @@
 
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { slugifyTag } from './sitemap-exclusions.mjs';
+import { readCategorySlugs, slugifyTag } from './sitemap-exclusions.mjs';
 
 // 'YYYY-MM-DD' dari string ISO frontmatter — dipertahankan apa adanya agar
 // tanggal tidak bergeser akibat konversi UTC (artikel jam 00:xx WIB bisa
@@ -54,20 +54,6 @@ const parseFrontmatter = (raw) => {
           .filter(Boolean)
       : [],
   };
-};
-
-// name -> slug dari src/utils/categories.ts (regex, tanpa mengeksekusi TS).
-const readCategorySlugs = (categoriesFile) => {
-  const map = new Map();
-  let raw;
-  try {
-    raw = readFileSync(categoriesFile, 'utf8');
-  } catch {
-    return map;
-  }
-  const re = /name:\s*'([^']+)',\s*\n\s*slug:\s*'([^']+)'/g;
-  for (const m of raw.matchAll(re)) map.set(m[1], m[2]);
-  return map;
 };
 
 // Peta pathname -> { date, ms }. `ms` untuk memilih tanggal terbaru.

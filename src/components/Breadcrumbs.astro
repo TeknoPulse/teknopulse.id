@@ -2,7 +2,7 @@
 import { site } from '../config';
 // Versi sadar-nama (slugify internal) — postCategory masih berupa nama
 // seperti 'AI', bukan slug 'ai' (TEKAA-377).
-import { getCategoryUrl } from '../utils/categories';
+import { getCategoryBySlug, getCategoryLabel, getCategoryUrl } from '../utils/categories';
 import { getAuthorBySlug } from '../utils/authors';
 
 interface Props {
@@ -21,7 +21,7 @@ let breadcrumbs = [{ name: 'Beranda', url: '/' }];
 if (pathname.startsWith('/posts/') && postCategory && postTitle) {
   // Handle post pages: Beranda / Kategori / Judul Artikel
   breadcrumbs.push({
-    name: postCategory,
+    name: getCategoryLabel(postCategory),
     url: getCategoryUrl(postCategory),
   });
   breadcrumbs.push({
@@ -55,7 +55,13 @@ if (pathname.startsWith('/posts/') && postCategory && postTitle) {
       .split(' ')
       .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
       .join(' ');
-    breadcrumbs.push({ name, url });
+    const label =
+      segments[0] === 'category'
+        ? index === 0
+          ? 'Rubrik'
+          : (getCategoryBySlug(segment)?.label ?? name)
+        : name;
+    breadcrumbs.push({ name: label, url });
   });
 }
 

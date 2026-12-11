@@ -37,12 +37,7 @@ function readPublishedPosts(postsDir) {
     const category = /^category:\s*([^\r\n]+)$/m.exec(frontmatter)?.[1];
     posts.push({
       tags: parseTagsFromFrontmatter(raw),
-      category: category
-        ? category
-            .trim()
-            .replace(/^["']|["']$/g, '')
-            .toLowerCase()
-        : undefined,
+      category: category ? category.trim().replace(/^["']|["']$/g, '') : undefined,
     });
   }
   return posts;
@@ -58,11 +53,22 @@ export function thinTagSlugs(postsDir) {
   );
 }
 
-/** Slug rubrik terdaftar, dibaca dari src/utils/categories.ts. */
+/** Nama internal dan slug rubrik terdaftar di src/utils/categories.ts. */
+export function readCategorySlugs(categoriesFile) {
+  const map = new Map();
+  let raw;
+  try {
+    raw = readFileSync(categoriesFile, 'utf8');
+  } catch {
+    return map;
+  }
+  const re = /name:\s*'([^']+)',\s*\n\s*slug:\s*'([^']+)'/g;
+  for (const [, name, slug] of raw.matchAll(re)) map.set(name, slug);
+  return map;
+}
+
 export function categorySlugs(categoriesFile) {
-  if (!categoriesFile) return new Set();
-  const raw = readFileSync(categoriesFile, 'utf8');
-  return new Set([...raw.matchAll(/^\s*slug:\s*'([^']+)'/gm)].map((m) => m[1]));
+  return new Set(readCategorySlugs(categoriesFile).values());
 }
 
 /** Kategori tanpa artikel terbit → halaman `noindex`. */
@@ -72,14 +78,22 @@ export function emptyCategorySlugs(postsDir, categoriesFile) {
       .map((post) => post.category)
       .filter(Boolean)
   );
-  return new Set([...categorySlugs(categoriesFile)].filter((slug) => !used.has(slug)));
+  return new Set(
+    [...readCategorySlugs(categoriesFile)]
+      .filter(([name]) => !used.has(name))
+      .map(([, slug]) => slug)
+  );
 }
 
 /** Buat predicate `filter` untuk integrasi @astrojs/sitemap. */
 export function createSitemapFilter({ site, postsDir, categoriesFile }) {
   const thin = thinTagSlugs(postsDir);
   const emptyCategories = emptyCategorySlugs(postsDir, categoriesFile);
-  const categorySet = categorySlugs(categoriesFile);
+  const categoryMap = readCategorySlugs(categoriesFile);
+  const categorySet = new Set([
+    ...categoryMap.values(),
+    ...[...categoryMap.keys()].map((name) => name.toLowerCase()),
+  ]);
   return (page) => {
     let pathname;
     try {

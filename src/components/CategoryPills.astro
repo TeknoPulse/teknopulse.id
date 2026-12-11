@@ -1,5 +1,5 @@
 ---
-import { getAllCategories, type Category } from '../utils/categories';
+import { getAllCategories, getCategoryToken, type Category } from '../utils/categories';
 import { getCategoryUrl } from '../utils/urls.mjs';
 
 const categories: Category[] = getAllCategories();
@@ -26,13 +26,13 @@ const currentCategory = Astro.url.pathname.split('/').pop() || '';
         categories.map((category) => (
           <a
             href={getCategoryUrl(category.slug)}
-            class={`category-badge category-${category.slug} ${currentCategory === category.slug ? 'ring-2 ring-offset-2' : ''}`}
+            class={`category-badge category-${getCategoryToken(category.name)} ${currentCategory === category.slug ? 'ring-2 ring-offset-2' : ''}`}
             class:list={[
               currentCategory === category.slug && 'ring-2',
               currentCategory === category.slug && 'ring-primary',
             ]}
           >
-            {category.name}
+            {category.label}
           </a>
         ))
       }

@@ -47,8 +47,12 @@ const isThin = isThinTag(tagCount);
 // memuat kumpulan artikel dan judul yang sama persis. Halaman rubrik adalah
 // versi kanonik: tag-nya tetap hidup untuk pembaca, tapi canonical ke rubrik,
 // noindex, dan keluar dari sitemap supaya tidak bersaing di hasil pencarian.
-const tagDuplicatesCategory = getAllCategories().some((category) => category.slug === tag);
-const canonical = tagDuplicatesCategory ? new URL(getCategoryUrl(tag), site.url).href : undefined;
+const matchingCategory = getAllCategories().find(
+  ({ name, slug }) => slug === tag || name.toLowerCase() === tag
+);
+const canonical = matchingCategory
+  ? new URL(getCategoryUrl(matchingCategory.name), site.url).href
+  : undefined;
 const title = isPaginated ? `${tagName} — Halaman ${page.currentPage}` : tagName;
 // Deskripsi arsip topik menyebut jumlah artikel + konteks situs, bukan cuma
 // mengulang nama tag: sebelumnya hanya ~50 karakter sehingga Google hampir
@@ -56,7 +60,7 @@ const title = isPaginated ? `${tagName} — Halaman ${page.currentPage}` : tagNa
 const description = isPaginated
   ? `Halaman ${page.currentPage} dari arsip topik "${tagName}" di TeknoPulse — berita teknologi, AI, dan gadget untuk pembaca Indonesia.`
   : `${tagCount} artikel bertopik "${tagName}" di TeknoPulse: berita teknologi, AI, gadget, dan panduan praktis untuk pembaca Indonesia.`;
-const robots = isPaginated || isThin || tagDuplicatesCategory ? 'noindex, follow' : 'index, follow';
+const robots = isPaginated || isThin || matchingCategory ? 'noindex, follow' : 'index, follow';
 const startIndex = (page.currentPage - 1) * page.size;
 ---
 

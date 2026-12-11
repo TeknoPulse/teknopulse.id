@@ -1,8 +1,14 @@
 ---
+import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import { getAllCategories, getCategoryUrl } from '../utils/categories';
 
-const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name));
+const publishedCategories = new Set(
+  (await getCollection('posts', ({ data }) => !data.draft)).map(({ data }) => data.category)
+);
+const categories = getAllCategories()
+  .filter(({ name }) => publishedCategories.has(name))
+  .sort((a, b) => a.label.localeCompare(b.label, 'id'));
 ---
 
 <Layout
@@ -74,7 +80,7 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
                   class="group grid gap-1.5 !no-underline sm:grid-cols-[10rem_1fr] sm:gap-6"
                 >
                   <span class="kicker text-cobalt transition-colors group-hover:text-cobalt-dark">
-                    {category.name}
+                    {category.label}
                   </span>
                   <span class="text-sm leading-relaxed text-ink-muted">{category.description}</span>
                 </a>
@@ -82,78 +88,9 @@ const categories = getAllCategories().sort((a, b) => a.name.localeCompare(b.name
             ))
           }
         </ul>
-
-        <h2>Sumber terbuka</h2>
-        <p>
-          Kami menggunakan perangkat lunak sumber terbuka untuk membangun dan menjalankan
-          TeknoPulse.
-        </p>
       </article>
 
       <aside class="lg:col-span-4 lg:border-l lg:border-rule lg:pl-10">
-        <section aria-labelledby="sekilas">
-          <div class="flex items-baseline justify-between border-b-2 border-rule-strong pb-2">
-            <h2 id="sekilas" class="font-serif text-2xl font-semibold">Sekilas</h2>
-            <span class="kicker text-ink-muted">Redaksi</span>
-          </div>
-          <dl class="divide-y divide-rule text-sm">
-            <div class="flex items-baseline justify-between gap-4 py-3">
-              <dt class="kicker text-ink-muted">Format</dt>
-              <dd class="text-right text-ink">Panduan dan tips</dd>
-            </div>
-            <div class="flex items-baseline justify-between gap-4 py-3">
-              <dt class="kicker text-ink-muted">Bahasa</dt>
-              <dd class="text-right text-ink">Indonesia</dd>
-            </div>
-            <div class="flex items-baseline justify-between gap-4 py-3">
-              <dt class="kicker text-ink-muted">Fokus</dt>
-              <dd class="text-right text-ink">AI, perangkat lunak, alat pengembang, dan otomasi</dd>
-            </div>
-          </dl>
-        </section>
-
-        <section class="mt-8" aria-labelledby="tautan-redaksi">
-          <h2 id="tautan-redaksi" class="kicker text-ink-muted">Tautan</h2>
-          <ul class="mt-3 divide-y divide-rule text-sm">
-            <li>
-              <a
-                href="/posts/"
-                class="flex items-baseline justify-between gap-4 py-3 hover:text-cobalt"
-              >
-                <span>Baca arsip</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="/category/"
-                class="flex items-baseline justify-between gap-4 py-3 hover:text-cobalt"
-              >
-                <span>Semua rubrik</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="/rss.xml"
-                class="flex items-baseline justify-between gap-4 py-3 hover:text-cobalt"
-              >
-                <span>RSS</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="/contact/"
-                class="flex items-baseline justify-between gap-4 py-3 hover:text-cobalt"
-              >
-                <span>Kontak redaksi</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </li>
-          </ul>
-        </section>
-
         <div class="mt-8 border-t border-rule pt-5">
           <p class="font-serif text-xl leading-snug">Menemukan kesalahan?</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-muted">

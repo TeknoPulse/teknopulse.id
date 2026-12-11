@@ -3,6 +3,7 @@ import { getCategoryUrl as categoryUrl } from './urls.mjs';
 export interface Category {
   name: string;
   slug: string;
+  label: string;
   color: string;
   bgColor: string;
   hoverColor: string;
@@ -13,41 +14,43 @@ export const categories: Record<string, Category> = {
   AI: {
     name: 'AI',
     slug: 'ai',
+    label: 'AI',
     color: 'hsl(270, 80%, 60%)', // Purple
     bgColor: 'hsl(270, 80%, 60% / 0.1)',
     hoverColor: 'hsl(270, 80%, 60% / 0.2)',
-    description: 'Machine learning, model AI, riset, dan tools AI',
+    description: 'Cara memakai alat AI untuk kerja dan belajar.',
   },
   Developer: {
     name: 'Developer',
-    slug: 'developer',
+    slug: 'pemrograman',
+    label: 'Pemrograman',
     color: 'hsl(140, 70%, 45%)', // Green
     bgColor: 'hsl(140, 70%, 45% / 0.1)',
     hoverColor: 'hsl(140, 70%, 45% / 0.2)',
-    description:
-      'Bahasa pemrograman, API, library, IDE, dan development tools untuk membangun software',
+    description: 'Panduan menulis kode dan memakai asisten AI dalam proyek perangkat lunak.',
   },
   Software: {
     name: 'Software',
-    slug: 'software',
+    slug: 'perangkat-lunak',
+    label: 'Perangkat Lunak',
     color: 'hsl(200, 80%, 55%)', // Light blue
     bgColor: 'hsl(200, 80%, 55% / 0.1)',
     hoverColor: 'hsl(200, 80%, 55% / 0.2)',
-    description:
-      'Aplikasi, platform, operating systems, databases, frameworks, dan perkembangan software',
+    description: 'Panduan memasang patch, mengelola sertifikat, dan mengganti kredensial.',
   },
   Automation: {
     name: 'Automation',
-    slug: 'automation',
+    slug: 'otomasi',
+    label: 'Otomasi',
     color: 'hsl(40, 85%, 55%)', // Yellow-orange
     bgColor: 'hsl(40, 85%, 55% / 0.1)',
     hoverColor: 'hsl(40, 85%, 55% / 0.2)',
-    description:
-      'Otomasi workflow, integrasi, API, agent, dan sistem no-code/low-code yang menghubungkan berbagai tools',
+    description: 'Cara mengotomatiskan tugas dengan n8n dan merancang alur kerja berbantuan AI.',
   },
   Experiments: {
     name: 'Experiments',
-    slug: 'experiments',
+    slug: 'eksperimen',
+    label: 'Eksperimen',
     color: 'hsl(330, 75%, 60%)', // Pink-red
     bgColor: 'hsl(330, 75%, 60% / 0.1)',
     hoverColor: 'hsl(330, 75%, 60% / 0.2)',
@@ -56,11 +59,13 @@ export const categories: Record<string, Category> = {
   },
   Insights: {
     name: 'Insights',
-    slug: 'insights',
+    slug: 'studi-kasus',
+    label: 'Studi Kasus',
     color: 'hsl(180, 70%, 50%)', // Teal
     bgColor: 'hsl(180, 70%, 50% / 0.1)',
     hoverColor: 'hsl(180, 70%, 50% / 0.2)',
-    description: 'Explainer, analisis, dan konteks di balik perkembangan teknologi',
+    description:
+      'Contoh penggunaan AI untuk berlatih keterampilan, membuat konten, dan menilai alat coding.',
   },
 };
 
@@ -81,14 +86,14 @@ export const getCategorySlug = (name: string): string => {
   return getCategoryByName(name)?.slug ?? name.toLowerCase();
 };
 
-// Display label (e.g. 'Developer' -> 'Developer').
+// Display label (e.g. 'Developer' -> 'Pemrograman').
 export const getCategoryLabel = (name: string): string => {
-  return getCategoryByName(name)?.name ?? name;
+  return getCategoryByName(name)?.label ?? name;
 };
 
-// CSS token used by category-badge classes (token = slug).
+// CSS tokens follow the stable content category names, not the public slugs.
 export const getCategoryToken = (name: string): string => {
-  return getCategorySlug(name);
+  return name.toLowerCase();
 };
 
 // Kanonik ber-slash (TEKAA-377) — lihat src/utils/urls.mjs.
@@ -100,7 +105,7 @@ export const getCategoryColorClasses = (categoryName: string): string => {
   const category = getCategoryByName(categoryName);
   if (!category) return '';
 
-  return `category-${category.slug}`;
+  return `category-${getCategoryToken(category.name)}`;
 };
 
 export const getCategoryTailwindClasses = (
