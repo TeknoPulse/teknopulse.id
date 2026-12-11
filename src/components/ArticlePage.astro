@@ -276,7 +276,7 @@ const heroCover = post.data.coverImage
                       {tags.map((tag) => (
                         <a
                           href={getTagUrl(slugifyTag(tag))}
-                          class="kicker border border-rule px-2 py-1 text-ink-soft hover:border-cobalt hover:text-cobalt"
+                          class="kicker border border-rule px-2.5 py-3 text-ink-soft hover:border-cobalt hover:text-cobalt"
                         >
                           {tag}
                         </a>
@@ -318,7 +318,7 @@ const heroCover = post.data.coverImage
                     categories.map((item) => (
                       <a
                         href={getCategoryUrl(item.name)}
-                        class="kicker border border-rule px-2 py-1 text-ink-soft hover:border-cobalt hover:text-cobalt"
+                        class="kicker border border-rule px-2.5 py-3 text-ink-soft hover:border-cobalt hover:text-cobalt"
                       >
                         {item.name}
                       </a>
