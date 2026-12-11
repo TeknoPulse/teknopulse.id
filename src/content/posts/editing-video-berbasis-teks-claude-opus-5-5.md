@@ -63,7 +63,12 @@ const segments = [
 
 function validateEditPlan(orig, keepIds, allowReorder = false) {
   const byId = new Map(orig.map((s) => [s.id, s]));
-  const kept = keepIds.map((id) => byId.get(id)).filter(Boolean);
+  const hasUnknown = keepIds.some((id) => !byId.has(id));
+  const hasDuplicate = new Set(keepIds).size !== keepIds.length;
+  if (hasUnknown || hasDuplicate) {
+    return { accepted: false, reason: hasUnknown ? 'unknown_id' : 'duplicate_id' };
+  }
+  const kept = keepIds.map((id) => byId.get(id));
   const reordered = kept.some((seg, i) => i > 0 && seg.start < kept[i - 1].start);
   const origDur = orig.reduce((a, s) => a + (s.end - s.start), 0);
   const keptDur = kept.reduce((a, s) => a + (s.end - s.start), 0);
@@ -78,6 +83,7 @@ function validateEditPlan(orig, keepIds, allowReorder = false) {
 
 console.log('Potong filler saja [2,4]:', JSON.stringify(validateEditPlan(segments, [2, 4])));
 console.log('Model membalik urutan [4,2]:', JSON.stringify(validateEditPlan(segments, [4, 2])));
+console.log('ID tidak valid [2,99]:', JSON.stringify(validateEditPlan(segments, [2, 99])));
 ```
 
 **Keluaran eksekusi nyata:**
@@ -85,6 +91,7 @@ console.log('Model membalik urutan [4,2]:', JSON.stringify(validateEditPlan(segm
 ```text
 Potong filler saja [2,4]: {"accepted":true,"reordered":false,"originalSec":22,"editedSec":15.3,"savedSec":6.7}
 Model membalik urutan [4,2]: {"accepted":false,"reordered":true,"originalSec":22,"editedSec":15.3,"savedSec":6.7}
+ID tidak valid [2,99]: {"accepted":false,"reason":"unknown_id"}
 ```
 
 ## 4. Cara Menguji Sendiri pada Satu Klip yang Sama Sebelum Memilih Model
