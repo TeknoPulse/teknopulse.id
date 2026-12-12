@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/ai-gratis-membuat-presentasi-16x9.png'
-coverImageAlt: 'Ilustrasi susunan slide presentasi dan panah ekspor'
+coverImageAlt: 'Proyektor di meja kayu menyorot wordmark gamma ke dinding ruang rapat'
 format: 'panduan-pembaca'
 source:
   - name: 'Gamma — Paket dan harga'
