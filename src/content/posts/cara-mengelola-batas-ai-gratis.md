@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/cara-mengelola-batas-ai-gratis-16x9.png'
-coverImageAlt: 'Ilustrasi alur kerja yang berpindah di antara dua alat'
+coverImageAlt: 'Jam pasir di atas buku dan tablet menampilkan ikon Gemini di meja dekat jendela'
 format: 'panduan-pembaca'
 source:
   - name: 'OpenAI — FAQ paket gratis ChatGPT'
