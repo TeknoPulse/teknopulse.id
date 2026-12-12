@@ -113,6 +113,11 @@ When contributing blog posts:
    - Ensure technical accuracy
    - Add appropriate images with alt text
 
+4. Untuk panduan alat AI gratis, buka kembali halaman harga atau bantuan resmi sebelum membuat PR.
+   Cocokkan setiap angka, batas, dan fitur dalam tabel, lalu cantumkan tautan sumber serta tanggal
+   pengecekan. Jika penyedia tidak memublikasikan angka, tulis demikian. Pisahkan temuan dari
+   dokumentasi dan hasil uji sendiri, lalu jadwalkan pengecekan ulang dalam 2–3 bulan.
+
 ### Content Categories
 
 - **AI**: Artificial Intelligence, Machine Learning, Neural Networks
