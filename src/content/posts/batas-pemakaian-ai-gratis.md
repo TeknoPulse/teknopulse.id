@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/batas-pemakaian-ai-gratis-16x9.png'
-coverImageAlt: 'Ilustrasi pengukur kuota dan batang pemakaian AI'
+coverImageAlt: 'Ponsel menampilkan ikon Gemini dan laptop menampilkan ikon ChatGPT di meja kayu, dengan jam weker di belakang'
 format: 'panduan-pembaca'
 source:
   - name: 'OpenAI — FAQ paket gratis ChatGPT'
