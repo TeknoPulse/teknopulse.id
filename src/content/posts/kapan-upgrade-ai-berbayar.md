@@ -3,7 +3,7 @@ title: 'Kapan Tool AI Gratis Tidak Cukup dan Layak Upgrade Berbayar?'
 summary: 'Catat hambatan dari paket AI gratis, bandingkan kebutuhan dengan paket resmi, dan cek biaya serta pembatalan sebelum memutuskan berlangganan.'
 metaDescription: 'Catat hambatan dari paket AI gratis, bandingkan kebutuhan dengan paket resmi, dan cek biaya serta pembatalan sebelum memutuskan berlangganan.'
 publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+updatedAt: 2026-13-11T07:00:00+07:00
 tags: ['Langganan AI', 'ChatGPT', 'Claude', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
