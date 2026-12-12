@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/transkrip-rapat-wawancara-ai-gratis-16x9.png'
-coverImageAlt: 'Ilustrasi gelombang audio berubah menjadi baris transkrip'
+coverImageAlt: 'Mikrofon kondensor dan headphone di meja kayu, dengan laptop menampilkan ikon OpenAI'
 format: 'panduan-pembaca'
 source:
   - name: 'OpenAI — Petunjuk penggunaan dan lisensi Whisper'
