@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/alternatif-chatgpt-gratis-16x9.png'
-coverImageAlt: 'Ilustrasi kartu tugas menulis dan beberapa pilihan percakapan'
+coverImageAlt: 'Ponsel di dudukan kayu menampilkan tiga ikon aplikasi AI di konter dapur, dengan tanaman dan mangkuk kayu di latar belakang'
 format: 'panduan-pembaca'
 source:
   - name: 'Google — Batas dan ketersediaan fitur Gemini Apps'
