@@ -85,7 +85,7 @@ Pola batasnya berbeda di tiap layanan:
 
 Dari sisi kemudahan bayar di Indonesia:
 
-- **ChatGPT** paling ramah dompet lokal — lihat langkahnya di [cara bayar ChatGPT pakai GoPay, DANA, atau QRIS](/posts/cara-bayar-chatgpt-gopay-dana/).
+- **ChatGPT** mendukung pembayaran lewat dompet digital lokal. Lihat [cara bayar ChatGPT pakai GoPay atau DANA](/posts/cara-bayar-chatgpt-gopay-dana/).
 - **Google AI** ditagih lewat akun Google (Play Store/kartu) dan menyertakan kapasitas penyimpanan Google One.
 - **Claude** menagih dalam dolar AS sehingga nominal akhir mengikuti kurs dan biaya transaksi internasional penerbit kartu.
 

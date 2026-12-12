@@ -19,7 +19,7 @@ faq:
   - question: 'Apakah situs "ChatGPT gratis tanpa login" selain chatgpt.com resmi?'
     answer: 'Tidak. Satu-satunya alamat resmi ChatGPT adalah chatgpt.com milik OpenAI. Situs-situs lain yang beriklan "ChatGPT tanpa login" atau "ChatGPT tanpa batas" umumnya bukan ChatGPT — bisa jadi model lain, versi lama, atau yang lebih berbahaya: tiruan yang mengumpulkan apa pun yang kamu ketik. Selalu cek alamat di address bar sebelum mengetik apa pun.'
   - question: 'Kalau nanti mau pakai akun, harus bayar dulu?'
-    answer: 'Tidak. Akun ChatGPT gratis bisa dibuat dengan email saja. Versi gratisnya sendiri sudah longgar sejak OpenAI menghapus batas chat teks pada Agustus 2026 — detail lengkapnya ada di liputan kami di atas. Paket berbayar baru relevan kalau kamu butuh kuota fitur berat dan model andalan terbaik; mulai dari ChatGPT Go Rp75.000/bulan (harga pasar Indonesia; tagihan konsumen memuat PPN) dan bisa dibayar pakai GoPay atau DANA.'
+    answer: 'Tidak. Akun ChatGPT gratis bisa dibuat dengan email saja. Kalau kamu butuh kuota lebih besar, bandingkan paket yang tersedia dan cek totalnya di layar pembayaran sebelum berlangganan.'
 source:
   - name: 'OpenAI — Pengumuman resmi "Start using ChatGPT instantly" (akses tanpa akun, 1 April 2024)'
     url: 'https://openai.com/index/start-using-chatgpt-instantly/'
@@ -27,7 +27,7 @@ source:
   - name: 'Google Gemini — Halaman resmi (menampilkan gerbang Sign in; dicek 21 September 2026)'
     url: 'https://gemini.google.com/'
     primary: true
-  - name: 'TeknoPulse — Cara bayar ChatGPT dengan GoPay/DANA (harga paket pasar Indonesia)'
+  - name: 'TeknoPulse: Cara bayar ChatGPT dengan GoPay atau DANA'
     url: 'https://teknopulse.id/posts/cara-bayar-chatgpt-gopay-dana/'
     primary: true
 ---
@@ -93,4 +93,4 @@ Singkatnya: tanpa akun itu untuk mencicipi; dengan akun itu untuk memakai. Dafta
 
 Contoh konkret: mahasiswa yang mengerjakan tugas kelompok sepanjang minggu butuh riwayat dan konteks yang menempel — akun wajib. Orang yang sekadar mau translate satu kalimat atau minta ide hadiah ulang tahun — tanpa akun cukup. Freelancer yang mulai pakai AI untuk draf klien tiap hari — sebaiknya sejak awal pakai akun (dan kenali aturan privasinya), supaya kerjanya tidak hilang dan kebiasaan aman terbentuk dari hari pertama.
 
-Soal kuota, kabar baiknya: sejak OpenAI menghapus batas chat teks untuk pengguna gratis pada Agustus 2026, akun gratis sudah jauh lebih longgar dibanding dulu. Dan kalau akhirnya butuh lebih, paket berbayar mulai dari **ChatGPT Go Rp75.000/bulan** bisa dibayar pakai GoPay atau DANA — [panduan lengkapnya](/posts/cara-bayar-chatgpt-gopay-dana/) kami tulis terpisah. Untuk alternatif gratis lain, termasuk DeepSeek yang gratis penuh di aplikasinya, lihat [daftar AI terbaik 2026](/posts/ai-terbaik-2026/) kami. Kalau kamu masih menyamakan istilah, [apa itu AI generatif dan bedanya dengan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) menjelaskannya tanpa istilah teknis.
+Soal kuota, kabar baiknya: sejak OpenAI menghapus batas chat teks untuk pengguna gratis pada Agustus 2026, akun gratis sudah jauh lebih longgar dibanding dulu. Kalau akhirnya butuh paket berbayar, lihat [cara bayar ChatGPT pakai GoPay atau DANA](/posts/cara-bayar-chatgpt-gopay-dana/) dan cek totalnya di layar pembayaran. Untuk alternatif gratis lain, termasuk DeepSeek yang gratis penuh di aplikasinya, lihat [daftar AI terbaik 2026](/posts/ai-terbaik-2026/) kami. Kalau kamu masih menyamakan istilah, [apa itu AI generatif dan bedanya dengan AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/) menjelaskannya tanpa istilah teknis.
