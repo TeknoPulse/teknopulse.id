@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/ai-gratis-meringkas-pdf-jurnal-16x9.png'
-coverImageAlt: 'Ilustrasi dokumen dan penanda rujukan'
+coverImageAlt: 'Laptop menampilkan ikon Gemini di meja kayu, dengan tumpukan jurnal dan sticky notes di sampingnya'
 format: 'panduan-pembaca'
 source:
   - name: 'Google — Pengenalan Gemini Notebook'
