@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/ai-gratis-memperbaiki-bahasa-indonesia-16x9.png'
-coverImageAlt: 'Ilustrasi lembar tulisan dengan tanda revisi'
+coverImageAlt: 'Laptop menampilkan ikon ChatGPT dan ponsel menampilkan ikon Claude di meja kayu, dengan pena merah di atas tumpukan kertas kosong'
 format: 'panduan-pembaca'
 source:
   - name: 'OpenAI — FAQ paket gratis ChatGPT'
