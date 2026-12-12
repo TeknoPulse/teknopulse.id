@@ -79,7 +79,9 @@ Rujukan Terkait`, …) so a page never shows two source lists; JSON-LD `citation
   from an automation branch with `--from-pr`), `fetch` (generate via the Seedream skill → download →
   resize/encode PNG), `apply` (patch frontmatter, BOM/line-ending safe), `verify`, `publish`.
   Prompts are style-suffixed via `COVERS_STYLE`; the generator path is configurable with
-  `COVERS_IMAGE_CMD`. Choosing the photo subject, judging the result, and merging stay manual.
+  `COVERS_IMAGE_CMD`. `COVERS_STYLE` allows logos of the apps/services the article covers
+  (accurate, on device screens) while still banning invented text, watermarks and people. Choosing
+  the photo subject, judging the result, and merging stay manual.
 
 ### Self-maintaining generated routes
 
