@@ -9,7 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/chatgpt-gemini-claude-gratis-16x9.png'
-coverImageAlt: 'Ilustrasi tiga panel percakapan untuk membandingkan alur kerja chatbot'
+coverImageAlt: 'Laptop menampilkan ikon ChatGPT, ponsel menampilkan ikon Gemini, dan tablet menampilkan ikon Claude di meja kayu'
 format: 'panduan-pembaca'
 source:
   - name: 'OpenAI — FAQ paket gratis ChatGPT'
