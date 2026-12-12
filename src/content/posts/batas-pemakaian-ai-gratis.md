@@ -2,8 +2,8 @@
 title: 'Batas Pemakaian Gratis Tiap Tool AI Populer'
 summary: 'Panduan membaca kuota gratis ChatGPT, Gemini, Claude, dan Mistral. Bedakan batas chat, unggahan, serta waktu pemulihan sebelum memulai pekerjaan.'
 metaDescription: 'Cek batas gratis ChatGPT, Gemini, Claude, dan Mistral. Bedakan batas chat, unggahan, dan waktu reset sebelum memilih alat untuk tugasmu.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-13T06:00:00+07:00
+updatedAt: 2026-12-13T06:00:00+07:00
 tags: ['ChatGPT', 'Gemini', 'Claude', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
