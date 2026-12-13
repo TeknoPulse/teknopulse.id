@@ -2,8 +2,8 @@
 title: 'Alternatif ChatGPT Gratis: Mana yang Cukup untuk Tugas Harian?'
 summary: 'Cara memilih Gemini, Claude, atau Mistral untuk tugas harian, dengan contoh bahasa Indonesia dan kriteria penilaian yang bisa kamu pakai sendiri.'
 metaDescription: 'Pilih alternatif ChatGPT gratis untuk menyunting email, merapikan catatan, atau mencari rujukan. Gunakan contoh prompt dan cek hasilnya sendiri.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-14T06:00:00+07:00
+updatedAt: 2026-12-14T06:00:00+07:00
 tags: ['ChatGPT', 'Gemini', 'Claude', 'Mistral', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
