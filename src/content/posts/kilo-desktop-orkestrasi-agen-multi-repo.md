@@ -65,6 +65,8 @@ Pengumuman vendor selalu menyorot skenario terbaik. Dalam praktik sehari-hari, o
 4. **Izin eksekusi terminal & environment Conda:** Membiarkan agen membuat environment atau memasang paket Conda secara otomatis tetap membutuhkan persetujuan manusia agar tidak menarik paket keliru atau mengubah environment proyek lain.
 5. **Penguncian alur kerja vs editor yang sudah ada:** Jika tim Anda sudah memiliki ekstensi, linter, dan debugging khusus di VS Code/JetBrains, pindah aplikasi desktop berarti menanggung biaya adaptasi baru.
 
+Sebelum menambah repo ketiga, ada baiknya peta konsepnya dibaca dulu di [4 fondasi arsitektur AI untuk software engineer](/posts/64-konsep-ai-software-engineer-bagian-1/).
+
 ## 4. Kapan Multi-Repo IDE Layak vs Cukup Editor Tunggal?
 
 | Kondisi Tim / Proyek                                                  | Pilihan Lebih Praktis                                                |

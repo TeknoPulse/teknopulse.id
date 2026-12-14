@@ -40,6 +40,8 @@ source:
 
 Memilih antara **ChatGPT, Gemini, dan Claude** sering terasa membingungkan karena ketiganya sama-sama fasih berbahasa Indonesia dan menyediakan paket gratis. Daripada mengklaim satu pemenang mutlak tanpa bukti benchmark, panduan ini membandingkan ketiganya dari sisi yang bisa kamu verifikasi langsung: **ekosistem kerja, batas versi gratis, harga rupiah di Indonesia (dicek 14–15 September 2026)**, lalu menutupnya dengan **kit uji mandiri 3 prompt setara** agar kamu bisa menilai kualitas keluarannya sendiri dalam 10 menit.
 
+Kalau masih ragu perlu berlangganan, [kapan tool AI gratis tidak cukup](/posts/kapan-upgrade-ai-berbayar/) membantu menghitungnya.
+
 ## Ringkasan Cepat: Cocok untuk Kebutuhan Mana?
 
 | Kebutuhan utama                | Kandidat paling relevan | Dasar pertimbangan (berdasarkan fitur & paket resmi)                                             |

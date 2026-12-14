@@ -41,6 +41,10 @@ source:
 
 Mulai dari tempat Anda menulis kode. Bantuan di editor berguna jika Anda ingin menerima saran tanpa berpindah jendela. Obrolan terpisah bisa dipakai untuk mendiskusikan potongan kode latihan. Jika alat harus terhubung ke program, dokumentasi dan tarif API lebih relevan daripada harga paket obrolan.
 
+Supaya hasil kode dari model tidak melebar, ada [teknik tracer bullet untuk menahan AI code slop](/posts/teknik-tracer-bullet-atasi-ai-code-slop/).
+
+Kalau istilah arsitektur di balik saran editor itu masih terasa asing, [64 konsep AI untuk software engineer bagian 1](/posts/64-konsep-ai-software-engineer-bagian-1/) memetakan fondasinya.
+
 Panduan ini memakai dokumentasi penyedia per 11 Desember 2026. Ini bukan tolok ukur kualitas, kecepatan, atau akurasi jawaban.
 
 ## Perbandingan fitur menurut cara kerja

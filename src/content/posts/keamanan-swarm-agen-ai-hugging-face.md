@@ -56,6 +56,8 @@ OpenAI menyebut prinsip intinya sebagai pemisahan antara _task_ dan _permission_
 - **Catat asal-usul perintah (_provenance logging_):** Log harus merekam **siapa yang memberi izin** (ID manusia/sistem terautentikasi) bukan hanya **perintah apa yang dijalankan**.
 - **Wajibkan revokasi instan:** Pencabutan token di kontrol pusat harus memutus sesi agen yang sedang berjalan tanpa harus menunggu tugasnya selesai.
 
+Pola yang sama berlaku saat agen menulis kode: [teknik tracer bullet](/posts/teknik-tracer-bullet-atasi-ai-code-slop/) menjaga batas pekerjaan tetap jelas.
+
 ## 2. Empat Uji Keamanan Sebelum Mengadopsi Sistem Multi-Agen
 
 Tiga uji pertama mengadaptasi kerangka _handoff & revocation_ yang disorot dalam pratinjau briefing Nate B. Jones (18 Oktober 2026); uji keempat adalah tambahan redaksi TeknoPulse untuk risiko injeksi pihak ketiga:

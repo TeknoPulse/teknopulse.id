@@ -55,6 +55,8 @@ Saat satu cara buntu, orang yang punya daya akal mengganti cara bertanya atau me
 
 - **Latihan mingguan (15 menit):** Lain kali AI memberi jawaban yang mentok atau berputar-putar, berhenti meminta "perbaiki lagi". Buka sumber aslinya (dokumentasi resmi, data mentah, atau pesan error baris pertama), lalu ajukan pertanyaan baru yang lebih sempit berdasarkan fakta yang baru Anda baca.
 
+Contoh merangkai keterampilan teknis jadi produk kecil, termasuk sensor murah dan model visi, ada di [escape room rumah berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/).
+
 ## 5. Penyelesaian Tuntas (_Follow-Through_)
 
 Banyak proyek berhenti di status "80% jadi" di folder pribadi. Padahal umpan balik nyata baru muncul saat karya tersebut benar-benar dipakai orang lain — rekan tim, atasan, atau pelanggan.
