@@ -2,8 +2,8 @@
 title: 'ChatGPT vs Gemini vs Claude Versi Gratis: Batas dan Kelebihannya'
 summary: 'Bandingkan cara kerja paket gratis ChatGPT, Gemini, dan Claude untuk chat teks, pekerjaan dengan berkas, serta tugas yang perlu beberapa kali revisi.'
 metaDescription: 'Bandingkan versi gratis ChatGPT, Gemini, dan Claude untuk chat teks, pekerjaan dengan berkas, dan tugas yang perlu banyak revisi.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-15T06:00:00+07:00
+updatedAt: 2026-12-15T06:00:00+07:00
 tags: ['ChatGPT', 'Gemini', 'Claude', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
