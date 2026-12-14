@@ -71,7 +71,7 @@ Di balik layar, mayoritas AI agent bekerja dalam siklus lima tahap:
 4. **Memeriksa dan memperbaiki (loop).** Jika satu langkah gagal — halaman tidak bisa dibuka, data belum lengkap, atau tes kode gagal — agent mencoba jalur lain alih-alih langsung berhenti.
 5. **Melapor untuk ditinjau.** Setelah target tercapai atau batas langkah habis, agent merangkum apa saja yang sudah dilakukan beserta hasilnya.
 
-Bentuk paling menguntungkan dari pola ini diuraikan di [membangun agen vertikal dengan konektor AI](/posts/membangun-agen-vertikal-peluang-konektor-ai/).
+Penerapan pola ini yang lebih mudah dijual daripada chatbot generik, lengkap dengan uji kelayakan dan checklist validasinya, diuraikan di [membangun agen vertikal dengan konektor AI](/posts/membangun-agen-vertikal-peluang-konektor-ai/).
 
 ## Contoh Alur Tugas Konkret yang Bisa Kamu Coba Sendiri
 
@@ -96,7 +96,7 @@ Tiga pilihan berikut bisa dicoba tanpa biaya awal. Semua rincian batas kuota di 
 
 **3. Deep Research di Gemini (akses dasar gratis).** Menurut halaman resmi Google Gemini Deep Research (dicek 18 September 2026), fitur ini dapat menelusuri banyak sumber web sekaligus lalu menyusun laporan terstruktur lengkap dengan tautan rujukan. Pengguna gratis mendapat akses dasar terbatas, sedangkan pelanggan Google AI Plus memperoleh kuota lebih besar.
 
-Kalau ingin mulai dari versi paling murah, [pelajaran solusi sederhana yang menang](/posts/solusi-sederhana-selalu-menang-pdf-gumroad/) menunjukkan cara uji kelayakannya.
+Untuk menguji ide agent sebelum menulis kode, [pelajaran solusi sederhana yang menang](/posts/solusi-sederhana-selalu-menang-pdf-gumroad/) memakai contoh PDF 3 halaman untuk memvalidasi produk digital lebih dulu.
 
 ## Batasan dan Checklist Keamanan Sebelum Memberi Akses
 
