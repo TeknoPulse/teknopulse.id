@@ -101,6 +101,8 @@ Keempat layanan ini sama-sama bisa dipakai untuk menulis draf, merangkum dokumen
 
 Untuk membandingkan ketiganya secara lebih rinci — lengkap dengan **kit uji mandiri 3 prompt setara** agar kamu bisa menilai kualitas jawabannya sendiri — buka [perbandingan ChatGPT vs Gemini vs Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/).
 
+Untuk tugas menyiapkan slide rapat, [prompt ChatGPT bikin PPT plus template](/posts/prompt-chatgpt-bikin-ppt/) bisa langsung dipakai sebagai titik awal.
+
 ## Kategori 2: Riset dengan Sitasi (Perplexity)
 
 **Perplexity** dirancang sebagai mesin jawaban yang menyertakan tautan sumber di setiap klaim, sehingga lebih cepat untuk pengecekan awal dibanding chatbot biasa. Versi gratisnya menyediakan sekitar lima pencarian Pro per hari; paket Pro dibanderol **20 USD/bulan (±Rp 352.000)**. Kelemahannya: kualitas jawaban sangat bergantung pada sumber web yang terindeks, sehingga tautan rujukan tetap wajib kamu buka dan cek sendiri.
@@ -131,6 +133,8 @@ Daripada berlangganan banyak layanan sekaligus, sesuaikan pilihan dengan **angga
 | **±Rp 75.000/bulan**  | Pilih satu: ChatGPT Go **atau** Google AI Plus               | Karyawan atau mahasiswa yang mulai mentok kuota harian |
 | **Rp 95.000–176.000** | Canva Pro (kreator) **atau** GitHub Copilot Pro (developer)  | Pengguna spesialis desain atau pemrograman harian      |
 | **±Rp 350.000/bulan** | Pilih satu: ChatGPT Plus, Google AI Pro, **atau** Claude Pro | Pengguna berat dokumen panjang, riset, atau mode agent |
+
+Di lapisan penyedia model, biaya inferensi dan migrasi antarpenyedia dihitung di [bedah pertumbuhan Fireworks AI](/posts/bedah-pertumbuhan-fireworks-ai-1b-arr/).
 
 ## Cara Menguji Sendiri dalam 15 Menit Sebelum Berlangganan
 

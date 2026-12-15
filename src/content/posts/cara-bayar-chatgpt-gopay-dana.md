@@ -94,4 +94,4 @@ Pilih paket di perangkat yang akan kamu pakai untuk membeli. Baca **total dalam 
 
 Untuk tagihan atau transaksi yang belum jelas, mulai dari penyedia yang tercantum pada bukti pembayaran: Google Play, Apple, atau OpenAI untuk pembelian di web. Jika toko mencatat pembayaran berhasil tetapi paket belum muncul setelah kamu memeriksa akun, hubungi bantuan OpenAI untuk masalah akses ke paket. Jangan bagikan PIN, kode OTP, atau nomor kartu lengkap.
 
-Kalau belum yakin perlu langganan, baca dulu [kapan alat AI gratis layak di-upgrade](/posts/kapan-upgrade-ai-berbayar/) dan [apa yang bisa dilakukan di ChatGPT gratis tanpa login](/posts/chatgpt-gratis-tanpa-login/).
+Kalau belum yakin perlu langganan, baca dulu [kapan alat AI gratis layak di-upgrade](/posts/kapan-upgrade-ai-berbayar/) dan [apa yang bisa dilakukan di ChatGPT gratis tanpa login](/posts/chatgpt-gratis-tanpa-login/). Ringkasan batas gratis tiap tool, termasuk ChatGPT, Gemini, dan Claude, ada di [batas pemakaian gratis tool AI populer](/posts/batas-pemakaian-ai-gratis/); untuk sebagian penyedia angkanya tidak dipublikasikan.

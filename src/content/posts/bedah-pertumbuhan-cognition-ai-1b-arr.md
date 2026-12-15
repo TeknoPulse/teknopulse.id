@@ -34,6 +34,8 @@ Jika Anda membuat demo, tunjukkan batas tugas dan bagian yang diperiksa manusia.
 
 Pada 14 Juli 2025, Cognition mengumumkan akuisisi Windsurf. Editor dan agen menjawab kebutuhan yang berbeda: editor menjadi tempat pengembang tetap mengendalikan pekerjaan, sedangkan agen menawarkan cara mendelegasikan sebagian tugas. Ini cara membaca posisi produknya, bukan klaim bahwa akuisisi itu sendiri menyebabkan pertumbuhan.
 
+Perusahaan inferensi yang tumbuh lewat jalur berbeda dibedah di [pertumbuhan Fireworks AI menuju $1B ARR](/posts/bedah-pertumbuhan-fireworks-ai-1b-arr/).
+
 Tim kecil bisa memakai pertanyaan yang sama tanpa mengakuisisi produk: di mana pengguna memulai tugas, dari mana alat mendapat konteks, dan di mana hasilnya diperiksa? Bila ketiganya tersebar, coba rapikan alur sebelum menambah fitur.
 
 ## Pendanaan bukan ukuran keberhasilan pengguna

@@ -71,6 +71,8 @@ Di balik layar, mayoritas AI agent bekerja dalam siklus lima tahap:
 4. **Memeriksa dan memperbaiki (loop).** Jika satu langkah gagal — halaman tidak bisa dibuka, data belum lengkap, atau tes kode gagal — agent mencoba jalur lain alih-alih langsung berhenti.
 5. **Melapor untuk ditinjau.** Setelah target tercapai atau batas langkah habis, agent merangkum apa saja yang sudah dilakukan beserta hasilnya.
 
+Penerapan pola ini yang lebih mudah dijual daripada chatbot generik, lengkap dengan uji kelayakan dan checklist validasinya, diuraikan di [membangun agen vertikal dengan konektor AI](/posts/membangun-agen-vertikal-peluang-konektor-ai/).
+
 ## Contoh Alur Tugas Konkret yang Bisa Kamu Coba Sendiri
 
 Agar tidak berhenti di teori, berikut satu contoh tugas yang bisa langsung kamu uji di mode agent gratis (misalnya Gemini Deep Research atau mode agent ChatGPT) tanpa memakai data pribadi: **menyusun tabel perbandingan spesifikasi resmi tiga paket internet rumah di kotamu**.
@@ -93,6 +95,8 @@ Tiga pilihan berikut bisa dicoba tanpa biaya awal. Semua rincian batas kuota di 
 **2. GitHub Copilot Free dengan agent mode di editor kode.** Berdasarkan halaman GitHub Copilot Plans yang dicek pada 18 September 2026, paket gratis memuat agent mode di VS Code dan editor pendukung dengan batas **2.000 completions** dan **50 permintaan chat per bulan**, tanpa kartu kredit. Agent di sini bisa membaca isi repositori, mengusulkan perubahan lintas berkas, dan menjalankan perintah perbaikan — sangat jelas untuk melihat bagaimana loop "rencana → alat → cek" bekerja secara nyata.
 
 **3. Deep Research di Gemini (akses dasar gratis).** Menurut halaman resmi Google Gemini Deep Research (dicek 18 September 2026), fitur ini dapat menelusuri banyak sumber web sekaligus lalu menyusun laporan terstruktur lengkap dengan tautan rujukan. Pengguna gratis mendapat akses dasar terbatas, sedangkan pelanggan Google AI Plus memperoleh kuota lebih besar.
+
+Untuk menguji ide agent sebelum menulis kode, [pelajaran solusi sederhana yang menang](/posts/solusi-sederhana-selalu-menang-pdf-gumroad/) memakai contoh PDF 3 halaman untuk memvalidasi produk digital lebih dulu.
 
 ## Batasan dan Checklist Keamanan Sebelum Memberi Akses
 

@@ -44,6 +44,8 @@ Satu kejujuran metode sebelum lanjut: saat artikel ini diperbarui (21 Oktober 20
 
 Sebelum masuk lebih jauh, satu pembeda yang paling sering bikin pembaca salah alamat: **"tanpa login" itu soal akses, "tanpa batas" itu soal kuota.** Keduanya bukan sinonim, dan keduanya diatur kebijakan yang berbeda oleh OpenAI.
 
+Ringkasan batas gratis tiap tool, termasuk ChatGPT, Gemini, dan Claude, kami rangkum di [batas pemakaian gratis tool AI populer](/posts/batas-pemakaian-ai-gratis/); sebagian penyedia tidak menerbitkan angka pasti.
+
 | Yang kamu cari                                  | Istilah yang tepat      | Di mana kami bahas                                  |
 | ----------------------------------------------- | ----------------------- | --------------------------------------------------- |
 | Mengobrol tanpa membuat akun sama sekali        | ChatGPT **tanpa login** | Artikel ini — akses, fitur terkunci, dan risikonya  |

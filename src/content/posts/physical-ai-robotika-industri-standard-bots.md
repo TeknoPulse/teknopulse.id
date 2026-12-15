@@ -47,6 +47,8 @@ Saat sorotan media tertuju pada demo robot humanoid serbaguna, otomatisasi yang 
 
 Standard Bots — perusahaan lengan robot industri asal AS yang diulas di podcast Latent Space — mengambil pendekatan yang berlawanan dengan tren LLM frontier: alih-alih memakai satu model raksasa di cloud untuk mengatur segalanya, mereka membangun model persepsi berukuran lebih kecil yang dilatih pada data industri terarah, berjalan lokal di perangkat _edge_, dan dibatasi ketat oleh kontrol gerak klasik.
 
+Penerapan visi AI yang sangat berbeda, yaitu konsep game escape room dari foto rumah, dibahas di [rumah yang diubah jadi escape room berbasis visi AI](/posts/game-escape-room-rumah-visi-ai/).
+
 ## Prinsip 1: Model Kecil + Data Terarah Mengalahkan Model Raksasa
 
 | Pendekatan LLM Frontier Umum   | Pendekatan Standard Bots (Industri)                    |

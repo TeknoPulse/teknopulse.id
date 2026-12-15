@@ -93,6 +93,8 @@ Kesalahan paling umum pemula bukan kurang canggih memilih alat, melainkan terlal
 
 Ringkasnya: gunakan **AI generatif** saat Anda butuh bantuan berpikir dan menyusun draf cepat; gunakan **AI agent** saat pekerjaannya benar-benar multi-langkah, berulang, dan tetap berada dalam batas izin yang aman.
 
+Versi komersialnya, agen yang mengunci satu alur kerja, dibahas di [peluang agen vertikal dan konektor AI](/posts/membangun-agen-vertikal-peluang-konektor-ai/).
+
 ---
 
 _Ini adalah panduan pemilihan alat, bukan berita. Contoh tugas di atas bersifat ilustratif agar pembaca dapat membandingkan alur kerja AI generatif dan AI agent secara langsung._
