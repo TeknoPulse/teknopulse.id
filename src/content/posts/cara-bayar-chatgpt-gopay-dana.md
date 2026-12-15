@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/cara-bayar-chatgpt-gopay-dana-16x9.png'
+coverImageAlt: 'Bagian belakang iPhone tergeletak di meja warung, di samping papan QRIS bertuliskan GoPay dan DANA'
 format: 'panduan-pembaca'
 faq:
   - question: 'Bisa bayar ChatGPT pakai GoPay dari laptop?'
