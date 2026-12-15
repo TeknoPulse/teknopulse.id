@@ -2,8 +2,8 @@
 title: 'AI Gratis untuk Meringkas PDF dan Jurnal dengan Rujukan'
 summary: 'Cara memakai Gemini Notebook untuk merangkum PDF dan jurnal, meminta kutipan, dan memeriksa metode serta angka langsung dari dokumen sumber.'
 metaDescription: 'Cara memakai Gemini Notebook untuk merangkum PDF dan jurnal, meminta kutipan, dan memeriksa metode serta angka langsung dari dokumen sumber.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-16T06:00:00+07:00
+updatedAt: 2026-12-16T06:00:00+07:00
 tags: ['Gemini Notebook', 'PDF', 'Jurnal', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
