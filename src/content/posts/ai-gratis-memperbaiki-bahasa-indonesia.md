@@ -2,8 +2,8 @@
 title: 'AI Gratis untuk Menulis dan Memperbaiki Bahasa Indonesia'
 summary: 'Gunakan AI gratis untuk menulis dan menyunting bahasa Indonesia tanpa mengubah fakta, maksud, atau nada. Ikuti contoh prompt dan daftar cek sebelum mengirim.'
 metaDescription: 'Gunakan AI gratis untuk menulis dan menyunting bahasa Indonesia tanpa mengubah fakta, maksud, atau nada. Cek kembali hasilnya sebelum mengirim.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-17T06:00:00+07:00
+updatedAt: 2026-12-17T06:00:00+07:00
 tags: ['Bahasa Indonesia', 'Penulisan', 'ChatGPT', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
