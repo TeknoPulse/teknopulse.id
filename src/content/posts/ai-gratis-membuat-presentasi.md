@@ -2,8 +2,8 @@
 title: 'AI Gratis untuk Membuat Presentasi: Dari Gamma ke PPTX'
 summary: 'Buat draf presentasi di Gamma, periksa batas paket gratis, lalu ekspor ke PPTX atau PDF dan cek tata letak sebelum membagikan hasilnya.'
 metaDescription: 'Buat draf presentasi di Gamma, periksa batas paket gratis, lalu ekspor ke PPTX atau PDF dan cek tata letak sebelum membagikan hasilnya.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-18T06:00:00+07:00
+updatedAt: 2026-12-18T06:00:00+07:00
 tags: ['Gamma', 'Presentasi', 'PowerPoint', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
