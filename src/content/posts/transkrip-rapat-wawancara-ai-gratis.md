@@ -2,8 +2,8 @@
 title: 'Transkrip Rapat dan Wawancara Otomatis dengan AI Gratis'
 summary: 'Gunakan Whisper lokal untuk mengubah rekaman rapat atau wawancara menjadi teks, lalu cek nama, angka, pembicara, dan bagian yang meragukan.'
 metaDescription: 'Gunakan Whisper lokal untuk mengubah rekaman rapat atau wawancara menjadi teks, lalu cek nama, angka, pembicara, dan bagian yang meragukan.'
-publishedAt: 2026-12-11T07:00:00+07:00
-updatedAt: 2026-12-11T07:00:00+07:00
+publishedAt: 2026-12-19T06:00:00+07:00
+updatedAt: 2026-12-19T06:00:00+07:00
 tags: ['Whisper', 'Transkripsi', 'Rapat', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
