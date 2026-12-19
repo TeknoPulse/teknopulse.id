@@ -9,6 +9,7 @@ category: Insights
 tags: ['simulasi karier', 'belajar dengan AI', 'analisis data', 'panduan pemula']
 author: 'TeknoPulse Redaksi'
 draft: false
+noindex: true
 coverImage: '../../assets/images/simulator-karier-ai-solusi-utang-kuliah-16x9.png'
 coverImageAlt: 'Laptop tanpa merek, mug keramik, dan buku catatan di meja kayu usang dekat jendela'
 format: 'panduan-pembaca'

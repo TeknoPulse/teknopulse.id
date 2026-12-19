@@ -9,6 +9,7 @@ category: Insights
 tags: ['Cognition AI', 'Devin AI', 'Windsurf', 'AI Engineering', 'Strategi Produk']
 author: 'TeknoPulse Redaksi'
 draft: false
+noindex: true
 coverImage: '../../assets/images/bedah-pertumbuhan-cognition-ai-1b-arr-16x9.png'
 source:
   - name: 'Cognition — Introducing Devin (12 Maret 2024)'

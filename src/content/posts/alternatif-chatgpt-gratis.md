@@ -7,7 +7,7 @@ updatedAt: 2026-12-14T06:00:00+07:00
 tags: ['ChatGPT', 'Gemini', 'Claude', 'Mistral', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/alternatif-chatgpt-gratis-16x9.png'
 coverImageAlt: 'Ponsel di dudukan kayu menampilkan tiga ikon aplikasi AI di konter dapur, dengan tanaman dan mangkuk kayu di latar belakang'
 format: 'panduan-pembaca'

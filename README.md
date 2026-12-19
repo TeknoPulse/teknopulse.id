@@ -99,6 +99,7 @@ coverImage: '../../assets/images/<slug>-16x9.png' # unik per artikel, 16:9, PNG 
 coverImageAlt: 'Deskripsi isi gambar cover' # opsional; kalau kosong template pakai title
 ogImage: '../../assets/images/<slug>-og-16x9.png' # opsional override og:image (unik per artikel)
 draft: false
+noindex: true # opsional — artikel tetap terbit tapi noindex,follow + keluar sitemap (konten tipis yang ditulis ulang)
 faq: # opsional, 2–4 pertanyaan (definisi/how-to) → JSON-LD FAQPage
   - question: 'Pertanyaan yang sering diajukan?'
     answer: 'Jawaban 2–3 kalimat.'

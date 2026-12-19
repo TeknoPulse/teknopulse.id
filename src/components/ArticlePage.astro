@@ -62,6 +62,7 @@ const heroCover = post.data.coverImage
 <Layout
   title={post.data.title}
   description={description}
+  robots={post.data.noindex ? 'noindex, follow' : 'index, follow'}
   image={ogImage}
   imageAlt={post.data.title}
   article={{

@@ -7,7 +7,7 @@ updatedAt: 2026-12-15T06:00:00+07:00
 tags: ['ChatGPT', 'Gemini', 'Claude', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/chatgpt-gemini-claude-gratis-16x9.png'
 coverImageAlt: 'Laptop menampilkan ikon ChatGPT, ponsel menampilkan ikon Gemini, dan tablet menampilkan ikon Claude di meja kayu'
 format: 'panduan-pembaca'

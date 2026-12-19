@@ -14,6 +14,7 @@
 //   2. Tag dengan artikel ≤ THIN_TAG_MAX_POSTS (halaman tipis).
 //   3. Kategori tanpa artikel.
 //   4. Halaman utilitas yang selalu `noindex` — /search/ dan /404.
+//   5. Artikel dengan frontmatter `noindex: true`.
 //
 // Setiap aturan di sini WAJIB punya pasangan `noindex` di route-nya;
 // keduanya memakai helper yang sama supaya tidak bisa berbeda lagi.
@@ -31,16 +32,31 @@ function readPublishedPosts(postsDir) {
   for (const entry of readdirSync(postsDir)) {
     if (!entry.endsWith('.md')) continue;
     const raw = readFileSync(path.join(postsDir, entry), 'utf8');
-    if (/^draft:\s*true\b/m.test(raw)) continue;
     const frontmatter = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/.exec(raw)?.[1];
     if (!frontmatter) continue;
+    if (/^['"]?draft['"]?\s*:\s*true\b/m.test(frontmatter)) continue;
     const category = /^category:\s*([^\r\n]+)$/m.exec(frontmatter)?.[1];
+    // Ambil sisa baris `slug:`, lalu bersihkan kutip dan komentar YAML
+    // trailing (`slug: 'foo' # catatan`) agar sama dengan nilai parsing Astro.
+    const slugLine = /^slug:\s*(.*)$/m.exec(frontmatter)?.[1]?.trim() ?? '';
+    const slugField = slugLine.replace(/\s+#.*$/, '').replace(/^['"]|['"]$/g, '');
     posts.push({
+      slug: slugField || entry.replace(/\.md$/, ''),
+      noindex: /^['"]?noindex['"]?\s*:\s*true\b/m.test(frontmatter),
       tags: parseTagsFromFrontmatter(raw),
       category: category ? category.trim().replace(/^["']|["']$/g, '') : undefined,
     });
   }
   return posts;
+}
+
+/** URL /posts/<slug>/ yang `noindex` — tetap hidup tapi tidak masuk sitemap. */
+export function noindexPostPaths(postsDir) {
+  return new Set(
+    readPublishedPosts(postsDir)
+      .filter((post) => post.noindex)
+      .map((post) => `/posts/${post.slug}/`)
+  );
 }
 
 /** Slug tag yang halamannya `noindex` karena artikelnya ≤ threshold. */
@@ -88,6 +104,7 @@ export function emptyCategorySlugs(postsDir, categoriesFile) {
 /** Buat predicate `filter` untuk integrasi @astrojs/sitemap. */
 export function createSitemapFilter({ site, postsDir, categoriesFile }) {
   const thin = thinTagSlugs(postsDir);
+  const noindexPosts = noindexPostPaths(postsDir);
   const emptyCategories = emptyCategorySlugs(postsDir, categoriesFile);
   const categoryMap = readCategorySlugs(categoriesFile);
   const categorySet = new Set([
@@ -119,6 +136,8 @@ export function createSitemapFilter({ site, postsDir, categoriesFile }) {
     if (categoryMatch && emptyCategories.has(decodeURIComponent(categoryMatch[1]))) return false;
     // 4. Halaman utilitas — selalu `noindex`, jadi tidak boleh ada di sitemap.
     if (pathname === '/search/' || pathname === '/404' || pathname === '/404/') return false;
+    // 5. Artikel ber-flag `noindex` di frontmatter.
+    if (noindexPosts.has(pathname)) return false;
     return true;
   };
 }
