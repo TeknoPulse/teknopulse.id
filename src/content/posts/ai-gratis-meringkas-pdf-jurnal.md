@@ -8,6 +8,7 @@ tags: ['Gemini Notebook', 'PDF', 'Jurnal', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
+noindex: true
 coverImage: '../../assets/images/ai-gratis-meringkas-pdf-jurnal-16x9.png'
 coverImageAlt: 'Laptop menampilkan ikon Gemini di meja kayu, dengan tumpukan jurnal dan sticky notes di sampingnya'
 format: 'panduan-pembaca'

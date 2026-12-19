@@ -9,6 +9,7 @@ tags: ['AI', 'Coding']
 category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
+noindex: true
 coverImage: '../../assets/images/ai-terbaik-untuk-coding-16x9.png'
 format: 'panduan-pembaca'
 faq:

@@ -46,6 +46,7 @@ This site is **static-output only**. SSR was intentionally dropped:
 - Posts: `src/content/posts/*.md`, schema in `src/content/config.ts`.
 - `category` is a **fixed enum**: `AI | Software | Developer | Automation | Experiments | Insights`. To add a category you must update **both** the Zod schema and `src/utils/categories.ts` (slug, colors, description) — they must stay in sync. Category URLs use the slug from `categories.ts` (e.g. `Developer` → `/category/developer`).
 - `draft: true` posts are excluded from builds, RSS, feeds, sitemaps, OG generation, and `llms-full.txt`. Set `draft: false` to publish.
+- `noindex: true` posts stay published but emit `noindex, follow` and are excluded from the sitemap — use for thin content being rewritten. Never point redirects at a `noindex` post (the sitemap filter would drop the destination); retarget to a category or canonical post instead.
 - SEO on-page rules (TEKAA-4/TEKAA-5): exactly one H1 per article page —
   `src/utils/rehype-unique-h1.js` (registered in `astro.config.mjs`) drops a leading Markdown
   H1 that duplicates the title, else demotes it to H2. New post bodies must NOT start with

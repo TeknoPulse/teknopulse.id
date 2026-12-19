@@ -8,6 +8,7 @@ tags: ['Penerjemah AI', 'Bahasa Indonesia', 'Google Translate', 'DeepL']
 category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
+noindex: true
 coverImage: '../../assets/images/penerjemah-ai-gratis-indonesia-inggris-16x9.png'
 coverImageAlt: 'Ponsel di atas meja kayu menampilkan ikon DeepL, di sampingnya laptop menampilkan ikon Google Translate'
 format: 'panduan-pembaca'

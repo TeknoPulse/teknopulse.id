@@ -28,6 +28,10 @@ const posts = defineCollection({
       // di JSON-LD.
       author: z.string(),
       draft: z.boolean().default(false),
+      // Artikel tetap terbit tapi dikeluarkan dari indeks pencarian
+      // (`noindex, follow`) dan sitemap — dipakai sementara untuk konten
+      // tipis yang sedang ditulis ulang, tanpa menghapus URL-nya.
+      noindex: z.boolean().optional(),
       coverImage: image().optional(),
       // Teks alt untuk coverImage (aksesibilitas + SEO). Fallback di
       // template: judul artikel kalau kosong.

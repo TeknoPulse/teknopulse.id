@@ -7,7 +7,7 @@ updatedAt: 2026-12-13T07:00:00+07:00
 tags: ['Langganan AI', 'ChatGPT', 'Claude', 'AI gratis']
 category: AI
 author: 'TeknoPulse Redaksi'
-draft: false
+draft: true
 coverImage: '../../assets/images/kapan-upgrade-ai-berbayar-16x9.png'
 coverImageAlt: 'Laptop menampilkan ikon ChatGPT dan ponsel menampilkan ikon Claude di meja kayu, dengan tumpukan koin di sampingnya'
 format: 'panduan-pembaca'
