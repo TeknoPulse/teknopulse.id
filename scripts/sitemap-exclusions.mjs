@@ -32,14 +32,17 @@ function readPublishedPosts(postsDir) {
   for (const entry of readdirSync(postsDir)) {
     if (!entry.endsWith('.md')) continue;
     const raw = readFileSync(path.join(postsDir, entry), 'utf8');
-    if (/^draft:\s*true\b/m.test(raw)) continue;
     const frontmatter = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/.exec(raw)?.[1];
     if (!frontmatter) continue;
+    if (/^['"]?draft['"]?\s*:\s*true\b/m.test(frontmatter)) continue;
     const category = /^category:\s*([^\r\n]+)$/m.exec(frontmatter)?.[1];
-    const slugField = /^slug:\s*['"]?([^'"\r\n]+)['"]?\s*$/m.exec(frontmatter)?.[1];
+    // Ambil sisa baris `slug:`, lalu bersihkan kutip dan komentar YAML
+    // trailing (`slug: 'foo' # catatan`) agar sama dengan nilai parsing Astro.
+    const slugLine = /^slug:\s*(.*)$/m.exec(frontmatter)?.[1]?.trim() ?? '';
+    const slugField = slugLine.replace(/\s+#.*$/, '').replace(/^['"]|['"]$/g, '');
     posts.push({
-      slug: (slugField || entry.replace(/\.md$/, '')).trim(),
-      noindex: /^noindex:\s*true\b/m.test(frontmatter),
+      slug: slugField || entry.replace(/\.md$/, ''),
+      noindex: /^['"]?noindex['"]?\s*:\s*true\b/m.test(frontmatter),
       tags: parseTagsFromFrontmatter(raw),
       category: category ? category.trim().replace(/^["']|["']$/g, '') : undefined,
     });
