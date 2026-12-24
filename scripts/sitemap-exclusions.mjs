@@ -61,10 +61,18 @@ export function noindexPostPaths(postsDir) {
 
 /** Slug tag yang halamannya `noindex` karena artikel indexable-nya ≤ threshold. */
 export function thinTagSlugs(postsDir) {
-  const posts = readPublishedPosts(postsDir).filter((post) => !post.noindex);
+  const posts = readPublishedPosts(postsDir);
+  const indexableCounts = new Map(
+    mergeTagEntries(posts.filter((post) => !post.noindex).map((post) => post.tags)).map((entry) => [
+      entry.slug,
+      entry.postCount,
+    ])
+  );
+  // Tag yang hanya muncul di artikel noindex tetap punya route, tapi 0 artikel
+  // indexable → tipis dan harus keluar dari sitemap.
   return new Set(
     mergeTagEntries(posts.map((post) => post.tags))
-      .filter((entry) => isThinTag(entry.postCount))
+      .filter((entry) => isThinTag(indexableCounts.get(entry.slug) ?? 0))
       .map((entry) => entry.slug)
   );
 }

@@ -1,4 +1,14 @@
 # Cloudflare Pages redirects
+# Setelah artikel noindex dikeluarkan dari listing, beberapa halaman paginasi
+# lama tidak lagi dibuat. Redirect hanya berlaku jika berkas statisnya absen,
+# jadi halaman itu bisa kembali bila arsip bertambah.
+/posts/4 /posts/3/ 301
+/posts/4/ /posts/3/ 301
+/category/ai/4 /category/ai/3/ 301
+/category/ai/4/ /category/ai/3/ 301
+/category/studi-kasus/2 /category/studi-kasus/ 301
+/category/studi-kasus/2/ /category/studi-kasus/ 301
+
 # Konsolidasi pilar 2026-09:
 #   - Policy dihapus (PR #6)
 #   - Security & Cloud dihapus (PR #7) — konten security/AI-berita & cloud-berita

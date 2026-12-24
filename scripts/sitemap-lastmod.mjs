@@ -45,7 +45,9 @@ const parseFrontmatter = (raw) => {
     publishedAt: field('publishedAt'),
     updatedAt: field('updatedAt'),
     draft: field('draft') === 'true',
-    noindex: field('noindex') === 'true',
+    // Samakan dengan scripts/sitemap-exclusions.mjs: `noindex: true`,
+    // kunci berkutip, dan komentar inline tetap terhitung.
+    noindex: /^['"]?noindex['"]?\s*:\s*true\b/m.test(fm),
     category: field('category') ? unquote(field('category')) : undefined,
     tags: tagsRaw
       ? tagsRaw
