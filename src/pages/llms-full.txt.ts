@@ -1,14 +1,15 @@
 import { getCollection } from 'astro:content';
 import { site } from '../config';
 import { getCategoryLabel } from '../utils/categories';
+import { isIndexablePost } from '../utils/posts';
 
 // Expanded LLM summary (https://llmstxt.org) — companion to the curated /llms.txt.
-// Mirrors the pattern in feed.json.ts: read the posts collection, drop drafts,
-// sort newest-first, render as plain text. Self-maintaining — regenerates on
-// every post add, no manual sync.
+// Mirrors the pattern in feed.json.ts: read the posts collection, drop drafts
+// and noindex articles, sort newest-first, render as plain text.
+// Self-maintaining — regenerates on every post add, no manual sync.
 export async function GET() {
   const posts = (await getCollection('posts'))
-    .filter((post) => !post.data.draft)
+    .filter(isIndexablePost)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   const lines: string[] = [
@@ -16,7 +17,7 @@ export async function GET() {
     '',
     `> ${site.description}`,
     '',
-    `> Daftar lengkap artikel ( expanded list for LLMs). ${posts.length} artikel. Bahasa: ${site.defaultLocale}.`,
+    `> Daftar lengkap artikel (expanded list for LLMs). ${posts.length} artikel. Bahasa: ${site.defaultLocale}.`,
     '',
   ];
 

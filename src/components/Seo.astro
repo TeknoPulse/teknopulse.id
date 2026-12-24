@@ -162,6 +162,11 @@ if (article) {
     name: site.name,
     description: site.description,
     url: site.url,
+    publisher: {
+      '@type': 'Organization',
+      name: site.name,
+      url: site.url,
+    },
     // Sitelinks search box (TEKAA-3 P1-9); /search/ membaca param ?q=.
     potentialAction: {
       '@type': 'SearchAction',
@@ -173,6 +178,39 @@ if (article) {
     },
   });
 }
+
+// Organization situs — terpisah dari publisher yang sudah ada di Article.
+jsonLd.push({
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: site.name,
+  url: site.url,
+  logo: {
+    '@type': 'ImageObject',
+    url: new URL('/teknopulse-icon-512.png', site.url).href,
+    width: 512,
+    height: 512,
+  },
+  sameAs: [
+    `https://x.com/${site.socials.x}`,
+    `https://threads.net/@${site.socials.threads}`,
+    `https://github.com/${site.socials.github}`,
+  ],
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: 'hello@teknopulse.id',
+      availableLanguage: ['Indonesian'],
+    },
+    {
+      '@type': 'ContactPoint',
+      contactType: 'editorial',
+      email: 'redaksi@teknopulse.id',
+      availableLanguage: ['Indonesian'],
+    },
+  ],
+});
 ---
 
 <!-- SEO Meta Tags -->

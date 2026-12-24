@@ -9,6 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/prompt-chatgpt-bikin-ppt-16x9.png'
+coverImageAlt: 'Laptop terbuka di meja rapat menghadap layar proyektor kosong, dengan gelas air, buku catatan, dan dua pulpen'
 format: 'panduan-pembaca'
 faq:
   - question: 'Apakah ChatGPT bisa langsung membuat file PPT?'

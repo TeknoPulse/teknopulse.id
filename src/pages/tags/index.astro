@@ -3,8 +3,9 @@ import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { getTagUrl } from '../../utils/urls.mjs';
 import { mergeTagEntries } from '../../utils/tags.mjs';
+import { isIndexablePost } from '../../utils/posts';
 
-const posts = (await getCollection('posts')).filter((post) => !post.data.draft);
+const posts = (await getCollection('posts')).filter(isIndexablePost);
 
 // Satu tautan per SLUG (TEKAA-377). Sebelumnya daftar ini memakai tag
 // mentah, sehingga 'Kecerdasan Buatan' dan 'kecerdasan buatan' muncul
@@ -16,7 +17,7 @@ const allTags = mergeTagEntries(posts.map((post) => post.data.tags)).sort(
 
 <Layout
   title="Semua Topik"
-  description="Jelajahi semua topik artikel di TeknoPulse."
+  description="Telusuri topik artikel TeknoPulse, dari ChatGPT dan otomasi hingga pemrograman, agar Anda cepat menemukan panduan yang sesuai kebutuhan."
   showBreadcrumbs={false}
 >
   <main>

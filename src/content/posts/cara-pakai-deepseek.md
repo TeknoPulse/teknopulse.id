@@ -9,6 +9,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/cara-pakai-deepseek-16x9.png'
+coverImageAlt: 'Ponsel telungkup dan gelas es teh di atas tatakan anyaman, dengan earphone kabel di meja kayu dekat jendela'
 format: 'panduan-pembaca'
 faq:
   - question: 'Apakah DeepSeek benar-benar gratis dipakai?'

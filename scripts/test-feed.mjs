@@ -43,8 +43,7 @@ test('old category URLs redirect directly to the renamed rubrics', async () => {
     ['pemrograman', true],
     ['eksperimen', false],
     ['studi-kasus', true],
-    ['perangkat-lunak', true],
-    ['studi-kasus/2', false],
+    ['perangkat-lunak', false],
   ]) {
     const path = `/category/${slug}/`;
     const target = await fetch(new URL(path, preview), { redirect: 'manual' });
@@ -52,6 +51,12 @@ test('old category URLs redirect directly to the renamed rubrics', async () => {
     await target.body.cancel();
     assert.equal(sitemapXml.includes(`${path}</loc>`), indexed, path);
   }
+  const studiKasusPage2 = await fetch(new URL('/category/studi-kasus/2/', preview), {
+    redirect: 'manual',
+  });
+  assert.equal(studiKasusPage2.status, 404, '/category/studi-kasus/2/');
+  await studiKasusPage2.body.cancel();
+  assert.equal(sitemapXml.includes('/category/studi-kasus/2/</loc>'), false);
 });
 
 test('retired fragments and merged guides are not published and redirect to live content', async () => {

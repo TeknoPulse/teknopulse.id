@@ -17,6 +17,7 @@ tags:
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/kilo-desktop-orkestrasi-agen-multi-repo-16x9.png'
+coverImageAlt: 'Laptop terbuka di meja kayu dekat jendela, dengan buku catatan berisi diagram alur, tanaman kecil, dan beberapa flash disk'
 source:
   - name: 'Kilo Code — Introducing Kilo Desktop (6 Oktober 2026)'
     url: 'https://blog.kilo.ai/p/desktop'

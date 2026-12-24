@@ -9,6 +9,7 @@ category: 'Insights'
 tags: ['Claude', 'Anthropic', 'Opus 5.5', 'Prompt Engineering', 'AI Productivity']
 author: 'TeknoPulse Redaksi'
 coverImage: '../../assets/images/panduan-prompting-claude-opus-55-16x9.png'
+coverImageAlt: 'Tumpukan kartu catatan kosong, selembar kertas, pulpen hitam, dan mug keramik sumbing di meja kayu'
 source:
   - name: 'Anthropic — Claude Opus 5.5'
     url: 'https://www.anthropic.com/claude-opus-5-5'

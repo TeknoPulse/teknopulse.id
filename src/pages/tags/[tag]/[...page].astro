@@ -6,18 +6,22 @@ import Pagination from '../../../components/Pagination.astro';
 import { getTagUrl, slugifyTag } from '../../../utils/urls.mjs';
 import { isThinTag, mergeTagEntries } from '../../../utils/tags.mjs';
 import { getAllCategories, getCategoryUrl } from '../../../utils/categories';
+import { isIndexablePost } from '../../../utils/posts';
 import { site } from '../../../config';
 
 export const prerender = true;
 
 export async function getStaticPaths({ paginate }) {
-  const posts = (await getCollection('posts'))
+  const published = (await getCollection('posts'))
     .filter((post) => !post.data.draft)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+  const posts = published.filter(isIndexablePost);
 
+  // Route tag tetap dibuat dari semua artikel terbit supaya tautan di
+  // halaman noindex tidak 404. Daftar publik hanya memuat artikel indexable.
   // Dedup per SLUG, bukan per tag mentah (TEKAA-377): 'NVIDIA' dan 'Nvidia'
   // adalah satu topik, bukan dua halaman yang saling menimpa.
-  const entries = mergeTagEntries(posts.map((post) => post.data.tags));
+  const entries = mergeTagEntries(published.map((post) => post.data.tags));
 
   return entries.flatMap((entry) => {
     const tagPosts = posts.filter((post) =>
@@ -99,13 +103,23 @@ const startIndex = (page.currentPage - 1) * page.size;
     </header>
 
     <div class="wrap py-8 sm:py-10">
-      <div>
-        {
-          page.data.map((post, index) => (
-            <PostRow post={post} index={startIndex + index + 1} thumbnail headingLevel={2} />
-          ))
-        }
-      </div>
+      {
+        tagCount === 0 ? (
+          <div class="border-y border-rule py-14 text-center">
+            <p class="font-serif text-2xl text-ink">Belum ada artikel terindeks untuk topik ini.</p>
+            <p class="mt-2 text-sm text-ink-muted">Coba topik lain, atau jelajahi arsip lengkap.</p>
+            <a href="/tags/" class="kicker mt-6 inline-block text-cobalt hover:text-cobalt-dark">
+              Semua topik →
+            </a>
+          </div>
+        ) : (
+          <div>
+            {page.data.map((post, index) => (
+              <PostRow post={post} index={startIndex + index + 1} thumbnail headingLevel={2} />
+            ))}
+          </div>
+        )
+      }
 
       <Pagination
         currentPage={page.currentPage}

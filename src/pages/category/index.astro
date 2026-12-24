@@ -1,14 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
-import { getAllCategories, getCategorySlug, getCategoryUrl } from '../../utils/categories';
+import { getCategorySlug, getCategoryUrl } from '../../utils/categories';
+import { getIndexableCategories, isIndexablePost } from '../../utils/posts';
 
-// Single source of truth: categories.ts (slug, display name, description).
-// Previously this derived the list from posts, which silently dropped
-// categories that had no articles yet.
-const posts = (await getCollection('posts')).filter((post) => !post.data.draft);
+const posts = (await getCollection('posts')).filter(isIndexablePost);
 
-const categories = getAllCategories()
+const categories = getIndexableCategories(posts)
   .map((category) => ({
     ...category,
     count: posts.filter((post) => getCategorySlug(post.data.category) === category.slug).length,
@@ -16,7 +14,8 @@ const categories = getAllCategories()
   .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
 const title = 'Semua Kategori';
-const description = 'Jelajahi artikel TeknoPulse berdasarkan kategori.';
+const description =
+  'Jelajahi rubrik TeknoPulse: panduan AI, otomasi, pemrograman, perangkat lunak, dan studi kasus praktis dalam bahasa Indonesia untuk pembaca umum.';
 ---
 
 <Layout title={title} description={description} showBreadcrumbs={false}>
@@ -31,8 +30,7 @@ const description = 'Jelajahi artikel TeknoPulse berdasarkan kategori.';
             Rubrik<span class="text-cobalt">.</span>
           </h1>
           <p class="max-w-sm pb-2 font-serif text-lg leading-snug text-ink-soft">
-            Enam sudut pandang tetap: AI, Developer, Software, Automation, Experiments, dan
-            Insights.
+            {categories.map((category) => category.label).join(', ')}.
           </p>
         </div>
       </div>

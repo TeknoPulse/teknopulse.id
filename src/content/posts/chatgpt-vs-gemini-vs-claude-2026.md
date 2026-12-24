@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/chatgpt-vs-gemini-vs-claude-2026-16x9.png'
+coverImageAlt: 'Tiga ponsel berlayar menyala berjajar di meja kayu gelap, dengan kabel kecil terikat di sampingnya'
 format: 'panduan-pembaca'
 faq:
   - question: 'ChatGPT, Gemini, dan Claude, mana yang paling bagus di 2026?'

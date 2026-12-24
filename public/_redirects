@@ -1,4 +1,14 @@
 # Cloudflare Pages redirects
+# Setelah artikel noindex dikeluarkan dari listing, beberapa halaman paginasi
+# lama tidak lagi dibuat. Redirect hanya berlaku jika berkas statisnya absen,
+# jadi halaman itu bisa kembali bila arsip bertambah.
+/posts/4 /posts/3/ 301
+/posts/4/ /posts/3/ 301
+/category/ai/4 /category/ai/3/ 301
+/category/ai/4/ /category/ai/3/ 301
+/category/studi-kasus/2 /category/studi-kasus/ 301
+/category/studi-kasus/2/ /category/studi-kasus/ 301
+
 # Konsolidasi pilar 2026-09:
 #   - Policy dihapus (PR #6)
 #   - Security & Cloud dihapus (PR #7) — konten security/AI-berita & cloud-berita
@@ -158,8 +168,8 @@ dipindah ke draf, jadi semua varian lama langsung ke /category/ai/ (satu lompata
 /2026-09-26-openai-agent-bobol-portal-australia/ /category/ai/ 301
 /2026-09-27-microsoft-copilot-super-app /category/pemrograman/ 301
 /2026-09-27-microsoft-copilot-super-app/ /category/pemrograman/ 301
-/2026-09-27-react-19-subscription /category/perangkat-lunak/ 301
-/2026-09-27-react-19-subscription/ /category/perangkat-lunak/ 301
+/2026-09-27-react-19-subscription /category/ 301
+/2026-09-27-react-19-subscription/ /category/ 301
 /chatgpt-gpt6-intelligent-ui-gratis /posts/chatgpt-gratis-tanpa-login/ 301
 /chatgpt-gpt6-intelligent-ui-gratis/ /posts/chatgpt-gratis-tanpa-login/ 301
 /github-copilot-hydrafusion-vscode /category/pemrograman/ 301
@@ -423,8 +433,8 @@ dipindah ke draf, jadi semua varian lama langsung ke /category/ai/ (satu lompata
 /posts/2026-09-26-openai-agent-bobol-portal-australia/ /category/ai/ 301
 /posts/2026-09-27-microsoft-copilot-super-app /category/pemrograman/ 301
 /posts/2026-09-27-microsoft-copilot-super-app/ /category/pemrograman/ 301
-/posts/2026-09-27-react-19-subscription /category/perangkat-lunak/ 301
-/posts/2026-09-27-react-19-subscription/ /category/perangkat-lunak/ 301
+/posts/2026-09-27-react-19-subscription /category/ 301
+/posts/2026-09-27-react-19-subscription/ /category/ 301
 /posts/chatgpt-gpt6-intelligent-ui-gratis /posts/chatgpt-gratis-tanpa-login/ 301
 /posts/chatgpt-gpt6-intelligent-ui-gratis/ /posts/chatgpt-gratis-tanpa-login/ 301
 /posts/github-copilot-hydrafusion-vscode /category/pemrograman/ 301

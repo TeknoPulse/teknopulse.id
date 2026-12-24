@@ -16,6 +16,7 @@ tags:
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/solusi-sederhana-selalu-menang-pdf-gumroad-16x9.png'
+coverImageAlt: 'Tumpukan kertas berklip, pulpen, laptop terbuka, dan mug di meja kayu dekat jendela berjalusi'
 source:
   - name: 'Gloria Writers — I Almost Deleted This $3.99 Side Hustle (1 Oktober 2026)'
     url: 'https://glorianotes2.substack.com/p/i-almost-deleted-this-399-side-hustle-e0e'

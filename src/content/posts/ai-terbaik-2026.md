@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/ai-terbaik-2026-16x9.png'
+coverImageAlt: 'Laptop dan ponsel di meja kayu dekat jendela, ditemani mug kopi, buku catatan terbuka, kacamata, dan pulpen'
 format: 'panduan-pembaca'
 faq:
   - question: 'AI gratis mana yang paling layak dicoba lebih dulu di 2026?'

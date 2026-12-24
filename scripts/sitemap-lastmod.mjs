@@ -45,6 +45,9 @@ const parseFrontmatter = (raw) => {
     publishedAt: field('publishedAt'),
     updatedAt: field('updatedAt'),
     draft: field('draft') === 'true',
+    // Samakan dengan scripts/sitemap-exclusions.mjs: `noindex: true`,
+    // kunci berkutip, dan komentar inline tetap terhitung.
+    noindex: /^['"]?noindex['"]?\s*:\s*true\b/m.test(fm),
     category: field('category') ? unquote(field('category')) : undefined,
     tags: tagsRaw
       ? tagsRaw
@@ -86,6 +89,9 @@ const buildLastmodMap = ({ postsDir, categoriesFile }) => {
     if (!ds || Number.isNaN(ms)) continue;
     const entry = { date: ds, ms };
     bump(`/posts/${slug}/`, entry);
+    // Listing publik hanya menampilkan artikel indexable, jadi lastmod
+    // rubrik/tag/beranda mengikuti artikel yang benar-benar tampil di sana.
+    if (fm.noindex) continue;
     if (fm.category) {
       bump(`/category/${catSlugs.get(fm.category) ?? fm.category.toLowerCase()}/`, entry);
     }

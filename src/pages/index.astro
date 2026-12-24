@@ -4,23 +4,19 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import MagazineCard from '../components/MagazineCard.astro';
 import { site } from '../config';
-import {
-  getAllCategories,
-  getCategoryLabel,
-  getCategorySlug,
-  getCategoryUrl,
-} from '../utils/categories';
+import { getCategoryLabel, getCategorySlug, getCategoryUrl } from '../utils/categories';
 import { getPostUrl } from '../utils/urls.mjs';
 import { formatShortDate } from '../utils/dates';
+import { getIndexableCategories, isIndexablePost } from '../utils/posts';
 const posts = (await getCollection('posts'))
-  .filter((post) => !post.data.draft)
+  .filter(isIndexablePost)
   .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 const [lead, ...rest] = posts;
 if (!lead) throw new Error('Tidak ada artikel terbit di src/content/posts.');
 const featured = rest.slice(0, 2);
 const recent = rest.slice(0, 12);
 const picks = rest.slice(8, 12);
-const categories = getAllCategories().map((category) => ({
+const categories = getIndexableCategories(posts).map((category) => ({
   ...category,
   count: posts.filter((post) => getCategorySlug(post.data.category) === category.slug).length,
 }));
@@ -30,12 +26,15 @@ const recentCategories = categories
     count: recent.filter((post) => getCategorySlug(post.data.category) === category.slug).length,
   }))
   .filter((category) => category.count > 0);
-const topics = ['AI', 'Software', 'Developer'];
+const topics = ['AI', 'Developer', 'Automation', 'Insights', 'Software']
+  .filter((topic) => posts.some((post) => post.data.category === topic))
+  .slice(0, 3);
 ---
 
 <Layout title={site.homeTitle} description={site.homeDescription} showBreadcrumbs={false}>
   <main class="magazine-home">
     <section class="wrap home-featured" aria-label="Sorotan terbaru">
+      <h1 class="home-heading">Panduan teknologi dan AI<span>.</span></h1>
       <div class="home-edition">
         <span
           ><span class="live-dot" aria-hidden="true"></span> TEKNOLOGI & AI, DALAM PERSPEKTIF</span

@@ -16,6 +16,7 @@ tags:
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/editing-video-berbasis-teks-claude-opus-5-5-16x9.png'
+coverImageAlt: 'Monitor menampilkan linimasa editor video, ditemani keyboard, headphone, mug kopi, dan pengontrol audio di meja kayu'
 source:
   - name: 'Robin Ebers — The content AI model that beat Fable 5.1 (28 September 2026)'
     url: 'https://www.attentionmachine.ai'

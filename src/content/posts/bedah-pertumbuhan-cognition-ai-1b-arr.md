@@ -11,6 +11,7 @@ author: 'TeknoPulse Redaksi'
 draft: false
 noindex: true
 coverImage: '../../assets/images/bedah-pertumbuhan-cognition-ai-1b-arr-16x9.png'
+coverImageAlt: 'Meja kantor dengan dua monitor gelap, gelas air, dan papan tulis berisi grafik garis yang menanjak'
 source:
   - name: 'Cognition — Introducing Devin (12 Maret 2024)'
     url: 'https://cognition.com/blog/introducing-devin'

@@ -1,27 +1,39 @@
 # TeknoPulse
 
-> TeknoPulse adalah situs berita harian teknologi dan AI berbahasa Indonesia: cepat, ringkas, kontekstual. Tribun untuk pembaca teknologi umum — bukan tutorial developer. Kategori: AI, Open Source, DevTools. Artikel diproduksi dengan bantuan AI dan diverifikasi editor manusia sebelum terbit.
+> TeknoPulse adalah situs panduan teknologi dan AI praktis berbahasa Indonesia. Kami membantu pembaca memilih alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri untuk kerja, belajar, dan otomasi sehari-hari. Rubrik yang saat ini punya panduan terindeks: AI, Otomasi, Pemrograman, dan Studi Kasus. Artikel dibantu AI dan ditinjau editor manusia sebelum terbit.
 
-Setiap artikel merangkum satu berita atau rilis penting dalam bahasa Indonesia yang jelas: apa yang terjadi, mengapa penting, dan konteksnya. Konten dibuat untuk dibaca cepat oleh pembaca awam hingga menengah.
+Setiap panduan disusun agar tetap berguna setelah diterbitkan: langkah konkret, batasan yang perlu diketahui, dan rujukan ke sumber primer bila tersedia.
 
 ## Halaman inti
 
 - [Beranda](https://teknopulse.id/)
+- [Semua artikel](https://teknopulse.id/posts/)
 - [Tentang](https://teknopulse.id/about/)
 - [Kontak](https://teknopulse.id/contact/)
-- [Kategori](https://teknopulse.id/category/)
-- [Tag](https://teknopulse.id/tags/)
-- [Cari](https://teknopulse.id/search/)
+- [Rubrik](https://teknopulse.id/category/)
+- [Topik](https://teknopulse.id/tags/)
+- [Direktori AI tools](https://teknopulse.id/ai-tools/)
+- [Penulis](https://teknopulse.id/authors/)
+- [Kebijakan privasi](https://teknopulse.id/privacy-policy/)
 
-## Kategori
+## Rubrik
 
 - [AI](https://teknopulse.id/category/ai/)
-- [Open Source](https://teknopulse.id/category/open-source/)
+- [Otomasi](https://teknopulse.id/category/otomasi/)
 - [Pemrograman](https://teknopulse.id/category/pemrograman/)
+- [Studi Kasus](https://teknopulse.id/category/studi-kasus/)
 
-## Tulisan pilihan
+## Panduan pilihan
 
-- [AI Agent Adalah: Definisi, Cara Kerja, Contoh 2026](https://teknopulse.id/posts/ai-agent-adalah/)
+- [AI Agent Adalah: Definisi, Cara Kerja, dan Contoh Gratis](https://teknopulse.id/posts/ai-agent-adalah/)
+- [ChatGPT vs Gemini vs Claude: Perbandingan Fitur & Harga 2026](https://teknopulse.id/posts/chatgpt-vs-gemini-vs-claude-2026/)
+- [10 AI Terbaik 2026: Peta Fitur, Versi Gratis, dan Harga Rupiah](https://teknopulse.id/posts/ai-terbaik-2026/)
+- [Cara Pakai DeepSeek di Indonesia: Gratis & Lengkap](https://teknopulse.id/posts/cara-pakai-deepseek/)
+- [Cara Bayar ChatGPT Pakai GoPay atau DANA](https://teknopulse.id/posts/cara-bayar-chatgpt-gopay-dana/)
+- [Batas Pemakaian Gratis Tiap Tool AI Populer](https://teknopulse.id/posts/batas-pemakaian-ai-gratis/)
+- [n8n untuk Pemula: Otomasi Kerja Tanpa Kode](https://teknopulse.id/posts/n8n-untuk-pemula/)
+- [Cara Menggunakan ChatGPT untuk Kerja dan Belajar Sehari-hari](https://teknopulse.id/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/)
+- [Panduan Prompting Claude Opus 5.5](https://teknopulse.id/posts/panduan-prompting-claude-opus-55/)
 
 ## Opsional
 

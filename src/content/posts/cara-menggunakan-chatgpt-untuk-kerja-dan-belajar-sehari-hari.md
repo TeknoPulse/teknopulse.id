@@ -16,6 +16,7 @@ category: Developer
 author: 'Tim Redaksi Teknopulse'
 draft: false
 coverImage: '../../assets/images/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari-16x9.png'
+coverImageAlt: 'Laptop terbuka di meja kayu dengan lampu meja, buku terbuka berstabilo, pensil, dan jaket tersampir di kursi'
 format: panduan-pembaca
 source:
   - name: 'OpenAI — Data Controls FAQ (diakses 11 Desember 2026)'

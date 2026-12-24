@@ -7,10 +7,11 @@ import Layout from '../../layouts/Layout.astro';
 import PostRow from '../../components/PostRow.astro';
 import { authors, getAuthor, type Author } from '../../utils/authors';
 import { site } from '../../config';
+import { isIndexablePost } from '../../utils/posts';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('posts');
-  const validPosts = allPosts.filter((post) => !post.data.draft);
+  const validPosts = allPosts.filter(isIndexablePost);
 
   // Sort posts once
   validPosts.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
