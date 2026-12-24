@@ -1,9 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import { site } from '../config';
-import { getAllCategories } from '../utils/categories';
 import { getCategoryUrl } from '../utils/urls.mjs';
+import { getIndexableCategories } from '../utils/posts';
 
-const categories = getAllCategories().sort((a, b) => a.label.localeCompare(b.label, 'id'));
+const categories = getIndexableCategories(await getCollection('posts')).sort((a, b) =>
+  a.label.localeCompare(b.label, 'id')
+);
 const year = new Date().getFullYear();
 ---
 

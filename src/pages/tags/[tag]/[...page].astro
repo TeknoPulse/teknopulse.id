@@ -6,13 +6,14 @@ import Pagination from '../../../components/Pagination.astro';
 import { getTagUrl, slugifyTag } from '../../../utils/urls.mjs';
 import { isThinTag, mergeTagEntries } from '../../../utils/tags.mjs';
 import { getAllCategories, getCategoryUrl } from '../../../utils/categories';
+import { isIndexablePost } from '../../../utils/posts';
 import { site } from '../../../config';
 
 export const prerender = true;
 
 export async function getStaticPaths({ paginate }) {
   const posts = (await getCollection('posts'))
-    .filter((post) => !post.data.draft)
+    .filter(isIndexablePost)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   // Dedup per SLUG, bukan per tag mentah (TEKAA-377): 'NVIDIA' dan 'Nvidia'

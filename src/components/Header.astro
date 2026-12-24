@@ -1,9 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
 import { getPostUrl } from '../utils/urls.mjs';
+import { isIndexablePost } from '../utils/posts';
 const pathname = Astro.url.pathname;
 const latest = (await getCollection('posts'))
-  .filter((post) => !post.data.draft)
+  .filter(isIndexablePost)
   .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())[0];
 const links = [
   { href: '/', label: 'Beranda' },

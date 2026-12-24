@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/cara-edit-foto-chatgpt-16x9.png'
+coverImageAlt: 'Laptop tertutup, kamera mirrorless, dan tumpukan foto cetak berserakan di meja kayu dekat jendela'
 format: 'panduan-pembaca'
 faq:
   - question: 'Apakah edit foto di ChatGPT gratis?'

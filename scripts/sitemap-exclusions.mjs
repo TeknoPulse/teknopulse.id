@@ -12,8 +12,8 @@
 //   1. Paginasi ≥2 untuk semua arsip — /posts/n/, /tags/<slug>/n/,
 //      /category/<slug>/n/. Halaman ini hanya mengulang kartu halaman 1.
 //   2. Tag dengan artikel ≤ THIN_TAG_MAX_POSTS (halaman tipis).
-//   3. Kategori tanpa artikel.
-//   4. Halaman utilitas yang selalu `noindex` — /search/ dan /404.
+//   3. Kategori tanpa artikel indexable.
+//   4. Halaman utilitas yang selalu `noindex` — /search/, /baca-nanti/, dan /404.
 //   5. Artikel dengan frontmatter `noindex: true`.
 //
 // Setiap aturan di sini WAJIB punya pasangan `noindex` di route-nya;
@@ -59,9 +59,9 @@ export function noindexPostPaths(postsDir) {
   );
 }
 
-/** Slug tag yang halamannya `noindex` karena artikelnya ≤ threshold. */
+/** Slug tag yang halamannya `noindex` karena artikel indexable-nya ≤ threshold. */
 export function thinTagSlugs(postsDir) {
-  const posts = readPublishedPosts(postsDir);
+  const posts = readPublishedPosts(postsDir).filter((post) => !post.noindex);
   return new Set(
     mergeTagEntries(posts.map((post) => post.tags))
       .filter((entry) => isThinTag(entry.postCount))
@@ -87,10 +87,11 @@ export function categorySlugs(categoriesFile) {
   return new Set(readCategorySlugs(categoriesFile).values());
 }
 
-/** Kategori tanpa artikel terbit → halaman `noindex`. */
+/** Kategori tanpa artikel indexable → halaman `noindex`. */
 export function emptyCategorySlugs(postsDir, categoriesFile) {
   const used = new Set(
     readPublishedPosts(postsDir)
+      .filter((post) => !post.noindex)
       .map((post) => post.category)
       .filter(Boolean)
   );
@@ -135,7 +136,13 @@ export function createSitemapFilter({ site, postsDir, categoriesFile }) {
     const categoryMatch = pathname.match(/^\/category\/([^/]+)\/$/);
     if (categoryMatch && emptyCategories.has(decodeURIComponent(categoryMatch[1]))) return false;
     // 4. Halaman utilitas — selalu `noindex`, jadi tidak boleh ada di sitemap.
-    if (pathname === '/search/' || pathname === '/404' || pathname === '/404/') return false;
+    if (
+      pathname === '/search/' ||
+      pathname === '/baca-nanti/' ||
+      pathname === '/404' ||
+      pathname === '/404/'
+    )
+      return false;
     // 5. Artikel ber-flag `noindex` di frontmatter.
     if (noindexPosts.has(pathname)) return false;
     return true;

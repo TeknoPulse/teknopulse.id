@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/aplikasi-edit-foto-ai-16x9.png'
+coverImageAlt: 'Papan gabus berisi enam foto polaroid di dinding, dengan tablet gambar dan stylus di meja kayu di bawahnya'
 format: 'panduan-pembaca'
 faq:
   - question: 'Aplikasi edit foto AI gratis mana yang paling praktis dicoba lebih dulu?'

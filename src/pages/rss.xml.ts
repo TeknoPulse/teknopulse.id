@@ -3,6 +3,7 @@ import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import { site } from '../config'; // { name, description, url }
 import { getCategoryLabel } from '../utils/categories';
+import { isIndexablePost } from '../utils/posts';
 
 const escapeXmlText = (value: string) =>
   value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -10,7 +11,7 @@ const escapeXmlText = (value: string) =>
 export async function GET() {
   const posts = await getCollection('posts');
   const publishedPosts = posts
-    .filter((post) => !post.data.draft)
+    .filter(isIndexablePost)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   return rss({

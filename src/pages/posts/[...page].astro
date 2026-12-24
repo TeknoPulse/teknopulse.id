@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import PostRow from '../../components/PostRow.astro';
 import Pagination from '../../components/Pagination.astro';
+import { isIndexablePost } from '../../utils/posts';
 
 export const prerender = true;
 
@@ -10,7 +11,7 @@ export const prerender = true;
 // Route ini melayani tautan "Lihat Semua" di beranda & komponen lain (TEKAA-280).
 export async function getStaticPaths({ paginate }) {
   const posts = (await getCollection('posts'))
-    .filter((post) => !post.data.draft)
+    .filter(isIndexablePost)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   return paginate(posts, { pageSize: 12 });
@@ -19,8 +20,9 @@ export async function getStaticPaths({ paginate }) {
 const { page } = Astro.props;
 const isPaginated = page.currentPage > 1;
 const title = isPaginated ? `Semua Artikel — Halaman ${page.currentPage}` : 'Semua Artikel';
-const description =
-  'Arsip lengkap artikel TeknoPulse: berita teknologi, AI, gadget, dan panduan terbaru untuk pembaca Indonesia.';
+const description = isPaginated
+  ? `Halaman ${page.currentPage} arsip panduan TeknoPulse: artikel AI, otomasi, pemrograman, perangkat lunak, dan studi kasus untuk pembaca Indonesia.`
+  : 'Arsip lengkap panduan TeknoPulse tentang AI, otomasi, pemrograman, perangkat lunak, dan studi kasus praktis untuk pembaca Indonesia.';
 // Arsip kanonik harus bisa dirayapi: halaman ≥2 tetap index, follow dengan
 // judul unik dan canonical sendiri. Sebelumnya halaman ini noindex, sehingga
 // 82 dari 100 artikel hanya tertaut dari halaman yang tidak masuk indeks —

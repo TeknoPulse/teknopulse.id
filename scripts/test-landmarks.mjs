@@ -10,7 +10,6 @@ const paths = [
   '/category/',
   '/category/ai/',
   '/category/studi-kasus/',
-  '/category/studi-kasus/2/',
   '/tags/',
   '/tags/openai/',
   '/authors/',
@@ -47,8 +46,16 @@ test('listing page landmarks', async (t) => {
         'Expected the desktop masthead brand inside the banner'
       );
       if (path === '/') {
+        const h1 = main.getByRole('heading', { level: 1 });
+        assert.match(await h1.innerText(), /Panduan teknologi dan AI/);
+        assert.equal(
+          await h1.getByRole('link').count(),
+          0,
+          'Homepage H1 should be the site heading'
+        );
         const leadHref = await main
-          .getByRole('heading', { level: 1 })
+          .locator('.magazine-card--lead')
+          .getByRole('heading', { level: 2 })
           .getByRole('link')
           .getAttribute('href');
         const latest = main.locator('#recent-index');
@@ -98,8 +105,9 @@ test('listing page landmarks', async (t) => {
       if (path === '/category/studi-kasus/') {
         assert.match(await main.getByRole('heading', { level: 1 }).innerText(), /^Studi Kasus/);
         assert.equal(
-          await main.getByRole('link', { name: 'Ke halaman 2', exact: true }).getAttribute('href'),
-          '/category/studi-kasus/2/'
+          await main.getByRole('link', { name: 'Ke halaman 2', exact: true }).count(),
+          0,
+          'Studi Kasus should fit on one page after noindex posts are excluded'
         );
       }
     });

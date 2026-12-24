@@ -10,6 +10,7 @@ category: AI
 author: 'Tim Redaksi Teknopulse'
 draft: false
 coverImage: '../../assets/images/bedanya-ai-generatif-dan-ai-agent-16x9.png'
+coverImageAlt: 'Dua meja kerja berdampingan: satu dengan tablet dan foto cetak, satu lagi dengan monitor penuh sticky notes dan buku terbuka'
 format: panduan-pembaca
 faq:
   - question: 'Apa itu AI generatif?'

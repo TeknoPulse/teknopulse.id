@@ -45,6 +45,7 @@ const parseFrontmatter = (raw) => {
     publishedAt: field('publishedAt'),
     updatedAt: field('updatedAt'),
     draft: field('draft') === 'true',
+    noindex: field('noindex') === 'true',
     category: field('category') ? unquote(field('category')) : undefined,
     tags: tagsRaw
       ? tagsRaw
@@ -86,6 +87,9 @@ const buildLastmodMap = ({ postsDir, categoriesFile }) => {
     if (!ds || Number.isNaN(ms)) continue;
     const entry = { date: ds, ms };
     bump(`/posts/${slug}/`, entry);
+    // Listing publik hanya menampilkan artikel indexable, jadi lastmod
+    // rubrik/tag/beranda mengikuti artikel yang benar-benar tampil di sana.
+    if (fm.noindex) continue;
     if (fm.category) {
       bump(`/category/${catSlugs.get(fm.category) ?? fm.category.toLowerCase()}/`, entry);
     }

@@ -1,5 +1,5 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import { getImage, Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
@@ -9,7 +9,8 @@ import GiscusComments from './GiscusComments.astro';
 import { calculateReadingTime } from '../utils/readingTime';
 import { getAuthor, getAuthorUrl } from '../utils/authors';
 import { coverAlt } from '../utils/coverAlt';
-import { getAllCategories, getCategoryLabel, getCategoryUrl } from '../utils/categories';
+import { getCategoryLabel, getCategoryUrl } from '../utils/categories';
+import { getIndexableCategories } from '../utils/posts';
 import { getPostUrl, getTagUrl, slugifyTag } from '../utils/urls.mjs';
 import { hasManualSourcesSection, normalizeSources } from '../utils/sources';
 import { formatDate, formatShortDate } from '../utils/dates';
@@ -44,7 +45,9 @@ const tags = post.data.tags ?? [];
 
 const category = getCategoryLabel(post.data.category);
 const categoryUrl = getCategoryUrl(post.data.category);
-const categories = getAllCategories().sort((a, b) => a.label.localeCompare(b.label, 'id'));
+const categories = getIndexableCategories(await getCollection('posts')).sort((a, b) =>
+  a.label.localeCompare(b.label, 'id')
+);
 
 const heroCover = post.data.coverImage
   ? await getImage({

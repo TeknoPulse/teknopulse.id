@@ -16,6 +16,7 @@ tags:
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/bedah-pertumbuhan-fireworks-ai-1b-arr-16x9.png'
+coverImageAlt: 'Lorong pusat data dengan rak server di kiri-kanan dan kabel menggantung di langit-langit'
 source:
   - name: 'Fireworks AI — Series D Funding Announcement'
     url: 'https://fireworks.ai/blog/fireworks-series-d-funding'

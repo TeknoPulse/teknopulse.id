@@ -1,14 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
-import { getAllCategories, getCategoryUrl } from '../utils/categories';
+import { getCategoryUrl } from '../utils/categories';
+import { getIndexableCategories } from '../utils/posts';
 
-const publishedCategories = new Set(
-  (await getCollection('posts', ({ data }) => !data.draft)).map(({ data }) => data.category)
+const categories = getIndexableCategories(await getCollection('posts')).sort((a, b) =>
+  a.label.localeCompare(b.label, 'id')
 );
-const categories = getAllCategories()
-  .filter(({ name }) => publishedCategories.has(name))
-  .sort((a, b) => a.label.localeCompare(b.label, 'id'));
 ---
 
 <Layout

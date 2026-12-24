@@ -5,6 +5,7 @@ import { getCategoryUrl as categoryUrl } from '../../../utils/urls.mjs';
 import Layout from '../../../layouts/Layout.astro';
 import PostRow from '../../../components/PostRow.astro';
 import Pagination from '../../../components/Pagination.astro';
+import { getIndexableCategories, isIndexablePost } from '../../../utils/posts';
 
 export const prerender = true;
 
@@ -13,7 +14,7 @@ export const prerender = true;
 // canonical URL key (e.g. 'open-source'), not the raw enum value.
 export async function getStaticPaths({ paginate }) {
   const posts = (await getCollection('posts'))
-    .filter((post) => !post.data.draft)
+    .filter(isIndexablePost)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   return getAllCategories().flatMap((category) => {
@@ -36,12 +37,16 @@ const categoryName = categoryMeta?.label ?? category;
 const isPaginated = page.currentPage > 1;
 const isEmpty = categoryCount === 0;
 const title = isPaginated ? `${categoryName} — Halaman ${page.currentPage}` : categoryName;
-const description = `${categoryMeta?.description ?? `Berita dan artikel terbaru seputar ${categoryName}`}${
-  isPaginated ? ` — Halaman ${page.currentPage}.` : ''
-}`;
+const description = `${
+  categoryMeta?.metaDescription ??
+  categoryMeta?.description ??
+  `Panduan dan artikel TeknoPulse seputar ${categoryName} untuk pembaca Indonesia.`
+}${isPaginated ? ` Halaman ${page.currentPage}.` : ''}`;
 const robots = isPaginated || isEmpty ? 'noindex, follow' : 'index, follow';
 const startIndex = (page.currentPage - 1) * page.size;
-const otherCategories = getAllCategories().filter((item) => item.slug !== category);
+const otherCategories = getIndexableCategories(
+  (await getCollection('posts')).filter(isIndexablePost)
+).filter((item) => item.slug !== category);
 ---
 
 <Layout title={title} description={description} robots={robots} showBreadcrumbs={false}>

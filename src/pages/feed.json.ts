@@ -3,10 +3,11 @@ import { getCollection } from 'astro:content';
 import { site } from '../config';
 import { getCategoryLabel } from '../utils/categories';
 import { absolutizeFeedHtml } from '../utils/feed-html';
+import { isIndexablePost } from '../utils/posts';
 
 export async function GET() {
   const posts = (await getCollection('posts'))
-    .filter((post) => !post.data.draft)
+    .filter(isIndexablePost)
     .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 
   const container = await AstroContainer.create();

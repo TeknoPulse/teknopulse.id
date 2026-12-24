@@ -8,6 +8,7 @@ export interface Category {
   bgColor: string;
   hoverColor: string;
   description: string;
+  metaDescription: string;
 }
 
 export const categories: Record<string, Category> = {
@@ -19,6 +20,8 @@ export const categories: Record<string, Category> = {
     bgColor: 'hsl(270, 80%, 60% / 0.1)',
     hoverColor: 'hsl(270, 80%, 60% / 0.2)',
     description: 'Cara memakai alat AI untuk kerja dan belajar.',
+    metaDescription:
+      'Panduan praktis memakai alat AI untuk kerja dan belajar: memilih asisten, memahami batas versi gratis, dan mencoba langkah yang bisa diikuti sendiri.',
   },
   Developer: {
     name: 'Developer',
@@ -28,6 +31,8 @@ export const categories: Record<string, Category> = {
     bgColor: 'hsl(140, 70%, 45% / 0.1)',
     hoverColor: 'hsl(140, 70%, 45% / 0.2)',
     description: 'Panduan menulis kode dan memakai asisten AI dalam proyek perangkat lunak.',
+    metaDescription:
+      'Panduan pemrograman TeknoPulse: menulis kode, memakai asisten AI di proyek perangkat lunak, dan menguji hasil kerja dengan langkah yang bisa diulang.',
   },
   Software: {
     name: 'Software',
@@ -37,6 +42,8 @@ export const categories: Record<string, Category> = {
     bgColor: 'hsl(200, 80%, 55% / 0.1)',
     hoverColor: 'hsl(200, 80%, 55% / 0.2)',
     description: 'Panduan memasang patch, mengelola sertifikat, dan mengganti kredensial.',
+    metaDescription:
+      'Panduan perangkat lunak TeknoPulse: memasang patch, mengelola sertifikat, mengganti kredensial, dan menjaga aplikasi tetap aman dipakai sehari-hari.',
   },
   Automation: {
     name: 'Automation',
@@ -46,6 +53,8 @@ export const categories: Record<string, Category> = {
     bgColor: 'hsl(40, 85%, 55% / 0.1)',
     hoverColor: 'hsl(40, 85%, 55% / 0.2)',
     description: 'Cara mengotomatiskan tugas dengan n8n dan merancang alur kerja berbantuan AI.',
+    metaDescription:
+      'Panduan otomasi TeknoPulse: merancang alur kerja dengan n8n, menghubungkan layanan, dan memakai AI agar tugas berulang selesai lebih cepat dan rapi.',
   },
   Experiments: {
     name: 'Experiments',
@@ -56,6 +65,8 @@ export const categories: Record<string, Category> = {
     hoverColor: 'hsl(330, 75%, 60% / 0.2)',
     description:
       'Eksperimen dan proyek yang menggunakan teknologi secara langsung untuk melihat kemampuan dan keterbatasannya',
+    metaDescription:
+      'Kumpulan eksperimen TeknoPulse yang mencoba teknologi secara langsung untuk melihat kemampuan, batas, dan pelajaran praktis bagi pembaca Indonesia.',
   },
   Insights: {
     name: 'Insights',
@@ -66,6 +77,8 @@ export const categories: Record<string, Category> = {
     hoverColor: 'hsl(180, 70%, 50% / 0.2)',
     description:
       'Contoh penggunaan AI untuk berlatih keterampilan, membuat konten, dan menilai alat coding.',
+    metaDescription:
+      'Studi kasus TeknoPulse: contoh memakai AI untuk berlatih keterampilan, membuat konten, menilai alat coding, dan mengambil pelajaran yang bisa diterapkan.',
   },
 };
 

@@ -11,6 +11,7 @@ author: 'TeknoPulse Redaksi'
 draft: false
 noindex: true
 coverImage: '../../assets/images/ai-terbaik-untuk-coding-16x9.png'
+coverImageAlt: 'Meja kerja malam dengan dua monitor gelap, lampu meja menyala, keyboard, mug, dan papan catatan bertempel sticky notes'
 format: 'panduan-pembaca'
 faq:
   - question: 'Apa opsi gratis untuk mulai memakai AI saat coding?'

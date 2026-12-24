@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/chatgpt-gratis-tanpa-login-16x9.png'
+coverImageAlt: 'Laptop tertutup dan tumpukan buku di meja kayu perpustakaan, dengan rak buku dan jendela besar di latar belakang'
 format: 'panduan-pembaca'
 faq:
   - question: 'Apakah percakapan tanpa akun bisa dilanjutkan besok?'

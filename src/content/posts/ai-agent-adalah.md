@@ -10,6 +10,7 @@ category: AI
 author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/ai-agent-adalah-16x9.png'
+coverImageAlt: 'Laptop terbuka di meja kayu dekat jendela, dengan buku catatan berpenanda warna, mug keramik, dan klip kertas'
 format: 'panduan-pembaca'
 faq:
   - question: 'Apa bedanya AI agent dan chatbot biasa?'
