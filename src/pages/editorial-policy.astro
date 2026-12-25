@@ -1,0 +1,162 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Pedoman Editorial — TeknoPulse"
+  description="Pedoman editorial TeknoPulse: cara memilih topik, meriset dan menguji alat, memakai bantuan AI, memperbarui artikel, serta memisahkan konten dari iklan."
+  showBreadcrumbs={false}
+>
+  <main>
+    <header class="page-intro">
+      <div class="wrap pt-8 pb-7 sm:pt-12">
+        <p class="kicker text-cobalt">Redaksi <span class="mx-1.5 text-rule">/</span> Pedoman</p>
+        <div class="mt-2 flex flex-wrap items-end justify-between gap-6">
+          <h1
+            class="font-serif text-[clamp(2.8rem,8vw,6.2rem)] font-semibold leading-[0.8] tracking-headline"
+          >
+            Pedoman<span class="text-cobalt">.</span>
+          </h1>
+          <p class="max-w-sm pb-2 font-serif text-lg leading-snug text-ink-soft">
+            Cara kami memilih, meneliti, menguji, dan merawat panduan teknologi untuk pembaca
+            Indonesia.
+          </p>
+        </div>
+        <p class="kicker mt-5 border-t border-rule pt-3 text-ink-muted">
+          Berlaku sejak 25 Desember 2026
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap grid gap-12 py-10 sm:py-14 lg:grid-cols-12 lg:gap-0">
+      <article class="prose-news max-w-reading lg:col-span-8 lg:pr-12">
+        <p>
+          TeknoPulse menerbitkan panduan praktis tentang AI, perangkat lunak, otomasi, dan
+          pemrograman. Halaman ini menjelaskan standar yang kami pakai agar pembaca bisa menilai
+          sendiri apakah sebuah artikel layak diikuti.
+        </p>
+        <p>
+          Editor yang tercantum di banyak panduan memakai nama pena
+          <a href="/authors/ardani-farisy/">Ardani Farisy</a>. Artikel lain tetap memakai byline
+          <a href="/authors/redaksi-teknopulse/">TeknoPulse Redaksi</a>. Keduanya tunduk pada
+          pedoman yang sama.
+        </p>
+
+        <h2>Bagaimana topik dipilih dan dikurasi</h2>
+        <p>
+          Kami memilih topik yang membantu pembaca menyelesaikan pekerjaan nyata: memakai alat,
+          membandingkan paket, menyusun alur kerja, atau menghindari kesalahan yang mahal. Topik
+          berita hanya kami kembangkan menjadi panduan jika masih berguna setelah hari terbit.
+        </p>
+        <p>
+          Kurasi berjalan terus, bukan sekali unggah lalu ditinggal. Setiap pekan atau saat
+          ketentuan penyedia berubah, kami meninjau:
+        </p>
+        <ul>
+          <li>apakah langkah di artikel masih cocok dengan dokumentasi resmi;</li>
+          <li>apakah tautan sumber masih hidup dan mengarah ke halaman yang benar;</li>
+          <li>apakah artikel tipis perlu ditulis ulang, digabung, atau dikeluarkan dari indeks;</li>
+          <li>apakah ada pertanyaan pembaca yang berulang dan layak dijadikan panduan baru.</li>
+        </ul>
+        <p>
+          Kami menolak topik yang hanya mengulang siaran pers, menjanjikan hasil tanpa langkah, atau
+          tidak bisa dicek pembaca. Jika sebuah draf belum cukup dalam, artikel itu tetap draf atau
+          diberi tanda tidak diindeks sampai ditulis ulang.
+        </p>
+
+        <h2>Standar riset, pengujian, dan sumber primer</h2>
+        <p>
+          Klaim tentang fitur, kuota, harga, atau cara kerja alat harus merujuk sumber primer bila
+          tersedia: dokumentasi resmi, halaman bantuan, pengumuman penerbit, atau karya asli yang
+          dibahas. Liputan pihak ketiga hanya dipakai sebagai konteks, dan kami menandainya
+          terpisah.
+        </p>
+        <p>
+          Di halaman artikel, bagian <strong>Sumber</strong> muncul dari daftar rujukan di data artikel.
+          Entri bertanda <em>Sumber primer</em> ditampilkan lebih dulu. Semua tautan sumber dibuka di
+          tab baru. Jika badan artikel sudah memuat daftar sumber manual, bagian otomatis tidak digandakan,
+          tetapi rujukan tetap tercatat di data terstruktur halaman.
+        </p>
+        <p>Contoh cara bagian itu bekerja:</p>
+        <ul>
+          <li>
+            Panduan kuota merujuk FAQ resmi penyedia, bukan tangkapan layar akun yang tidak bisa
+            dicek ulang. Lihat
+            <a href="/posts/batas-pemakaian-ai-gratis/">batas pemakaian AI gratis</a>.
+          </li>
+          <li>
+            Jika redaksi belum menjalankan uji langsung, artikel menyatakannya. Pembaca lalu
+            mendapat rubrik atau skrip agar bisa menguji sendiri.
+          </li>
+          <li>
+            Angka penjualan, skor, atau kutipan dari penulis lain ditulis sebagai penuturan sumber,
+            bukan sebagai laporan yang kami audit.
+          </li>
+        </ul>
+        <p>
+          Pengujian langsung kami lakukan bila alatnya bisa dicoba tanpa data rahasia: menjalankan
+          skrip contoh, menelusuri menu resmi, atau membandingkan keluaran pada tugas yang sama.
+          Kami tidak mengarang angka benchmark, harga, tanggal, atau kutipan. Jika dokumentasi tidak
+          memberi jumlah pasti, artikel menandai kekosongan itu alih-alih menebak.
+        </p>
+
+        <h2>Transparansi pemakaian alat bantu AI</h2>
+        <p>
+          Alat AI boleh dipakai untuk merapikan catatan riset, menyusun kerangka, atau membuat draf
+          awal. Seleksi topik, pemeriksaan sumber, pengujian, penyuntingan, dan tanggung jawab akhir
+          tetap di editor manusia.
+        </p>
+        <ul>
+          <li>Draf AI tidak terbit tanpa tinjauan manusia.</li>
+          <li>Kutipan, angka, dan tautan dicek ke sumber aslinya sebelum artikel dianggap siap.</li>
+          <li>
+            Jika sebuah perbandingan hanya berdasarkan pengalaman kreator lain, artikel menyebut
+            bahwa itu bukan uji redaksi.
+          </li>
+          <li>
+            Kami tidak memakai foto wajah hasil generator untuk persona editor. Profil Ardani Farisy
+            memakai monogram.
+          </li>
+        </ul>
+        <p>
+          Pembaca berhak tahu kapan AI membantu proses. Yang tidak boleh terjadi adalah artikel yang
+          terdengar yakin padahal sumbernya tidak dicek.
+        </p>
+
+        <h2>Pembaruan, koreksi, dan independensi</h2>
+        <p>
+          Artikel yang berubah karena ketentuan penyedia, langkah yang usang, atau koreksi fakta
+          mendapat tanggal pembaruan. Tanggal terbit asli tetap ditampilkan agar pembaca bisa
+          membedakan kapan panduan pertama kali muncul.
+        </p>
+        <p>
+          Jika Anda menemukan kesalahan, kirim tautan artikel dan bagian yang perlu dicek melalui
+          halaman <a href="/contact/">Kontak</a>. Koreksi yang terbukti kami terapkan di artikel
+          yang sama, bukan dengan menghapus jejak tanpa penjelasan.
+        </p>
+        <p>
+          Keputusan editorial tidak dijual. Iklan, jika tampil, dipisahkan dari isi panduan. Kami
+          tidak menerima pembayaran untuk mengubah kesimpulan artikel atau menempatkan tautan
+          sponsor tanpa label yang jelas. Tautan afiliasi, bila suatu saat dipakai, harus
+          diungkapkan di artikel terkait.
+        </p>
+        <p>
+          Panduan ini bisa berubah jika proses redaksi berubah. Tanggal berlaku di atas menandai
+          versi yang sedang dipakai.
+        </p>
+      </article>
+
+      <aside class="lg:col-span-4 lg:border-l lg:border-rule lg:pl-10">
+        <div class="border-t border-rule pt-5">
+          <p class="font-serif text-xl leading-snug">Halaman terkait</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="/about/" class="hover:text-cobalt">Tentang TeknoPulse</a></li>
+            <li><a href="/authors/" class="hover:text-cobalt">Para penulis</a></li>
+            <li><a href="/authors/ardani-farisy/" class="hover:text-cobalt">Ardani Farisy</a></li>
+            <li><a href="/contact/" class="hover:text-cobalt">Kontak redaksi</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+</Layout>

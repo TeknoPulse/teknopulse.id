@@ -41,7 +41,8 @@ const categories = getIndexableCategories(await getCollection('posts')).sort((a,
         </p>
         <p>
           Fokus kami adalah panduan yang tetap berguna setelah diterbitkan: membantu pembaca memilih
-          alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri.
+          alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri. Kurasi
+          dilakukan manusia, dengan pengujian sebatas yang bisa dicek ulang.
         </p>
 
         <h2>Misi kami</h2>
@@ -54,6 +55,20 @@ const categories = getIndexableCategories(await getCollection('posts')).sort((a,
           kebutuhannya.
         </p>
 
+        <h2>Siapa yang menyusun panduan</h2>
+        <p>
+          Banyak panduan memakai nama pena editor
+          <a href="/authors/ardani-farisy/">Ardani Farisy</a>. Nama itu mewakili tanggung jawab
+          editorial, bukan profil selebritas. Avatarnya monogram, tanpa foto wajah. Artikel lain
+          tetap memakai byline
+          <a href="/authors/redaksi-teknopulse/">TeknoPulse Redaksi</a>.
+        </p>
+        <p>
+          Kami tidak mencantumkan gelar, nama kampus, atau riwayat kerja yang tidak bisa
+          dipertanggungjawabkan. Yang bisa dicek pembaca adalah langkah di artikel, tanggal
+          pembaruan, dan sumber yang dirujuk.
+        </p>
+
         <h2>Cara kami menyusun panduan</h2>
         <p>
           Kami mengutamakan langkah yang sudah dicoba dan merujuk pada sumber primer, seperti
@@ -62,6 +77,8 @@ const categories = getIndexableCategories(await getCollection('posts')).sort((a,
         </p>
         <p>
           AI membantu riset dan penulisan; setiap artikel harus ditinjau manusia sebelum terbit.
+          Rincian pemilihan topik, verifikasi sumber, koreksi, dan pemisahan iklan ada di
+          <a href="/editorial-policy/">pedoman editorial</a>.
         </p>
         <p>
           Jika Anda menemukan kesalahan atau informasi yang sudah tidak berlaku, beri tahu kami
@@ -89,6 +106,18 @@ const categories = getIndexableCategories(await getCollection('posts')).sort((a,
       </article>
 
       <aside class="lg:col-span-4 lg:border-l lg:border-rule lg:pl-10">
+        <div class="mt-8 border-t border-rule pt-5">
+          <p class="font-serif text-xl leading-snug">Standar redaksi</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+            Baca bagaimana topik dipilih, sumber dicek, dan kesalahan dikoreksi.
+          </p>
+          <a
+            href="/editorial-policy/"
+            class="kicker mt-3 inline-block text-cobalt hover:text-cobalt-dark"
+          >
+            Pedoman editorial →
+          </a>
+        </div>
         <div class="mt-8 border-t border-rule pt-5">
           <p class="font-serif text-xl leading-snug">Menemukan kesalahan?</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-muted">

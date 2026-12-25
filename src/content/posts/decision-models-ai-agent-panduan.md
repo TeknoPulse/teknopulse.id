@@ -44,7 +44,7 @@ faq:
 
 ## Mengapa Decision Models Muncul di Arsitektur Agen
 
-Sebagian besar langkah di dalam agen AI sebenarnya bukan tugas menulis paragraf panjang, melainkan **percabangan keputusan berulang**: memilih tool mana yang dipanggil, mengecek apakah keluaran terminal gagal, atau menyaring input yang melanggar kebijakan.
+Sebagian besar langkah di dalam agen AI sebenarnya bukan tugas menulis paragraf panjang, melainkan **percabangan keputusan berulang**: memilih tool mana yang dipanggil, mengecek apakah keluaran terminal gagal, atau menyaring input yang melanggar kebijakan. Jika Anda masih membedakan asisten yang hanya menjawab dari sistem yang menjalankan langkah, mulai dari [definisi AI agent](/posts/ai-agent-adalah/) dan [kapan memakai AI generatif atau AI agent](/posts/bedanya-ai-generatif-dan-ai-agent/).
 
 Ketika langkah-langkah percabangan itu dijalankan dengan LLM generatif penuh, sistem membayar dua hal yang tidak dibutuhkan: latensi generasi token berurutan dan biaya token output. Pada Oktober 2026, kategori **Decision Models** mencuat setelah beberapa penyedia — termasuk TypeSafe (Jev), OpenAI (Decisions API), Cloudflare (`clef-omni`), Microsoft (`Microsoft-Decision-1`), dan Perplexity (`pplx-decider`) — merilis model khusus untuk luaran bertipe dalam satu _forward pass_.
 
@@ -168,3 +168,5 @@ Tidak semua tim perlu langsung menambahkan model keputusan baru. Gunakan matriks
 - [ ] Siapkan 50–100 contoh input nyata berlabel (termasuk kasus ambigu) sebagai dataset uji internal.
 - [ ] Bandingkan **akurasi, latensi p95, dan total biaya per 1.000 keputusan** antara setup saat ini dan Decision Model pada dataset uji yang sama.
 - [ ] Kalibrasi ambang batas _confidence_ (misalnya 0,75–0,85) dan pastikan jalur fallback ke LLM generatif teruji saat API error.
+
+Jika langkah routing itu nanti dipanggil dari alur otomasi yang lebih panjang, pola pemicu dan eksekusi di [n8n untuk pemula](/posts/n8n-untuk-pemula/) membantu memisahkan keputusan dari aksi. Untuk fondasi LLM, RAG, dan agen, lihat juga [4 fondasi arsitektur AI](/posts/64-konsep-ai-software-engineer-bagian-1/).
