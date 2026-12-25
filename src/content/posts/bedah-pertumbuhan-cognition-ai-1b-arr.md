@@ -92,7 +92,7 @@ Untuk memilih asisten coding berdasarkan paket, bukan berdasarkan cerita pendana
 1. Pilih isu kecil: perbaiki validasi formulir atau tambah tes untuk masukan kosong.
 2. Tulis kriteria: hanya folder tertentu yang boleh berubah; tes lama harus tetap lulus.
 3. Kerjakan sekali tanpa agen, catat waktu dan kesulitan.
-4. Kerjakan sekali dengan agen, catat waktu menyiapkan konteks dan waktu review.
+4. Kembalikan repositori ke commit awal yang sama, atau pakai worktree terpisah dari commit itu. Baru kerjakan sekali dengan agen, lalu catat waktu menyiapkan konteks dan waktu review. Jangan memberi agen hasil langkah 3.
 5. Bandingkan diff. Jika agen menyentuh berkas di luar batas, uji itu gagal meski tes hijau.
 6. Tulis keputusan: lanjut uji terbatas, tahan, atau tolak. Jangan putuskan dari satu demo vendor.
 

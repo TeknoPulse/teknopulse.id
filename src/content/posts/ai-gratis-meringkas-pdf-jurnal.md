@@ -115,7 +115,7 @@ Jangan unggah naskah skripsi orang lain, data responden, atau draf yang belum te
 
 Pilih Gemini Notebook kalau kamu punya dokumen yang boleh diunggah dan siap membuka kutipan. Pilih baca manual kalau dokumen tidak lengkap, tidak terbaca, atau tidak boleh keluar dari perangkatmu.
 
-Jika kamu juga memakai Gemini untuk tugas lain, [halaman langganan Gemini Indonesia](/posts/chatgpt-vs-gemini-vs-claude-2026/) membantu memisahkan aplikasi Gemini dari alat riset berbasis sumber. Keduanya tidak otomatis punya batas dan perilaku yang sama.
+Jika kamu juga memakai Gemini untuk tugas lain, [perbandingan ChatGPT, Gemini, dan Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/) membantu menempatkan aplikasi Gemini di antara asisten chat. Gemini Notebook tetap alat terpisah: ia menjawab dari dokumen yang kamu unggah, dengan batas dan perilaku yang tidak otomatis sama dengan chat umum.
 
 ## Kesalahan yang sering terjadi
 
