@@ -148,7 +148,7 @@ Cara menjalankan uji tanpa mencampur hasil:
 
 ## 6. Prompt untuk tugas yang menyentuh berkas atau alat
 
-Jika Claude hanya menjawab dari teks yang Anda tempel, pembatas data sudah cukup. Jika ia bisa membuka email, dokumen, atau menjalankan langkah lanjutan, tambahkan urutan kerja:
+Jika Claude hanya menjawab dari teks yang Anda tempel, pembatas data dan aturan data-only mengurangi risiko, tetapi tidak menghilangkannya. Periksa jawaban terhadap sumber sebelum Anda bertindak berdasarkan jawaban itu. Jika ia bisa membuka email, dokumen, atau menjalankan langkah lanjutan, tambahkan urutan kerja:
 
 ```text
 Sebelum menulis draf:
