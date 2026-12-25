@@ -35,6 +35,11 @@ interface Props {
 }
 
 const { author, posts } = Astro.props;
+const avatarUrl = author.avatar ? new URL(author.avatar, site.url).href : undefined;
+const profileLinks = (author.links ?? []).map((link) => ({
+  ...link,
+  external: /^https?:\/\//.test(link.url),
+}));
 
 // JSON-LD Person untuk halaman profil
 const personLd = {
@@ -44,18 +49,15 @@ const personLd = {
   jobTitle: author.role,
   description: author.bio,
   url: new URL(`/authors/${author.slug}`, site.url).href,
-  ...(author.links && author.links.length > 0
-    ? { sameAs: author.links.map((link) => link.url) }
+  ...(avatarUrl ? { image: avatarUrl } : {}),
+  ...(profileLinks.some((link) => link.external)
+    ? { sameAs: profileLinks.filter((link) => link.external).map((link) => link.url) }
     : {}),
-  ...(posts.length > 0
-    ? {
-        worksFor: {
-          '@type': 'Organization',
-          name: site.name,
-          url: site.url,
-        },
-      }
-    : {}),
+  worksFor: {
+    '@type': 'Organization',
+    name: site.name,
+    url: site.url,
+  },
 };
 ---
 
@@ -64,22 +66,37 @@ const personLd = {
     <header class="page-intro">
       <div class="wrap pt-8 pb-7 sm:pt-12">
         <p class="kicker text-cobalt">Profil penulis</p>
-        <h1
-          class="mt-2 font-serif text-[clamp(2.6rem,6vw,4.6rem)] font-semibold leading-[0.9] tracking-headline"
-        >
-          {author.name}
-        </h1>
-        <p class="kicker mt-4 text-cobalt">{author.role}</p>
-        <p class="mt-4 max-w-2xl font-serif text-lg leading-snug text-ink-soft">{author.bio}</p>
+        <div class="mt-4 flex flex-wrap items-start gap-6">
+          {
+            author.avatar && (
+              <img
+                src={author.avatar}
+                alt={author.avatarAlt ?? `Avatar ${author.name}`}
+                width="96"
+                height="96"
+                class="h-24 w-24 rounded-2xl border border-rule"
+              />
+            )
+          }
+          <div class="min-w-0 flex-1">
+            <h1
+              class="font-serif text-[clamp(2.6rem,6vw,4.6rem)] font-semibold leading-[0.9] tracking-headline"
+            >
+              {author.name}
+            </h1>
+            <p class="kicker mt-4 text-cobalt">{author.role}</p>
+            <p class="mt-4 max-w-2xl font-serif text-lg leading-snug text-ink-soft">{author.bio}</p>
+          </div>
+        </div>
 
         {
-          author.links && author.links.length > 0 && (
+          profileLinks.length > 0 && (
             <div class="mt-5 flex flex-wrap gap-x-5 gap-y-2">
-              {author.links.map((link) => (
+              {profileLinks.map((link) => (
                 <a
                   href={link.url}
                   class="kicker text-ink-soft transition-colors hover:text-cobalt"
-                  rel="noopener noreferrer"
+                  rel={link.external ? 'noopener noreferrer' : undefined}
                 >
                   {link.label} →
                 </a>
@@ -87,6 +104,14 @@ const personLd = {
             </div>
           )
         }
+
+        <p class="mt-6 max-w-2xl text-sm leading-relaxed text-ink-muted">
+          Standar riset, pengujian, dan koreksi ada di
+          <a href="/editorial-policy/" class="text-cobalt hover:text-cobalt-dark">
+            pedoman editorial
+          </a>
+          .
+        </p>
       </div>
     </header>
 

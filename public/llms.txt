@@ -1,6 +1,6 @@
 # TeknoPulse
 
-> TeknoPulse adalah situs panduan teknologi dan AI praktis berbahasa Indonesia. Kami membantu pembaca memilih alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri untuk kerja, belajar, dan otomasi sehari-hari. Rubrik yang saat ini punya panduan terindeks: AI, Otomasi, Pemrograman, Perangkat Lunak, dan Studi Kasus. Artikel dibantu AI dan ditinjau editor manusia sebelum terbit.
+> TeknoPulse adalah situs panduan teknologi dan AI praktis berbahasa Indonesia. Kami membantu pembaca memilih alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri untuk kerja, belajar, dan otomasi sehari-hari. Rubrik yang saat ini punya panduan terindeks: AI, Otomasi, Pemrograman, Perangkat Lunak, dan Studi Kasus. Artikel dibantu AI dan ditinjau editor manusia sebelum terbit. Editor panduan memakai nama pena Ardani Farisy.
 
 Setiap panduan disusun agar tetap berguna setelah diterbitkan: langkah konkret, batasan yang perlu diketahui, dan rujukan ke sumber primer bila tersedia.
 
@@ -9,11 +9,13 @@ Setiap panduan disusun agar tetap berguna setelah diterbitkan: langkah konkret, 
 - [Beranda](https://teknopulse.id/)
 - [Semua artikel](https://teknopulse.id/posts/)
 - [Tentang](https://teknopulse.id/about/)
+- [Pedoman editorial](https://teknopulse.id/editorial-policy/)
 - [Kontak](https://teknopulse.id/contact/)
 - [Rubrik](https://teknopulse.id/category/)
 - [Topik](https://teknopulse.id/tags/)
 - [Direktori AI tools](https://teknopulse.id/ai-tools/)
 - [Penulis](https://teknopulse.id/authors/)
+- [Ardani Farisy](https://teknopulse.id/authors/ardani-farisy/)
 - [Kebijakan privasi](https://teknopulse.id/privacy-policy/)
 
 ## Rubrik
