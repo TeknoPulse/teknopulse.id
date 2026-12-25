@@ -43,7 +43,7 @@ test('old category URLs redirect directly to the renamed rubrics', async () => {
     ['pemrograman', true],
     ['eksperimen', false],
     ['studi-kasus', true],
-    ['perangkat-lunak', false],
+    ['perangkat-lunak', true],
   ]) {
     const path = `/category/${slug}/`;
     const target = await fetch(new URL(path, preview), { redirect: 'manual' });
@@ -54,7 +54,7 @@ test('old category URLs redirect directly to the renamed rubrics', async () => {
   const studiKasusPage2 = await fetch(new URL('/category/studi-kasus/2/', preview), {
     redirect: 'manual',
   });
-  assert.equal(studiKasusPage2.status, 404, '/category/studi-kasus/2/');
+  assert.equal(studiKasusPage2.status, 200, '/category/studi-kasus/2/');
   await studiKasusPage2.body.cancel();
   assert.equal(sitemapXml.includes('/category/studi-kasus/2/</loc>'), false);
 });

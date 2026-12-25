@@ -106,8 +106,8 @@ test('listing page landmarks', async (t) => {
         assert.match(await main.getByRole('heading', { level: 1 }).innerText(), /^Studi Kasus/);
         assert.equal(
           await main.getByRole('link', { name: 'Ke halaman 2', exact: true }).count(),
-          0,
-          'Studi Kasus should fit on one page after noindex posts are excluded'
+          1,
+          'Studi Kasus should paginate once rewritten Insights guides are indexable'
         );
       }
     });
