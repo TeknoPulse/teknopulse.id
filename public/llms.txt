@@ -1,6 +1,6 @@
 # TeknoPulse
 
-> TeknoPulse adalah situs panduan teknologi dan AI praktis berbahasa Indonesia. Kami membantu pembaca memilih alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri untuk kerja, belajar, dan otomasi sehari-hari. Rubrik yang saat ini punya panduan terindeks: AI, Otomasi, Pemrograman, dan Studi Kasus. Artikel dibantu AI dan ditinjau editor manusia sebelum terbit.
+> TeknoPulse adalah situs panduan teknologi dan AI praktis berbahasa Indonesia. Kami membantu pembaca memilih alat, memahami cara kerjanya, dan mengikuti langkah yang bisa dicoba sendiri untuk kerja, belajar, dan otomasi sehari-hari. Rubrik yang saat ini punya panduan terindeks: AI, Otomasi, Pemrograman, Perangkat Lunak, dan Studi Kasus. Artikel dibantu AI dan ditinjau editor manusia sebelum terbit.
 
 Setiap panduan disusun agar tetap berguna setelah diterbitkan: langkah konkret, batasan yang perlu diketahui, dan rujukan ke sumber primer bila tersedia.
 
@@ -21,6 +21,7 @@ Setiap panduan disusun agar tetap berguna setelah diterbitkan: langkah konkret, 
 - [AI](https://teknopulse.id/category/ai/)
 - [Otomasi](https://teknopulse.id/category/otomasi/)
 - [Pemrograman](https://teknopulse.id/category/pemrograman/)
+- [Perangkat Lunak](https://teknopulse.id/category/perangkat-lunak/)
 - [Studi Kasus](https://teknopulse.id/category/studi-kasus/)
 
 ## Panduan pilihan
@@ -34,6 +35,8 @@ Setiap panduan disusun agar tetap berguna setelah diterbitkan: langkah konkret, 
 - [n8n untuk Pemula: Otomasi Kerja Tanpa Kode](https://teknopulse.id/posts/n8n-untuk-pemula/)
 - [Cara Menggunakan ChatGPT untuk Kerja dan Belajar Sehari-hari](https://teknopulse.id/posts/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari/)
 - [Panduan Prompting Claude Opus 5.5](https://teknopulse.id/posts/panduan-prompting-claude-opus-55/)
+- [Panduan Keamanan Perangkat Lunak: Patch, Sertifikat, dan Kredensial](https://teknopulse.id/posts/keamanan-perangkat-lunak-ai-cve-panduan/)
+- [AI untuk Coding 2026: Perbandingan Fitur dan Paket](https://teknopulse.id/posts/ai-terbaik-untuk-coding/)
 
 ## Opsional
 

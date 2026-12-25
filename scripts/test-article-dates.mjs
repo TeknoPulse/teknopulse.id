@@ -7,7 +7,7 @@ const articles = [
   {
     slug: 'keamanan-perangkat-lunak-ai-cve-panduan',
     published: '2026-10-31T00:00:00.000Z',
-    updated: '2026-12-11T00:00:00.000Z',
+    updated: '2026-12-25T00:00:00.000Z',
   },
   {
     slug: 'prompt-chatgpt-bikin-ppt',
