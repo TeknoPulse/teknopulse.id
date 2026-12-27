@@ -176,7 +176,7 @@ function buildFrontmatter(
     updatedAt: publishDate,
     tags,
     category: item.category,
-    author: 'TeknoPulse Redaksi',
+    author: 'Ardani Farisy',
     draft: true,
     format: 'panduan-pembaca',
     // `source.url` harus URL valid di skema posts — kalau sumber tidak punya
