@@ -60,22 +60,22 @@ faq:
   - question: 'Apakah Open UI gratis dan berlisensi open-source?'
     answer: 'Repositori 21ar/open-ui bisa diakses gratis di GitHub, dan browsing di openui.lol gratis setelah login. Namun repositori ini tidak memiliki file LICENSE, jadi statusnya bukan open-source berlisensi permisif. Gunakan hanya untuk belajar pola interaksi, bukan menyalin aset atau desain.'
   - question: 'Kenapa tidak disarankan langsung git clone repo 21ar/open-ui?'
-    answer: 'Repositori ini memuat 2.475 file video MP4 dengan ukuran sekitar 4,83 GB dan working tree sekitar 11 GB. Lebih aman memakai git sparse checkout atau mengambil file spesifik saja sesuai panduan di AI.md.'
+    answer: 'Repositori ini memuat 2.475 file video MP4 dengan ukuran sekitar 4,83 GB, working tree sekitar 5,3 GB, dan total folder clone penuh termasuk `.git` sekitar 10,7 GB. Lebih aman memakai git sparse checkout atau mengambil file spesifik saja sesuai panduan di AI.md.'
   - question: 'Apakah Open UI resmi mendukung React Native, Flutter, atau Jetpack Compose?'
     answer: 'Di README.md dan AI.md, hanya pola netral-framework yang dibahas dan field Prompt di shots.json memakai SwiftUI. Adaptasi ke React Native, React + Framer Motion, Flutter, dan Jetpack Compose adalah panduan praktis berbasis pola interaksi yang sama.'
   - question: 'Berapa biaya akses MCP resmi di openui.lol?'
-    answer: 'Per 29 Desember 2026, endpoint MCP resmi openui.lol/api/mcp memerlukan paket Plus (normal $9,99/bulan, promo $4,99/bulan, 1.500 call/hari) atau Pro (normal $14,99/bulan, promo $7,49/bulan, 5.000 call/hari). Paket Free tidak mendapat kuota MCP.'
+    answer: 'Per 29 Desember 2026 (WITA), endpoint MCP resmi openui.lol/api/mcp memerlukan paket Plus (normal $9,99/bulan, promo $4,99/bulan, 1.500 call/hari) atau Pro (normal $14,99/bulan, promo $7,49/bulan, 5.000 call/hari). Paket Free tidak mendapat kuota MCP.'
   - question: 'Bagaimana status isu hak cipta dan Issue #6 di Open UI?'
-    answer: 'Pada 28 Desember 2026, seorang pengguna membuka Issue #6 yang menuduh konten video berasal dari 60fps.design dengan watermark dihapus. Hingga 29 Desember 2026, isu ini masih terbuka tanpa tanggapan maintainer, sehingga statusnya adalah tuduhan terbuka dan bukan vonis.'
+    answer: 'Pada 28 Desember 2026, seorang pengguna membuka Issue #6 yang menuduh konten video berasal dari 60fps.design dengan watermark dihapus. Hingga 29 Desember 2026 (WITA), isu ini masih terbuka tanpa tanggapan maintainer, sehingga statusnya adalah tuduhan terbuka dan bukan vonis.'
 ---
 
-**Open UI (`21ar/open-ui`)** adalah repositori GitHub berisi **2.475 rekaman interaksi antarmuka dari 503 aplikasi nyata** yang dipasangkan dengan file `DESIGN.md` dan `AI.md` agar bisa dipelajari oleh coding agent seperti Claude Code, Codex, dan Cursor. Dengan memberi rujukan pola gerak konkret sebelum agent menulis kode, kamu bisa mengurangi hasil animasi AI yang kaku atau generik. Seluruh data di panduan ini merujuk pada snapshot verifikasi tanggal **29 Desember 2026**.
+**Open UI (`21ar/open-ui`)** adalah repositori GitHub berisi **2.475 rekaman interaksi antarmuka dari 503 aplikasi nyata** yang dipasangkan dengan file `DESIGN.md` dan `AI.md` agar bisa dipelajari oleh coding agent seperti Claude Code, Codex, dan Cursor. Dengan memberi rujukan pola gerak konkret sebelum agent menulis kode, kamu bisa mengurangi hasil animasi AI yang kaku atau generik. Seluruh data di panduan ini merujuk pada snapshot verifikasi tanggal **29 Desember 2026 (WITA)**.
 
 ## Poin Penting
 
 - **Koleksi besar siap dibaca agent:** Di `library/index/*.json` tercatat 2.475 rekaman (2.177 Shots, 99 App Sites, 199 Motion), 503 aplikasi, 24 kategori, 116 filter, dan 124 motion tags.
 - **Standar resmi repo memakai 2 contoh pembanding:** Baik `README.md` maupun `AI.md` meminta agent memilih dua contoh relevan (satu yang paling mirip, satu yang menangani batasan berbeda), bukan menyalin satu aplikasi mentah-mentah.
-- **Jangan langsung `git clone` penuh:** Total file MP4 sekitar 4,83 GB dengan working tree mendekati 11 GB. Pakai sparse checkout atau ambil file per indeks (`guides/index.json`).
+- **Jangan langsung `git clone` penuh:** Total file MP4 sekitar 4,83 GB, working tree sekitar 5,3 GB, dan total folder clone penuh termasuk `.git` sekitar 10,7 GB. Pakai sparse checkout atau ambil file per indeks (`guides/index.json`).
 - **Akses galeri web dan MCP di `openui.lol`:** Browsing di web gratis setelah login, tetapi endpoint MCP resmi butuh paket Plus (normal $9,99/bulan, promo $4,99/bulan) atau Pro (normal $14,99/bulan, promo $7,49/bulan).
 - **Waspadai status lisensi dan Issue #6:** Repo tidak memiliki file `LICENSE` (`license: null`), ketentuan `openui.lol` melarang penyalinan massal aset, dan saat ini ada tuduhan terbuka di Issue #6 yang belum dibalas maintainer.
 
@@ -97,23 +97,23 @@ Pendekatan ini sejalan dengan disiplin [teknik tracer bullet untuk mengatasi AI 
 
 Selain repositori GitHub, tersedia juga galeri web di `openui.lol` yang dioperasikan oleh NRTH Inc. (Vancouver, Kanada). Perlu dicatat secara jujur, sumber publik yang diverifikasi tidak menyatakan secara eksplisit apakah `21ar` / Abhijeet Randhawa dan NRTH Inc. adalah entitas yang sama atau pihak terpisah, jadi jangan membuat asumsi di luar fakta tersebut.
 
-Halaman utama `openui.lol` menerapkan gerbang login (GitHub, Google, passkey, atau recovery code) dengan meta tag `noindex`, dan halaman Explore mencantumkan keterangan _"Sign in to browse every screen for free."_ Karena tampilan di balik login tidak diverifikasi dalam snapshot 29 Desember 2026, tabel berikut hanya membandingkan detail publik yang terkonfirmasi.
+Halaman utama `openui.lol` menerapkan gerbang login (GitHub, Google, passkey, atau recovery code) dengan meta tag `noindex`, dan halaman Explore mencantumkan keterangan _"Sign in to browse every screen for free."_ Karena tampilan di balik login tidak diverifikasi dalam snapshot 29 Desember 2026 (WITA), tabel berikut hanya membandingkan detail publik yang terkonfirmasi.
 
-| Aspek                    | Repo GitHub `21ar/open-ui`                                                 | Galeri & MCP `openui.lol` (NRTH Inc.)                                                      |
-| :----------------------- | :------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------- |
-| **Akses utama**          | Publik tanpa login di GitHub                                               | Wajib login (GitHub, Google, passkey, recovery code)                                       |
-| **Biaya browsing**       | Gratis                                                                     | Gratis di paket Free ($0)                                                                  |
-| **Akses MCP / API**      | Tidak ada endpoint hosted; tersedia opsi komunitas `khodossss/open-ui-mcp` | Endpoint resmi `openui.lol/api/mcp` khusus paket berbayar                                  |
-| **Harga paket Plus**     | Tidak berlaku                                                              | Normal $9,99/bulan, promo _"50% off for life"_ $4,99/bulan ($95,88/tahun), 1.500 call/hari |
-| **Harga paket Pro**      | Tidak berlaku                                                              | Normal $14,99/bulan, promo $7,49/bulan ($119,88/tahun), 5.000 call/hari (reset 00:00 UTC)  |
-| **Dukungan klien**       | Manual via Git, sparse checkout, atau fetch file                           | Disebut mendukung Claude Code, Codex, Cursor, dan klien MCP lain                           |
-| **Kebutuhan disk lokal** | Besar (~4,83 GB MP4; working tree ~11 GB jika clone penuh)                 | Tidak perlu clone video ke disk lokal                                                      |
+| Aspek                    | Repo GitHub `21ar/open-ui`                                                             | Galeri & MCP `openui.lol` (NRTH Inc.)                                                      |
+| :----------------------- | :------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------- |
+| **Akses utama**          | Publik tanpa login di GitHub                                                           | Wajib login (GitHub, Google, passkey, recovery code)                                       |
+| **Biaya browsing**       | Gratis                                                                                 | Gratis di paket Free ($0)                                                                  |
+| **Akses MCP / API**      | Tidak ada endpoint hosted; tersedia opsi komunitas `khodossss/open-ui-mcp`             | Endpoint resmi `openui.lol/api/mcp` khusus paket berbayar                                  |
+| **Harga paket Plus**     | Tidak berlaku                                                                          | Normal $9,99/bulan, promo _"50% off for life"_ $4,99/bulan ($95,88/tahun), 1.500 call/hari |
+| **Harga paket Pro**      | Tidak berlaku                                                                          | Normal $14,99/bulan, promo $7,49/bulan ($119,88/tahun), 5.000 call/hari (reset 00:00 UTC)  |
+| **Dukungan klien**       | Manual via Git, sparse checkout, atau fetch file                                       | Disebut mendukung Claude Code, Codex, Cursor, dan klien MCP lain                           |
+| **Kebutuhan disk lokal** | Besar (~4,83 GB MP4; working tree ~5,3 GB; total clone penuh termasuk `.git` ~10,7 GB) | Tidak perlu clone video ke disk lokal                                                      |
 
 Kalau kamu ingin tahu bagaimana coding agent memanfaatkan koneksi MCP untuk membaca sumber eksternal tanpa mengunduh seluruh repositori, kamu bisa membaca pengantar [cara kerja AI agent](/posts/ai-agent-adalah/). Sebagai catatan tambahan, jika kamu memilih MCP komunitas `khodossss/open-ui-mcp`, kode servernya sendiri berlisensi Apache-2.0, tetapi file `NOTICE` mereka secara tegas mengingatkan bahwa repositori upstream (`21ar/open-ui`) tidak mencantumkan lisensi.
 
 ## Cara Aman Mengambil Referensi Tanpa Memenuhi Disk
 
-Kesalahan paling umum saat mencoba `21ar/open-ui` adalah menjalankan `git clone https://github.com/21ar/open-ui.git` langsung di laptop. Dengan 2.475 file MP4 berukuran sekitar **4,83 GB** dan working tree mencapai **11 GB**, clone penuh akan memakan ruang penyimpanan dan bandwidth yang tidak perlu, apalagi kalau kamu hanya butuh melihat 2 contoh interaksi.
+Kesalahan paling umum saat mencoba `21ar/open-ui` adalah menjalankan `git clone https://github.com/21ar/open-ui.git` langsung di laptop. Dengan 2.475 file MP4 berukuran sekitar **4,83 GB**, working tree sekitar **5,3 GB**, dan total folder clone penuh termasuk `.git` sekitar **10,7 GB**, clone penuh akan memakan ruang penyimpanan dan bandwidth yang tidak perlu, apalagi kalau kamu hanya butuh melihat 2 contoh interaksi.
 
 Gunakan **sparse checkout** agar kamu hanya mengunduh panduan dan indeks JSON terlebih dahulu:
 
@@ -193,8 +193,8 @@ Animasi yang mulus di satu perangkat sering rusak di perangkat lain. Sebelum men
 
 Bagian ini penting dibaca sebelum kamu membawa Open UI ke alur kerja tim atau proyek komersial:
 
-- **Bukan open-source berlisensi permisif:** Meskipun namanya "Open UI", repositori `21ar/open-ui` tidak memiliki file `LICENSE` atau `COPYING` (`license: null` di GitHub API per 29 Desember 2026). Dalam hukum hak cipta standar, repositori tanpa lisensi berarti hak cipta default tetap melekat dan tidak ada izin distribusi ulang atau penggunaan komersial atas isi repositori tersebut.
+- **Bukan open-source berlisensi permisif:** Meskipun namanya "Open UI", repositori `21ar/open-ui` tidak memiliki file `LICENSE` atau `COPYING` (`license: null` di GitHub API per 29 Desember 2026 (WITA)). Dalam hukum hak cipta standar, repositori tanpa lisensi berarti hak cipta default tetap melekat dan tidak ada izin distribusi ulang atau penggunaan komersial atas isi repositori tersebut.
 - **Batasan ketentuan `openui.lol`:** Ketentuan di `openui.lol/terms` (28 Desember 2026) dan halaman `/removal` (26 Desember 2026) melarang penyalinan massal (_bulk copy_), penjualan ulang (_resell_), atau membangun koleksi pesaing. Mereka juga menyatakan dengan jelas: _"App names, logos, artwork and interfaces shown in the library belong to their owners. We don't claim to own them and can't give you permission to use them."_ Permintaan penghapusan konten diarahkan ke `support@openui.lol`.
-- **Tuduhan terbuka di Issue #6:** Pada 28 Desember 2026 pukul 22:20 WITA, akun `mkccl` membuka [Issue #6 di repositori 21ar/open-ui](https://github.com/21ar/open-ui/issues/6) dengan tuduhan _"Content appears to be copied from 60fps.design with the watermark removed"_. Sebagai konteks teknis yang tercatat di repositori, `tools/README.md` memang menulis: _"The Shots and App Sites MP4s were encoded from full-size originals using H.264 at CRF 16. The marked corner was replaced in each decoded frame with nearby background pixels."_ Di sisi lain, ketentuan layanan `60fps.design/terms` (21 November 2026) melarang mirroring/re-hosting dan penghapusan atribusi atau watermark. Hingga snapshot 29 Desember 2026, Issue #6 masih berstatus terbuka dengan 0 komentar dan belum ada tanggapan dari maintainer. Oleh karena itu, statusnya saat ini adalah **tuduhan terbuka, bukan vonis**.
+- **Tuduhan terbuka di Issue #6:** Pada 28 Desember 2026 pukul 22:20 WITA, akun `mkccl` membuka [Issue #6 di repositori 21ar/open-ui](https://github.com/21ar/open-ui/issues/6) dengan tuduhan _"Content appears to be copied from 60fps.design with the watermark removed"_. Sebagai konteks teknis yang tercatat di repositori, `tools/README.md` memang menulis: _"The Shots and App Sites MP4s were encoded from full-size originals using H.264 at CRF 16. The marked corner was replaced in each decoded frame with nearby background pixels."_ Di sisi lain, ketentuan layanan `60fps.design/terms` (21 November 2026) melarang mirroring/re-hosting dan penghapusan atribusi atau watermark. Hingga snapshot 29 Desember 2026 (WITA), Issue #6 masih berstatus terbuka dengan 0 komentar dan belum ada tanggapan dari maintainer. Oleh karena itu, statusnya saat ini adalah **tuduhan terbuka, bukan vonis**.
 
 Dengan kondisi tersebut, langkah paling aman bagi developer adalah memperlakukan Open UI sebatas **referensi studi pola interaksi**. Jangan menyalin aset, tangkapan layar, atau desain aplikasi referensi ke produkmu, dan jangan menyertakan file dari repo `21ar/open-ui` ke dalam repositori proyek produksi.
