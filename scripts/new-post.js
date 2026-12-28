@@ -39,7 +39,7 @@ publishedAt: ${publishedAt}
 updatedAt: ${publishedAt}
 tags: ["tag1", "tag2"]
 category: ${category}
-author: "TeknoPulse Redaksi"
+author: "Ardani Farisy"
 draft: true
 # coverImage: "../../assets/images/${slug}-16x9.png" # wajib sebelum draft: false (PNG 1280×720, unik per artikel)
 # coverImageAlt: "Deskripsi isi gambar cover" # opsional; kalau kosong template pakai title
