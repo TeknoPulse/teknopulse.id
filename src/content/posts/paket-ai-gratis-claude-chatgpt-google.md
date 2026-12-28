@@ -2,12 +2,12 @@
 title: 'Claude Ultra, ChatGPT Pro, Google AI Plus Gratis $0: Cara Daftar'
 slug: 'paket-ai-gratis-claude-chatgpt-google'
 summary: 'Tiga program resmi dari Anthropic, OpenAI, dan Google memberi Claude Ultra 6 bulan, ChatGPT Pro 6 bulan, dan Google AI Plus 12 bulan tanpa biaya. Ini syarat, tautan langsung tanpa gate, dan catatan perpanjangan otomatisnya.'
-metaDescription: 'Claude Ultra 6 bulan, ChatGPT Pro 6 bulan, dan Google AI Plus 12 bulan untuk mahasiswa: cek syarat, cara daftar, dan tautan langsung tanpa gate.'
+metaDescription: 'Claude Ultra dan ChatGPT Pro 6 bulan untuk maintainer serta kontributor open source. Google AI Plus 12 bulan hanya untuk mahasiswa. Cek syaratnya.'
 publishedAt: 2026-12-27T06:00:00+07:00
-updatedAt: 2026-12-27T06:00:00+07:00
+updatedAt: 2026-12-28T06:00:00+07:00
 tags: ['AI gratis', 'Claude', 'ChatGPT', 'Gemini', 'Google AI Plus', 'Open Source']
 category: AI
-author: 'TeknoPulse Redaksi'
+author: 'Ardani Farisy'
 draft: false
 coverImage: '../../assets/images/paket-ai-gratis-claude-chatgpt-google-16x9.png'
 coverImageAlt: 'Tiga kartu pass Claude Ultra, ChatGPT Pro, dan Google AI Plus dengan gembok terbuka di samping headline gratis $0'
@@ -69,7 +69,7 @@ source:
 
 Claude Ultra, ChatGPT Pro, dan Google AI Plus bisa didapat tanpa biaya lewat tiga program resmi: Claude for Open Source (6 bulan), Codex for Open Source (6 bulan), dan penawaran pelajar Google One (12 bulan). Artikel ini merangkum siapa yang berhak, syaratnya, dan tautan langsung ke halaman resmi — tanpa gate.
 
-**Halaman resmi dicek: 27 Desember 2026.** Syarat, kuota, dan tanggal promo bisa berubah kapan saja. Cocokkan kembali di tautan resmi sebelum mengirim pendaftaran. Semua tautan di artikel ini langsung menuju halaman penyelenggara; tidak ada langkah berbagi link atau mengikuti akun.
+**Halaman resmi dicek: 28 Desember 2026.** Syarat, kuota, dan tanggal promo bisa berubah kapan saja. Cocokkan kembali di tautan resmi sebelum mengirim pendaftaran. Semua tautan di artikel ini langsung menuju halaman penyelenggara; tidak ada langkah berbagi link atau mengikuti akun.
 
 ![Tiga kartu penawaran AI gratis $0: Claude Ultra 6 bulan lewat Claude for Open Source, ChatGPT Pro 6 bulan lewat Codex for Open Source, dan Google AI Plus 12 bulan lewat Google One student offer](../../assets/images/paket-ai-gratis-claude-chatgpt-google-kartu-16x9.png)
 
@@ -97,7 +97,7 @@ Kalau kriteria di atas tidak pas persis tetapi proyekmu dipakai luas, Anthropic 
 
 ## Codex for Open Source: 6 bulan ChatGPT Pro
 
-OpenAI memilih maintainer proyek open source lewat program Codex for Open Source. Maintainer terpilih mendapat 6 bulan ChatGPT Pro (termasuk Codex) dan akses bersyarat ke kredit API Codex Security untuk coding, otomatisasi maintainer, rilis, dan pekerjaan inti open source.
+OpenAI memilih maintainer proyek open source lewat program Codex for Open Source. Maintainer terpilih mendapat tiga manfaat terpisah: 6 bulan ChatGPT Pro (termasuk Codex), akses bersyarat ke Codex Security, dan kredit API untuk coding, otomatisasi maintainer, alur rilis, serta pekerjaan inti open source.
 
 Formulirnya meminta nama depan dan belakang, email yang terkait dengan akun ChatGPT, URL profil publik (misalnya GitHub) yang sudah disetel publik, URL repo publik, dan peranmu (primary maintainer atau core maintainer). Peninjauan dilakukan bergulir, dan pelamar terpilih dihubungi lewat email. Daftar di [openai.com/form/codex-for-oss](https://openai.com/form/codex-for-oss/).
 
@@ -110,7 +110,17 @@ Google One student offer memberikan uji coba Google AI Plus (penyimpanan 400 GB)
 - Memakai Akun Google pribadi, bukan akun kampus.
 - Memiliki akun Google Payments dengan metode pembayaran yang memenuhi syarat saat mendaftar.
 
-Kalau kamu meng-upgrade ke langganan berbayar selama masa uji coba, kamu tidak bisa lagi mendapat penawaran uji coba ini. Setelah 12 bulan, langganan otomatis pindah ke Google AI Plus berbayar reguler kecuali dibatalkan atau persetujuan diwajibkan hukum setempat. Daftar di [one.google.com/ai-student](https://one.google.com/ai-student); detail syaratnya ada di [halaman bantuan Google One](https://support.google.com/googleone/answer/17422238?hl=id).
+Kalau kamu meng-upgrade ke langganan berbayar selama masa uji coba, kamu tidak bisa lagi mendapat penawaran uji coba ini. Setelah 12 bulan, langganan otomatis pindah ke Google AI Plus berbayar reguler kecuali dibatalkan atau persetujuan diwajibkan hukum setempat.
+
+**Peringatan:** mendaftar penawaran pelajar Google AI Plus saat masih memakai uji coba diperpanjang Google One yang lain akan membatalkan penawaran yang sedang aktif. Sisa manfaat uji coba lama ikut hilang, lalu akun beralih ke penawaran baru.
+
+Langkah daftar:
+
+1. Buka [one.google.com/ai-student](https://one.google.com/ai-student) dengan Akun Google pribadi yang akan dipakai untuk klaim.
+2. Pilih penawaran pelajar, lalu verifikasi status mahasiswa lewat SheerID.
+3. Selesaikan alur langganan, termasuk menambahkan metode pembayaran yang memenuhi syarat jika belum ada.
+
+Detail syaratnya ada di [halaman bantuan Google One](https://support.google.com/googleone/answer/17422238?hl=id).
 
 ## GitHub Copilot Student: gratis selama masih terverifikasi
 
@@ -126,9 +136,9 @@ Ada dua catatan penting. Pertama, ketentuan resmi melarang menjual pass atau tau
 
 ## GPT-6 Astra dan GPT-Ada: dua hal berbeda
 
-**GPT-6 Astra** tersedia sebagai chatbot gratis di [miniapps.ai](https://miniapps.ai/gpt-6-astra). Miniapps.ai adalah aplikasi pihak ketiga yang memakai model OpenAI, bukan penawaran resmi OpenAI. Kamu perlu masuk akun untuk chat dan bisa ada batas pemakaian; jangan pernah memasukkan password ChatGPT atau data pribadi di sana.
+**GPT-6 Astra** di [miniapps.ai](https://miniapps.ai/gpt-6-astra) bukan penawaran resmi OpenAI. Situs itu aplikasi pihak ketiga yang memakai model OpenAI; kamu harus masuk akun, dan pemakaiannya bisa dibatasi. Jangan memasukkan password ChatGPT atau kode verifikasi di sana.
 
-**GPT-Ada** belum dibuka untuk publik. OpenAI hanya mengundang perusahaan dan organisasi riset terpilih lewat program [OpenAI Voyager](https://openai.com/index/voyager/). Kalau kamu melihat halaman yang menjual akses GPT-Ada, itu bukan jalur resmi.
+**GPT-Ada** belum dibuka untuk publik. OpenAI hanya mengundang perusahaan dan organisasi riset terpilih lewat [OpenAI Voyager](https://openai.com/index/voyager/). Halaman yang menjual akses GPT-Ada bukan jalur resmi.
 
 ## Paket gratis yang bisa langsung dipakai
 
@@ -143,6 +153,7 @@ Bandingkan batas pemakaian ketiganya di [Batas Pemakaian Gratis Tiap Tool AI Pop
 ## Sebelum mendaftar
 
 - **Waspadai perpanjangan otomatis.** Google AI Plus 12 bulan beralih ke langganan berbayar setelah masa uji coba; guest pass Claude Pro berlanjut sebagai Pro berbayar setelah 7 hari; paket berbayar lama di Claude for Open Source berlanjut jika kamu punya. Pasang pengingat sebelum tanggal berakhir.
+- **Uji coba Google One lain bisa batal.** Mendaftar penawaran pelajar Google AI Plus saat masih memakai uji coba diperpanjang Google One membatalkan penawaran yang sedang aktif.
 - **Cek domain sebelum login.** Tautan resmi di artikel ini mengarah ke claude.com, openai.com, google.com, github.com, dan anthropic.com. Jangan masukkan password atau kode OTP ke halaman lain yang mengaku program yang sama.
 - **Pakai akun yang sesuai.** OpenAI meminta email yang terkait dengan akun ChatGPT; Google meminta Akun Google pribadi, bukan akun kampus.
-- **Cek ulang syaratnya.** Tanggal dan ketentuan di artikel ini dicek pada 27 Desember 2026 dan bisa berubah kapan saja.
+- **Cek ulang syaratnya.** Tanggal dan ketentuan di artikel ini dicek pada 28 Desember 2026 dan bisa berubah kapan saja.
