@@ -16,6 +16,7 @@ tags:
   - Startups
 author: 'TeknoPulse Redaksi'
 draft: false
+noindex: true
 coverImage: '../../assets/images/game-escape-room-rumah-visi-ai-16x9.png'
 coverImageAlt: 'Meja kayu berdebu di loteng bertiang kayu dengan lentera lilin menyala, gembok kuningan, dan lingkar kunci antik'
 source:
