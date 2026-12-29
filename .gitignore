@@ -28,6 +28,9 @@ pnpm-debug.log*
 # Vercel deployment cache
 .vercel
 
+# Wrangler local Pages dev
+.wrangler/
+
 # covers.mjs artifacts (plan/state)
 covers*.json
 # IDE/agent-specific

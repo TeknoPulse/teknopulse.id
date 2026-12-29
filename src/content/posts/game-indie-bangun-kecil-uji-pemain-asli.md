@@ -61,7 +61,7 @@ Menurut Lee, sinyal bahwa hook-nya kena terlihat dari orang asing yang berhenti 
 
 Lee memberikan lima saran praktis untuk menguji lewat media sosial:
 
-- **Tampilkan gameplay, bukan logo.** Tidak ada yang peduli pada title screen atau studio splash. Mulai dari payoff: merge, ledakan, combo chain, atau reveal. Jika dua detik pertama tidak menarik, orang sudah menggulir lewat. Untuk merapikan kalimat pembuka klip, lihat [formula hook untuk klip promosi game di media sosial](/posts/5-formula-hook-copywriting-menghasilkan-penjualan/).
+- **Tampilkan gameplay, bukan logo.** Tidak ada yang peduli pada title screen atau studio splash. Mulai dari payoff: merge, ledakan, combo chain, atau reveal. Jika dua detik pertama tidak menarik, orang sudah menggulir lewat. Untuk merapikan caption klip, Anda bisa menyesuaikan [formula hook copywriting umum](/posts/5-formula-hook-copywriting-menghasilkan-penjualan/) untuk trailer game.
 - **Unggah versi yang masih jelek.** Menunggu art selesai hanya menunda momen mengetahui apakah loop-nya jalan. Pemain bisa memaafkan grafis placeholder; mereka tidak akan betah menonton sesuatu yang membosankan.
 - **Ajukan pertanyaan spesifik.** “What do you think?” cenderung sunyi. “Should the cat evolve or multiply?” mendapat balasan karena ada hal konkret untuk dipegang.
 - **Abaikan metrik kosmetik.** Suka terasa menyenangkan, tetapi hampir tidak berkorelasi dengan unduhan. Perhatikan watch-through klip, bookmark, share, dan balasan yang bertanya di mana bisa bermain.
