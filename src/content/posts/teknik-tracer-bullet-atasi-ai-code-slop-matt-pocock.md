@@ -4,7 +4,7 @@ slug: 'teknik-tracer-bullet-atasi-ai-code-slop'
 summary: 'Mengapa coding agent sering menghasilkan tumpukan kode horizontal yang gagal jalan, dan bagaimana irisan vertikal (tracer bullet) plus contoh tes E2E Node.js mencegahnya.'
 metaDescription: 'Cara mengatasi AI code slop dengan teknik tracer bullet dari The Pragmatic Programmer: buat irisan vertikal end-to-end plus contoh tes Node.js.'
 publishedAt: 2026-10-16
-updatedAt: 2026-12-25
+updatedAt: 2026-12-29
 category: Developer
 tags:
   - AI Coding
@@ -103,7 +103,7 @@ Siklus kerjanya empat langkah:
 1. Bangun **satu** jalur mini yang menyentuh input, validasi, dan penyimpanan nyata.
 2. Jalankan tes end-to-end otomatis segera setelah jalur pertama selesai.
 3. Perbaiki ketidaksesuaian kontrak data atau environment sedini mungkin.
-4. Setelah hijau, baru perluas ke endpoint lain, auth, pagination, atau tampilan UI tambahan.
+4. Setelah hijau, baru perluas ke endpoint lain, auth, pagination, atau tampilan UI tambahan. Sebelum menerima perluasan UI dari coding agent, jalankan [checklist uji UI sebelum merge hasil coding agent](/posts/open-ui-referensi-animasi-coding-agent/).
 
 Matt Pocock juga menekankan langkah berikutnya: setelah satu irisan teruji, pindah ke irisan berikutnya dengan konteks yang segar. Itu mencegah agen menumpuk asumsi dari fitur yang belum selesai.
 

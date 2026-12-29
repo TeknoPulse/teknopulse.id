@@ -4,7 +4,7 @@ slug: 'cara-bayar-chatgpt-gopay-dana'
 summary: 'Cara bayar ChatGPT pakai GoPay atau DANA di Indonesia, metode yang tersedia di Android, iPhone, dan web, serta langkah saat pembayaran gagal.'
 metaDescription: 'Bayar ChatGPT pakai GoPay atau DANA di Indonesia. Cek opsi di Android, iPhone, dan web, cara melihat harga rupiah, dan solusi pembayaran gagal.'
 publishedAt: 2026-09-16T07:00:00+07:00
-updatedAt: 2026-12-13T06:25:00+07:00
+updatedAt: 2026-12-29
 tags: ['ChatGPT', 'tutorial']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -95,4 +95,4 @@ Pilih paket di perangkat yang akan kamu pakai untuk membeli. Baca **total dalam 
 
 Untuk tagihan atau transaksi yang belum jelas, mulai dari penyedia yang tercantum pada bukti pembayaran: Google Play, Apple, atau OpenAI untuk pembelian di web. Jika toko mencatat pembayaran berhasil tetapi paket belum muncul setelah kamu memeriksa akun, hubungi bantuan OpenAI untuk masalah akses ke paket. Jangan bagikan PIN, kode OTP, atau nomor kartu lengkap.
 
-Kalau belum yakin perlu langganan, lihat dulu [perbandingan versi gratis dan harga tiap tool AI](/posts/ai-terbaik-2026/) dan [apa yang bisa dilakukan di ChatGPT gratis tanpa login](/posts/chatgpt-gratis-tanpa-login/). Ringkasan batas gratis tiap tool, termasuk ChatGPT, Gemini, dan Claude, ada di [batas pemakaian gratis tool AI populer](/posts/batas-pemakaian-ai-gratis/); untuk sebagian penyedia angkanya tidak dipublikasikan.
+Kalau belum yakin perlu langganan, lihat dulu [perbandingan versi gratis dan harga tiap tool AI](/posts/ai-terbaik-2026/) dan [apa yang bisa dilakukan di ChatGPT gratis tanpa login](/posts/chatgpt-gratis-tanpa-login/). Ringkasan batas gratis tiap tool, termasuk ChatGPT, Gemini, dan Claude, ada di [batas pemakaian gratis tool AI populer](/posts/batas-pemakaian-ai-gratis/); untuk sebagian penyedia angkanya tidak dipublikasikan. Maintainer open source juga bisa mengecek [syarat ChatGPT Pro gratis 6 bulan lewat Codex for Open Source](/posts/paket-ai-gratis-claude-chatgpt-google/) sebelum membayar paket Pro.

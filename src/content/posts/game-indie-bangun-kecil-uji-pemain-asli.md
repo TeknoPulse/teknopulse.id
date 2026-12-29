@@ -4,6 +4,7 @@ slug: 'game-indie-bangun-kecil-uji-pemain-asli'
 summary: 'Leo Lee membedah cara menguji ide game indie sejak awal: buat game mungil yang selesai, unggah klip mentah ke media sosial, baca sinyalnya, lalu putuskan untuk scale atau membuangnya.'
 metaDescription: 'Cara menguji ide game indie sejak awal: bangun game kecil yang selesai, uji ke pemain asli lewat media sosial, baca sinyalnya, lalu scale atau buang.'
 publishedAt: 2026-12-25T07:00:00+07:00
+updatedAt: 2026-12-29
 category: Insights
 tags:
   - Game Indie
@@ -60,7 +61,7 @@ Menurut Lee, sinyal bahwa hook-nya kena terlihat dari orang asing yang berhenti 
 
 Lee memberikan lima saran praktis untuk menguji lewat media sosial:
 
-- **Tampilkan gameplay, bukan logo.** Tidak ada yang peduli pada title screen atau studio splash. Mulai dari payoff: merge, ledakan, combo chain, atau reveal. Jika dua detik pertama tidak menarik, orang sudah menggulir lewat.
+- **Tampilkan gameplay, bukan logo.** Tidak ada yang peduli pada title screen atau studio splash. Mulai dari payoff: merge, ledakan, combo chain, atau reveal. Jika dua detik pertama tidak menarik, orang sudah menggulir lewat. Untuk merapikan kalimat pembuka klip, lihat [formula hook untuk klip promosi game di media sosial](/posts/5-formula-hook-copywriting-menghasilkan-penjualan/).
 - **Unggah versi yang masih jelek.** Menunggu art selesai hanya menunda momen mengetahui apakah loop-nya jalan. Pemain bisa memaafkan grafis placeholder; mereka tidak akan betah menonton sesuatu yang membosankan.
 - **Ajukan pertanyaan spesifik.** “What do you think?” cenderung sunyi. “Should the cat evolve or multiply?” mendapat balasan karena ada hal konkret untuk dipegang.
 - **Abaikan metrik kosmetik.** Suka terasa menyenangkan, tetapi hampir tidak berkorelasi dengan unduhan. Perhatikan watch-through klip, bookmark, share, dan balasan yang bertanya di mana bisa bermain.
@@ -103,7 +104,7 @@ Selera, tulis Lee, adalah soal membuat pilihan yang keras kepala: palet tertentu
 
 Agar kerangka Lee bisa diuji tanpa proyek raksasa, TeknoPulse merangkumnya menjadi urutan berikut:
 
-1. **Tulis satu kalimat hook dan satu core loop.** Batasi prototipe dua minggu; targetnya bukan game lengkap, melainkan jawaban apakah loop-nya menyenangkan.
+1. **Tulis satu kalimat hook dan satu core loop.** Batasi prototipe dua minggu; targetnya bukan game lengkap, melainkan jawaban apakah loop-nya menyenangkan. Kalau Anda ingin menahan diri sebelum memperbesar produksi, pakai juga [templat validasi produk sederhana sebelum diperbesar](/posts/solusi-sederhana-selalu-menang-pdf-gumroad/).
 2. **Buat versi kasar tiga hingga lima menit yang bisa dimainkan sampai selesai.** Fokus pada satu momen paling memuaskan; jangan menunda hanya karena art belum rapi.
 3. **Rekam dua atau tiga klip sepuluh detik.** Pilih momen dengan payoff paling jelas, lalu tambahkan keterangan singkat yang menjelaskan konteks tanpa melebih-lebihkan.
 4. **Unggah dengan satu pertanyaan spesifik.** Misalnya, “Apakah Anda lebih suka karakter ini berevolusi atau berlipat ganda?” Catat siapa yang meminta tautan, menyimpan, membagikan, atau berdebat di balasan — bukan hanya jumlah suka.

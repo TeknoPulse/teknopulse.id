@@ -3,7 +3,7 @@ title: 'Physical AI untuk Robotika Industri: Pelajaran Dari Standard Bots Bangun
 summary: 'Mengapa robot pabrik membutuhkan model persepsi kecil + kontrol gerak deterministik dan inferensi edge, lengkap dengan simulasi safety gate Python yang bisa dijalankan dan matriks kapan arsitektur ini cocok.'
 metaDescription: 'Pelajari Physical AI dari Standard Bots: pisah persepsi AI dan kontrol deterministik, hasil simulasi safety gate Python, dan kapan cocok dipakai.'
 publishedAt: 2026-10-11
-updatedAt: 2026-12-11
+updatedAt: 2026-12-29
 tags: ['ai', 'physical-ai', 'robotika-industri', 'edge-ai', 'manufaktur', 'standard-bots']
 category: 'Automation'
 readingTime: 12
@@ -141,6 +141,8 @@ Arsitektur _edge perception + deterministic control_ bukan jawaban universal unt
 | Jalur produksi kaku (posisi komponen selalu identik 100%) | **Tidak perlu AI**                 | PLC + sensor fotoelektrik / program robot klasik (lebih murah)   |
 | Lingkungan rumah/publik sangat tak terstruktur (humanoid) | **Belum cukup hanya model kecil**  | Masih butuh penalaran multimodal & riset keselamatan lebih luas  |
 | UMKM/bengkel volume rendah dengan variasi produk tiap jam | **Sering tidak balik modal**       | Fokus ke jig mekanis sederhana + inspeksi kamera berbasis aturan |
+
+Kalau yang Anda bandingkan justru robot berbentuk manusia, lihat dulu [harga robot humanoid 2026 dan biaya impor ke Indonesia](/posts/robot-humanoid-harga/) sebelum menyamakan demo pabrik dengan harga beli.
 
 ## Checklist Evaluasi Awal
 

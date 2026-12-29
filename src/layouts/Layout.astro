@@ -7,6 +7,8 @@ import Seo from '../components/Seo.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Analytics from '../components/Analytics.astro';
 import CookieConsent from '../components/CookieConsent.astro';
+import interLatin400 from '@fontsource/inter/files/inter-latin-400-normal.woff2?url';
+import interLatin600 from '@fontsource/inter/files/inter-latin-600-normal.woff2?url';
 
 export interface Props {
   title?: string;
@@ -55,6 +57,8 @@ const {
     <meta name="theme-color" content="#101820" />
     <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/rss.xml" />
     <!-- Neoton's Spartan headings and Inter body fonts are served locally. -->
+    <link rel="preload" href={interLatin400} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={interLatin600} as="font" type="font/woff2" crossorigin />
     <meta name="generator" content={Astro.generator} />
     <Seo
       title={title}

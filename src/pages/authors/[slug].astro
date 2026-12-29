@@ -48,7 +48,7 @@ const personLd = {
   name: author.name,
   jobTitle: author.role,
   description: author.bio,
-  url: new URL(`/authors/${author.slug}`, site.url).href,
+  url: new URL(`/authors/${author.slug}/`, site.url).href,
   ...(avatarUrl ? { image: avatarUrl } : {}),
   ...(profileLinks.some((link) => link.external)
     ? { sameAs: profileLinks.filter((link) => link.external).map((link) => link.url) }

@@ -4,7 +4,7 @@ slug: 'bedah-pertumbuhan-cognition-ai-1b-arr'
 summary: 'Studi kasus Cognition AI dari pengenalan Devin hingga akuisisi Windsurf, dengan kerangka untuk menilai demo, distribusi, dan adopsi alat coding AI.'
 metaDescription: 'Pelajari strategi Cognition dari demo Devin hingga akuisisi Windsurf, lalu pakai kerangka praktis untuk menilai adopsi alat coding AI di tim Anda.'
 publishedAt: 2026-10-07
-updatedAt: 2026-12-25
+updatedAt: 2026-12-29
 category: Insights
 tags: ['Cognition AI', 'Devin AI', 'Windsurf', 'AI Engineering', 'Strategi Produk']
 author: 'TeknoPulse Redaksi'
@@ -36,8 +36,6 @@ source:
 ---
 
 Studi kasus Cognition memberi tim yang membuat atau memilih alat coding AI tiga pertanyaan: apa yang didemokan, di mana orang akan memakai produk, dan bukti apa yang masih diperlukan untuk menyatakan produk berhasil? Artikel ini membaca pengumuman resmi Cognition, memisahkan valuasi dari pendapatan, lalu memberi kerangka uji yang bisa dijalankan di proyek latihan.
-
-Slug halaman ini memuat “1b-arr” karena judul awal mengikuti pola studi kasus pertumbuhan. Isi di bawah tidak mengklaim bahwa Cognition telah mengumumkan $1 miliar ARR. Angka yang dipakai hanya yang tertulis di sumber primer.
 
 ## Poin penting
 
