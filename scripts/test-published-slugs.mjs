@@ -54,7 +54,7 @@ execFileSync(process.execPath, ['--check', 'functions/_published-slugs.js'], { s
 const generated = readFileSync('functions/_published-slugs.js', 'utf8');
 assert.match(generated, /export const PUBLISHED_SLUGS = new Set\(/);
 const current = collectPublishedSlugs();
-assert.equal(current.length, 41, `expected 41 published slugs, got ${current.length}`);
+assert.equal(current.length, 42, `expected 42 published slugs, got ${current.length}`);
 const { PUBLISHED_SLUGS } = await import('../functions/_published-slugs.js');
 assert.deepEqual([...PUBLISHED_SLUGS].sort(), current);
 assert.ok(!current.includes('ai-lokal-windows-arm-kilo-desktop'));
