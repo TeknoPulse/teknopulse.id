@@ -4,7 +4,7 @@ slug: 'chatgpt-vs-gemini-vs-claude-2026'
 summary: 'Perbandingan ChatGPT vs Gemini vs Claude berdasarkan fitur resmi, batas versi gratis, dan harga rupiah di Indonesia — lengkap dengan kit uji mandiri 3 prompt setara.'
 metaDescription: 'ChatGPT, Gemini, atau Claude? Bandingkan fitur resmi, batas versi gratis, harga rupiah di Indonesia, dan pakai kit uji mandiri 3 prompt untuk memilih.'
 publishedAt: 2026-09-19T07:00:00+07:00
-updatedAt: 2026-12-11
+updatedAt: 2026-12-29
 tags: ['ChatGPT', 'Gemini', 'Claude', 'review']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -75,6 +75,8 @@ Pola batasnya berbeda di tiap layanan:
 - **ChatGPT** terasa paling longgar untuk percakapan teks biasa, tetapi cepat mentok bila kamu sering membuat atau mengedit gambar di akun gratis (rinciannya ada di [panduan edit foto pakai ChatGPT](/posts/cara-edit-foto-chatgpt/)). Jika ingin mencoba tanpa akun, cek juga [batas akses ChatGPT tanpa login](/posts/chatgpt-gratis-tanpa-login/).
 - **Gemini** tidak menyebut angka pesan harian, tetapi membedakan jatah akses fitur berat antara pengguna gratis dan pelanggan berbayar.
 - **Claude** memakai jendela reset lima jam; percakapan dengan lampiran dokumen besar akan lebih cepat menghabiskan jatah dibanding obrolan singkat.
+
+Sebelum membayar langganan, sebagian pembaca bisa memakai [cara mendapat Claude Ultra, ChatGPT Pro, dan Google AI Plus tanpa biaya](/posts/paket-ai-gratis-claude-chatgpt-google/) jika memenuhi syarat program resminya.
 
 ## Harga di Indonesia: Rupiah per Bulan (Cek 14–15 September 2026)
 

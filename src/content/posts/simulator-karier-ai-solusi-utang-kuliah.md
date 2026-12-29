@@ -4,7 +4,7 @@ slug: 'simulator-karier-ai-solusi-utang-kuliah'
 summary: 'Coba simulasi tugas analis data dengan catatan penjualan rekaan, pertanyaan untuk AI, dan kriteria penilaian yang bisa diperiksa sendiri.'
 metaDescription: 'Coba simulasi karier dengan AI: pakai data penjualan rekaan, kerjakan tugas analis data, lalu cocokkan hasilnya dengan daftar periksa sederhana.'
 publishedAt: 2026-10-20
-updatedAt: 2026-12-25
+updatedAt: 2026-12-29
 category: Insights
 tags: ['simulasi karier', 'belajar dengan AI', 'analisis data', 'panduan pemula']
 author: 'TeknoPulse Redaksi'
@@ -26,8 +26,6 @@ faq:
 ---
 
 Simulasi ini memakai tugas analis data: merapikan catatan, membedakan transaksi selesai dari transaksi batal, lalu menulis ringkasan untuk orang lain. Ini tugas latihan dengan data rekaan, bukan tes rekrutmen atau gambaran lengkap pekerjaan analis data. Tujuannya membantu Anda merasakan sebagian kerja itu, lalu menyusun pertanyaan karier yang lebih konkret.
-
-Slug halaman ini masih memuat frasa lama tentang utang kuliah. Isi panduan tidak menjanjikan solusi utang, gaji, atau pilihan jurusan. Keputusan pendidikan dan keuangan membutuhkan data pribadi, biaya program yang berlaku, dan nasihat orang yang berwenang, bukan satu latihan AI.
 
 ## Poin penting
 

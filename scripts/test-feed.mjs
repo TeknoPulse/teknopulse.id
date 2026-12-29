@@ -60,8 +60,6 @@ test('old category URLs redirect directly to the renamed rubrics', async () => {
 });
 
 test('retired fragments and merged guides are not published and redirect to live content', async () => {
-  const redirects = await readFile(new URL('../dist/_redirects', import.meta.url), 'utf8');
-  const rules = new Set(redirects.split(/\r?\n/));
   const sitemap = await fetch(new URL('/sitemap-0.xml', preview));
   assert.ok(sitemap.ok);
   const sitemapXml = await sitemap.text();
@@ -97,8 +95,6 @@ test('retired fragments and merged guides are not published and redirect to live
     for (const prefix of ['', '/posts']) {
       for (const suffix of ['', '/']) {
         const path = `${prefix}/${slug}${suffix}`;
-        const rule = `${path} ${destination} 301`;
-        assert.ok(rules.has(rule), rule);
         const request = new Request(
           `https://pr-preview.teknopulse-id.pages.dev${path}?ref=archive`
         );
@@ -127,12 +123,16 @@ test('robots.txt advertises only the primary XML sitemap', async () => {
 });
 
 test('retired news redirects directly to published content without leaking preview traffic', async () => {
-  const redirects = await readFile(new URL('../dist/_redirects', import.meta.url), 'utf8');
-  const newsRules = redirects.split('# Artikel bergaya berita yang dipindahkan ke draf;')[1];
-  assert.ok(newsRules, 'Expected retired news redirect rules');
-  const retired = [...newsRules.matchAll(/^\/posts\/([^/\s]+) (\S+) 301$/gm)].map(
-    ([, slug, path]) => [slug, path]
+  const middleware = await readFile(
+    new URL('../functions/_middleware.js', import.meta.url),
+    'utf8'
   );
+  const retiredBlock = middleware.split('const RETIRED_ARTICLES = new Map([')[1]?.split(']);')[0];
+  assert.ok(retiredBlock, 'Expected RETIRED_ARTICLES in middleware');
+  const retired = [...retiredBlock.matchAll(/'\/([^']+)',\s*'([^']+)'/g)].map(([, slug, path]) => [
+    slug,
+    path,
+  ]);
   assert.ok(retired.some(([slug]) => slug === 'chatgpt-gpt6-intelligent-ui-gratis'));
 
   const sitemap = await fetch(new URL('/sitemap-0.xml', preview));

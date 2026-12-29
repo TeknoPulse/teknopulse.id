@@ -4,7 +4,7 @@ slug: 'ai-terbaik-2026'
 summary: 'Pemetaan 10 layanan AI populer di 2026 berdasarkan dokumentasi resmi, batas versi gratis, dan harga rupiah — lengkap dengan matriks anggaran dan panduan uji mandiri.'
 metaDescription: 'Peta 10 layanan AI populer 2026 mulai Rp 0: ChatGPT, Gemini, Claude, DeepSeek, Copilot, Canva, Midjourney — cek versi gratis dan harga rupiah.'
 publishedAt: 2026-09-15T07:00:00+07:00
-updatedAt: 2026-12-11
+updatedAt: 2026-12-29
 tags: ['AI', 'review']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -134,6 +134,8 @@ Daripada berlangganan banyak layanan sekaligus, sesuaikan pilihan dengan **angga
 | **±Rp 75.000/bulan**  | Pilih satu: ChatGPT Go **atau** Google AI Plus               | Karyawan atau mahasiswa yang mulai mentok kuota harian |
 | **Rp 95.000–176.000** | Canva Pro (kreator) **atau** GitHub Copilot Pro (developer)  | Pengguna spesialis desain atau pemrograman harian      |
 | **±Rp 350.000/bulan** | Pilih satu: ChatGPT Plus, Google AI Pro, **atau** Claude Pro | Pengguna berat dokumen panjang, riset, atau mode agent |
+
+Selain paket gratis biasa, ada juga [program resmi untuk mendapat paket AI berbayar secara gratis](/posts/paket-ai-gratis-claude-chatgpt-google/) bagi yang memenuhi syarat Anthropic, OpenAI, atau Google.
 
 Di lapisan penyedia model, biaya inferensi dan migrasi antarpenyedia dihitung di [bedah pertumbuhan Fireworks AI](/posts/bedah-pertumbuhan-fireworks-ai-1b-arr/).
 

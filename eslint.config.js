@@ -65,6 +65,7 @@ export default tseslint.config(
       '.astro/',
       'cleanup.cjs',
       '.openclaw/',
+      '.wrangler/',
     ],
   }
 );

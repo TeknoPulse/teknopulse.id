@@ -506,7 +506,7 @@
   letter-spacing: -0.045em;
 }
 .page-intro p {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', 'Inter Fallback', sans-serif;
   font-style: normal;
   line-height: 1.7;
 }
@@ -586,7 +586,7 @@
   color: #8dd8ff;
 }
 .site-footer .font-serif {
-  font-family: Inter, sans-serif;
+  font-family: Inter, 'Inter Fallback', sans-serif;
   font-size: 15px;
   line-height: 1.8;
 }

@@ -4,7 +4,7 @@ slug: 'cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari'
 summary: 'Gunakan ChatGPT untuk membuat draf, merangkum rapat, mencari ide promosi, dan belajar — lengkap dengan satu alur utuh dari masukan mentah hingga hasil yang sudah diperiksa.'
 metaDescription: 'Panduan ChatGPT untuk kerja dan belajar: contoh alur utuh dari catatan rapat hingga surel terverifikasi, ide promosi, belajar aktif, dan aturan privasi.'
 publishedAt: 2026-07-16T00:00:00.000Z
-updatedAt: 2026-12-11
+updatedAt: 2026-12-29
 tags:
   [
     'Cara Menggunakan ChatGPT untuk Kerja dan Belajar Seharihari',
@@ -13,7 +13,7 @@ tags:
     'panduan pemula',
   ]
 category: Developer
-author: 'Tim Redaksi Teknopulse'
+author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/cara-menggunakan-chatgpt-untuk-kerja-dan-belajar-sehari-hari-16x9.png'
 coverImageAlt: 'Laptop terbuka di meja kayu dengan lampu meja, buku terbuka berstabilo, pensil, dan jaket tersampir di kursi'

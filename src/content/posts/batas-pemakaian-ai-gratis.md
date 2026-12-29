@@ -3,7 +3,7 @@ title: 'Batas Pemakaian Gratis Tiap Tool AI Populer'
 summary: 'Panduan membaca kuota gratis ChatGPT, Gemini, Claude, dan Mistral. Bedakan batas chat, unggahan, serta waktu pemulihan sebelum memulai pekerjaan.'
 metaDescription: 'Cek batas gratis ChatGPT, Gemini, Claude, dan Mistral. Bedakan batas chat, unggahan, dan waktu reset sebelum memilih alat untuk tugasmu.'
 publishedAt: 2026-12-13T06:00:00+07:00
-updatedAt: 2026-12-25
+updatedAt: 2026-12-29
 tags: ['ChatGPT', 'Gemini', 'Claude', 'AI gratis']
 category: AI
 author: 'Ardani Farisy'
@@ -47,7 +47,7 @@ Butuh chatbot untuk menyunting surel, atau mau mengunggah beberapa dokumen sekal
 
 **Dokumentasi terakhir dicek: 25 Desember 2026.** Tabel ini merangkum halaman resmi penyedia untuk aplikasi konsumen, bukan API dan bukan hasil menghabiskan kuota akun. Periksa ulang setiap 2–3 bulan atau saat penyedia mengganti ketentuan. Jika halaman yang dirujuk tidak mencantumkan jumlah pasti, tabel menandainya alih-alih memperkirakannya.
 
-Kalau kamu masih memilih di antara tiga asisten utama, bandingkan juga [fitur dan harga ChatGPT, Gemini, dan Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/). Untuk akses tanpa akun, batasnya berbeda lagi; itu dibahas di [ChatGPT gratis tanpa login](/posts/chatgpt-gratis-tanpa-login/).
+Kalau kamu masih memilih di antara tiga asisten utama, bandingkan juga [fitur dan harga ChatGPT, Gemini, dan Claude](/posts/chatgpt-vs-gemini-vs-claude-2026/). Untuk akses tanpa akun, batasnya berbeda lagi; itu dibahas di [ChatGPT gratis tanpa login](/posts/chatgpt-gratis-tanpa-login/). Jika yang kamu cari justru paket berbayar tanpa biaya, cek dulu [program resmi Claude Ultra, ChatGPT Pro, dan Google AI Plus gratis](/posts/paket-ai-gratis-claude-chatgpt-google/) beserta syaratnya.
 
 ## Tabel batas paket gratis
 

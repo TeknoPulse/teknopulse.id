@@ -4,7 +4,7 @@ slug: 'ai-terbaik-untuk-coding'
 summary: 'Bandingkan ChatGPT, Claude, Gemini, GitHub Copilot, dan DeepSeek untuk coding berdasarkan fitur dan paket yang tercantum di dokumentasi resmi.'
 metaDescription: 'Bandingkan ChatGPT, Claude, Gemini, GitHub Copilot, dan DeepSeek untuk coding dari dokumentasi resmi, fitur editor, dan batas paket yang perlu dicek.'
 publishedAt: 2026-09-26T07:00:00+07:00
-updatedAt: 2026-12-25
+updatedAt: 2026-12-29
 tags: ['AI', 'Coding']
 category: AI
 author: 'TeknoPulse Redaksi'
@@ -88,7 +88,7 @@ Pakai repositori latihan, bukan kode produksi. Contoh tugas: fungsi `hitungTotal
 5. Jalankan tes. Jika gagal, baca pesan kesalahan sebelum meminta perbaikan berikutnya.
 6. Catat apa yang berubah. Jika asisten mengubah berkas lain, kembalikan perubahan itu.
 
-Supaya hasil kode dari model tidak melebar, ada [teknik tracer bullet untuk menahan AI code slop](/posts/teknik-tracer-bullet-atasi-ai-code-slop/). Kalau istilah arsitektur di balik saran editor masih terasa asing, [4 fondasi arsitektur AI untuk software engineer](/posts/64-konsep-ai-software-engineer-bagian-1/) memetakan fondasinya.
+Supaya hasil kode dari model tidak melebar, ada [teknik tracer bullet untuk menahan AI code slop](/posts/teknik-tracer-bullet-atasi-ai-code-slop/). Kalau istilah arsitektur di balik saran editor masih terasa asing, [4 fondasi arsitektur AI untuk software engineer](/posts/64-konsep-ai-software-engineer-bagian-1/) memetakan fondasinya. Saat agent diminta merapikan transisi atau animasi antarmuka, beri dulu [referensi animasi Open UI untuk coding agent](/posts/open-ui-referensi-animasi-coding-agent/) agar hasilnya tidak generik.
 
 ## Pilih alat sesuai tempat kerja
 

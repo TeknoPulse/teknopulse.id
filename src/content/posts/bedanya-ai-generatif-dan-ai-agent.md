@@ -4,10 +4,10 @@ slug: 'bedanya-ai-generatif-dan-ai-agent'
 summary: 'Cara memilih antara AI generatif dan AI agent untuk satu tugas nyata: diagram keputusan, perbandingan alur kerja pada tugas yang sama, dan batasan keamanan.'
 metaDescription: 'Bingung pilih AI generatif atau AI agent? Gunakan diagram keputusan dan contoh satu tugas yang sama untuk menentukan alat yang paling tepat dan aman.'
 publishedAt: 2026-07-19T00:00:00.000Z
-updatedAt: 2026-12-11
+updatedAt: 2026-12-29
 tags: ['AI', 'tips praktis', 'panduan pemula', 'teknologi']
 category: AI
-author: 'Tim Redaksi Teknopulse'
+author: 'TeknoPulse Redaksi'
 draft: false
 coverImage: '../../assets/images/bedanya-ai-generatif-dan-ai-agent-16x9.png'
 coverImageAlt: 'Dua meja kerja berdampingan: satu dengan tablet dan foto cetak, satu lagi dengan monitor penuh sticky notes dan buku terbuka'
