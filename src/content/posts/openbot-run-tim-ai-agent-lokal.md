@@ -44,7 +44,7 @@ faq:
   - question: 'Apakah OpenBot bisa memakai akun ChatGPT atau Claude saya?'
     answer: 'Bisa. Codex masuk dengan paket ChatGPT, Claude Code dengan paket Claude, dan Gemini dengan paket Google AI Pro atau Ultra. OpenBot juga mendukung OpenCode, Cursor, Cline, Grok, Muse Code, Pi, Mercury, endpoint yang kompatibel OpenAI, serta model lokal lewat Ollama atau LM Studio.'
   - question: 'Apakah data agen disimpan di server OpenBot?'
-    answer: 'Tidak. Workspace, percakapan, lampiran, dan data browser disimpan di komputer atau server yang menjalankan OpenBot, dengan basis data lokal openbot.db. Namun prompt dan konteks tetap dikirim ke penyedia AI yang kamu pilih, dan halaman web yang dibuka agen memakai jaringan.'
+    answer: 'Tergantung cara menjalankannya. Di aplikasi desktop atau server sendiri, workspace, percakapan, lampiran, dan data browser disimpan di komputer atau server yang menjalankan OpenBot, dengan basis data lokal openbot.db. Kalau memilih hosted server OpenBot, data itu disimpan di infrastruktur server yang dialokasikan untukmu. Prompt dan konteks tetap dikirim ke penyedia AI yang kamu pilih, dan halaman web yang dibuka agen memakai jaringan.'
   - question: 'Apakah aman memberi agen akses penuh ke komputer?'
     answer: 'Hati-hati. Mode Full access membuat agen bisa membaca dan mengubah file, menjalankan perintah, dan memakai jaringan tanpa persetujuan rutin. Mulailah dari mode Workspace only atau Ask first, beri tugas yang bisa kamu verifikasi, dan siapkan cadangan file penting.'
 ---
@@ -61,7 +61,7 @@ faq:
 
 ## Apa Itu OpenBot dan Bagaimana Bedanya dengan Chat Biasa?
 
-Kalau [AI generatif](/posts/bedanya-ai-generatif-dan-ai-agent/) seperti chatbot bekerja dalam satu percakapan yang selesai saat kamu menutup tab, OpenBot dirancang untuk pekerjaan yang berlanjut. Menurut halaman resminya, OpenBot adalah *agent machine*: satu aplikasi untuk menjalankan tim AI agent di komputer atau server, dengan workspace dan konteks yang menempel pada masing-masing agen.
+Kalau [AI generatif](/posts/bedanya-ai-generatif-dan-ai-agent/) seperti chatbot bekerja dalam satu percakapan yang selesai saat kamu menutup tab, OpenBot dirancang untuk pekerjaan yang berlanjut. Menurut halaman resminya, OpenBot adalah _agent machine_: satu aplikasi untuk menjalankan tim AI agent di komputer atau server, dengan workspace dan konteks yang menempel pada masing-masing agen.
 
 Ada tiga komponen yang perlu dipisahkan agar tidak tertukar:
 
@@ -75,7 +75,7 @@ Karena agent dipisahkan dari provider, kamu bisa memindahkan satu agent dari Cla
 
 ### Tim agen dengan workspace masing-masing
 
-Setiap agen punya folder kerja sendiri, secara bawaan di `~/OpenBot/Agents/<agent-id>`, plus folder bersama di `~/OpenBot/Shared` untuk bertukar file antar-agen di komputer yang sama. Agen bisa saling mengirim pesan, menyerahkan tugas, memakai tools, dan bekerja sama dalam channel bersama manusia. Jadi alur riset, penulisan, review, dan publikasi bisa dipecah ke beberapa agen dengan peran berbeda, mirip pendekatan [orkestrasi agen Claude](/posts/orkestrasi-agen-claude-dynamic-workflows-anthropic/).
+Setiap agen punya folder kerja sendiri, secara bawaan di `~/OpenBot/Agents/<agent-id>`, plus folder bersama di `~/OpenBot/Shared` untuk bertukar file antar-agen di komputer yang sama. Agen bisa saling mengirim pesan, menyerahkan tugas, memakai tools, dan bekerja sama dalam channel bersama manusia. Jadi alur riset, penulisan, review, dan publikasi bisa dipecah ke beberapa agen dengan peran berbeda, mirip pendekatan [orkestrasi agen multi-repo di Kilo Desktop](/posts/kilo-desktop-orkestrasi-agen-multi-repo/).
 
 ### Memakai langganan AI yang sudah ada
 
@@ -83,7 +83,7 @@ OpenBot tidak memaksa kamu membeli langganan baru. Codex bisa masuk dengan paket
 
 ### Rutinitas, alur kerja, dan approval
 
-Selain chat, OpenBot punya **routines** untuk tugas berulang, misalnya ringkasan tiap Senin pagi, dan **workflows** untuk proses beberapa langkah yang dijalankan ulang. Kamu bisa menyisipkan langkah persetujuan sebelum agen memposting sesuatu atau mengubah data. Ada juga mode *multiplayer* dengan channel untuk mengundang rekan kerja manusia dan agen dalam proyek yang sama. Kemampuan ini masuk kategori [otomasi dengan AI agent](/category/otomasi/) yang berguna kalau pekerjaanmu punya tahapan jelas.
+Selain chat, OpenBot punya **routines** untuk tugas berulang, misalnya ringkasan tiap Senin pagi, dan **workflows** untuk proses beberapa langkah yang dijalankan ulang. Kamu bisa menyisipkan langkah persetujuan sebelum agen memposting sesuatu atau mengubah data. Ada juga mode _multiplayer_ dengan channel untuk mengundang rekan kerja manusia dan agen dalam proyek yang sama. Kemampuan ini masuk kategori [otomasi dengan AI agent](/category/otomasi/) yang berguna kalau pekerjaanmu punya tahapan jelas.
 
 ### Provider bisa diganti saat langganan mentok
 
@@ -97,15 +97,15 @@ Situs resmi OpenBot juga menyediakan marketplace berisi agen, skill, dan plugin 
 
 Halaman harga OpenBot mencantumkan dua jalur: desktop gratis untuk pemakaian pribadi, serta hosted server dan lisensi untuk tim atau pekerjaan komersial. Angka berikut diambil dari halaman pricing resmi pada 29 Desember 2026; harga bisa berubah dan ada pilihan mata uang euro, dolar AS, zloty Polandia, serta real Brasil.
 
-| Paket | Harga bulanan (tagihan tahunan, −20%) | Untuk siapa |
-| --- | --- | --- |
-| Desktop pribadi | €0 | Pemakaian pribadi dan nonkomersial, semua fitur di komputermu |
-| Lisensi Starter | €7,20/bulan (normal €10) | 1 anggota, 50 kredit per bulan, untuk dipakai di kantor |
-| Lisensi Team | €18/bulan (normal €25) | 2 anggota termasuk, 150 kredit per bulan, +€10,80 per anggota tambahan |
-| Hosted server Starter | €24/bulan (normal €30) | Satu orang, server dikelola OpenBot |
-| Hosted server Standard | €40/bulan (normal €50) | Tim kecil, hingga 5 anggota |
-| Hosted server Pro | €80/bulan (normal €100) | Pekerjaan browser berat |
-| Enterprise | Hubungi penjualan | Server besar, lebih dari 25 anggota, dukungan khusus |
+| Paket                  | Harga bulanan (tagihan tahunan, −20%) | Untuk siapa                                                            |
+| ---------------------- | ------------------------------------- | ---------------------------------------------------------------------- |
+| Desktop pribadi        | €0                                    | Pemakaian pribadi dan nonkomersial, semua fitur di komputermu          |
+| Lisensi Starter        | €7,20/bulan (normal €10)              | 1 anggota, 50 kredit per bulan, untuk dipakai di kantor                |
+| Lisensi Team           | €18/bulan (normal €25)                | 2 anggota termasuk, 150 kredit per bulan, +€10,80 per anggota tambahan |
+| Hosted server Starter  | €24/bulan (normal €30)                | Satu orang, server dikelola OpenBot                                    |
+| Hosted server Standard | €40/bulan (normal €50)                | Tim kecil, hingga 5 anggota                                            |
+| Hosted server Pro      | €80/bulan (normal €100)               | Pekerjaan browser berat                                                |
+| Enterprise             | Hubungi penjualan                     | Server besar, lebih dari 25 anggota, dukungan khusus                   |
 
 Biaya provider AI tidak termasuk dalam harga di atas. Kalau kamu memakai server hosted, OpenBot menjalankan dan merawat server tersebut untukmu, sementara versi desktop berjalan di komputer sendiri tanpa biaya bulanan. Untuk tim yang membandingkan paket, baca juga [cara memilih model dan peran agen](/posts/decision-models-ai-agent-panduan/).
 
@@ -118,19 +118,19 @@ Kode sumber OpenBot tersedia publik di [github.com/openbot-hub/openbot](https://
 - Menjual fork atau menjalankan OpenBot sebagai layanan berbayar untuk orang lain melanggar lisensi gratis.
 - Kontribusi ke repositori lewat pull request memerlukan penandatanganan Contributor License Agreement sekali.
 
-Jadi, sebutan yang lebih tepat adalah *source-available* ketimbang open source penuh. Ini penting bagi tim yang punya kebijakan internal soal lisensi perangkat lunak.
+Jadi, sebutan yang lebih tepat adalah _source-available_ ketimbang open source penuh. Ini penting bagi tim yang punya kebijakan internal soal lisensi perangkat lunak.
 
 ## Privasi dan Keamanan: Yang Lokal dan Yang Tidak
 
-OpenBot menyimpan percakapan dan data aplikasi di basis data lokal bernama `openbot.db`, sedangkan file buatan agen berada di folder workspace. Server atau komputer yang menjalankan OpenBot memegang salinan utama pekerjaan itu; aplikasi mobile menyimpan salinan terenkripsi percakapan terbaru di ponsel. Data akun OpenBot di layanan pusatnya hanya mencakup detail akun, avatar, konfigurasi host, keanggotaan, dan catatan sesi logis, bukan isi chat atau file.
+OpenBot menyimpan percakapan dan data aplikasi di basis data lokal bernama `openbot.db`, sedangkan file buatan agen berada di folder workspace. Di aplikasi desktop atau server yang kamu kelola sendiri, komputer atau server yang menjalankan OpenBot memegang salinan utama pekerjaan itu. Kalau kamu memilih hosted server OpenBot, data tersebut disimpan di infrastruktur server yang dialokasikan OpenBot untukmu. Aplikasi mobile menyimpan salinan terenkripsi percakapan terbaru di ponsel. Data akun OpenBot di layanan pusatnya hanya mencakup detail akun, avatar, konfigurasi host, keanggotaan, dan catatan sesi logis, bukan isi chat atau file.
 
-Tapi *local-first* bukan berarti sepenuhnya offline:
+Tapi _local-first_ bukan berarti sepenuhnya offline:
 
 - Prompt, file, dan hasil tool yang dibutuhkan tetap dikirim ke penyedia AI yang kamu pilih.
 - Browser bawaan dan plugin mengakses jaringan serta layanan pihak ketiga.
 - Mode **Full access** membuat agen bisa membaca dan mengubah file, menjalankan perintah, dan memakai jaringan tanpa persetujuan rutin.
 
-Untuk pemakaian aman, pilih **Workspace only** atau **Ask first** di pengaturan agen, mulai dari tugas kecil yang bisa diperiksa, dan cek bagian aktivitas di bawah jawaban untuk melihat file dan perintah yang benar-benar dijalankan. Agenda keamanan ini sejalan dengan diskusi di [membangun agen vertikal dan konektor AI](/posts/membangun-agen-vertikal-peluang-konektor-ai/).
+Untuk pemakaian aman, pilih **Workspace only** atau **Ask first** di pengaturan agen, mulai dari tugas kecil yang bisa diperiksa, dan cek bagian aktivitas di bawah jawaban untuk melihat file dan perintah yang benar-benar dijalankan. Perlu diingat, **Workspace only** hanya membatasi perubahan file ke folder workspace, folder bersama, folder sementara, dan folder tambahan yang diizinkan. Mode ini tidak memblokir semua pembacaan file atau akses jaringan, dan browser bawaan serta Computer Use tetap berjalan di luar batas workspace. Agenda keamanan ini sejalan dengan diskusi di [membangun agen vertikal dan konektor AI](/posts/membangun-agen-vertikal-peluang-konektor-ai/).
 
 ## Cara Mulai Memakai OpenBot
 
@@ -140,7 +140,7 @@ Berikut alur singkat yang dirangkum dari panduan resmi OpenBot 101:
 2. **Hubungkan provider.** Saat onboarding atau lewat Server settings > Providers, pilih provider seperti Codex atau Claude Code, unduh tool provider bila diminta, lalu ikuti langkah login atau masukkan API key.
 3. **Buat agen pertama.** Beri nama, pilih provider dan model, lalu tulis instruksi singkat tentang tugas yang ingin dibantu. Mulai dari satu peran yang sempit agar mudah dievaluasi.
 4. **Beri tugas kecil yang bisa dicek.** Misalnya: baca dokumen lampiran, rangkum tiga keputusan penting, dan simpan ringkasan di workspace. Periksa file dan perintah di log aktivitas, bukan hanya jawabannya.
-5. **Atur izin dan eksperimen bertahap.** Kunci agen ke workspace, tambahkan rutinitas atau workflow jika alurnya sudah stabil, dan pertimbangkan provider cadangan.
+5. **Atur izin dan eksperimen bertahap.** Pilih **Workspace only** untuk membatasi perubahan file ke workspace, folder bersama, folder sementara, dan folder tambahan yang diizinkan, lalu tambahkan rutinitas atau workflow jika alurnya sudah stabil dan pertimbangkan provider cadangan.
 
 ## Kapan OpenBot Cocok dan Kapan Tidak
 

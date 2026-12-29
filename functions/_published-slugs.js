@@ -32,6 +32,7 @@ export const PUBLISHED_SLUGS = new Set([
   'mengapa-asisten-ai-selalu-setuju-sycophancy',
   'n8n-untuk-pemula',
   'open-ui-referensi-animasi-coding-agent',
+  'openbot-run-tim-ai-agent-lokal',
   'paket-ai-gratis-claude-chatgpt-google',
   'panduan-prompting-claude-opus-55',
   'penerjemah-ai-gratis-indonesia-inggris',
