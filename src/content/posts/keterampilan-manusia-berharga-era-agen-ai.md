@@ -63,7 +63,7 @@ faq:
   - question: 'Bagaimana cara melatih keterampilan manusia tanpa berhenti bekerja?'
     answer: 'Pilih satu tugas mingguan, minta AI membuat draf, periksa hasilnya ke sumber asli, lalu kirim ke satu orang untuk mendapat umpan balik. Lima latihan di artikel ini masing-masing butuh 15 sampai 25 menit.'
   - question: 'Di mana bisa ikut pelatihan AI di Indonesia?'
-    answer: 'Salah satunya Digital Talent Scholarship dari BPSDM Komdigi di [digitalent.komdigi.go.id](https://digitalent.komdigi.go.id/). Jadwal dan syarat tiap kelas berbeda, jadi cek langsung di situs resmi sebelum mendaftar.'
+    answer: 'Salah satunya Digital Talent Scholarship dari BPSDM Komdigi di digitalent.komdigi.go.id. Jadwal dan syarat tiap kelas berbeda, jadi cek langsung di situs resmi sebelum mendaftar.'
 ---
 
 Keterampilan manusia yang tetap berharga di era agen AI adalah kemampuan menilai, berinisiatif, fokus, mencari jalan keluar, dan menuntaskan pekerjaan, dan paling berguna bersama literasi AI. Menurut WEF Future of Jobs Report 2027 (3 Desember 2026), literasi AI adalah skill inti nomor satu: disebut oleh 53% perusahaan secara global dan 70% perusahaan yang disurvei untuk Indonesia. Pertanyaannya bukan "manusia atau AI", melainkan bagian mana yang kamu pegang saat AI ikut bekerja.
