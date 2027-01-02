@@ -20,6 +20,31 @@ const RENAMED_CATEGORIES = new Map([
   ['software', 'perangkat-lunak'],
 ]);
 
+// Tag yang sudah tidak dipakai artikel mana pun (mis. ikut pensiun bersama
+// artikel lama) tetapi masih dirayapi Google dari indeks lama → 404.
+// Arahkan ke rubrik paling dekat supaya sinyal lama tetap mendarat di
+// halaman hidup, bukan halaman error.
+const RETIRED_TAGS = new Map([
+  ['apple', '/category/perangkat-lunak/'],
+  ['nvidia', '/category/ai/'],
+  ['amerika-serikat', '/category/ai/'],
+  ['meta', '/category/ai/'],
+  ['keamanan-siber', '/category/ai/'],
+  ['machine-learning', '/category/ai/'],
+  ['komputasi-kuantum', '/category/ai/'],
+  ['transformasi-digital', '/category/studi-kasus/'],
+  ['rantai-pasok', '/category/ai/'],
+  ['data', '/category/ai/'],
+  ['kebijakan', '/category/ai/'],
+  ['logistik', '/category/ai/'],
+  ['tech-industry', '/category/ai/'],
+  ['akuisisi', '/category/ai/'],
+]);
+
+// Paginasi tag lama yang sudah tidak ada (jumlah artikel turun di bawah
+// halaman tersebut). Tag lain yang masih multi-halaman tetap dilayani rute.
+const STALE_TAG_PAGES = new Map([['/tags/ai/3', '/tags/ai/']]);
+
 const RETIRED_ARTICLES = new Map([
   [
     '/cara-memanfaatkan-chatgpt-untuk-mempermudah-pekerjaan-sehari-hari',
@@ -131,6 +156,11 @@ const RETIRED_ARTICLES = new Map([
   ['/runtuhnya-parit-bisnis-saas-replika-software-ideabrowser', '/category/studi-kasus/'],
   ['/tiga-model-ai-baru-kilo-desktop', '/posts/kilo-desktop-orkestrasi-agen-multi-repo/'],
   ['/tren-internal-vibe-coding-platforms', '/posts/ai-terbaik-untuk-coding/'],
+  [
+    '/top-9-large-language-models-as-of-october-2025-shakudowwwshakudoio-blog-top-9-large-langua',
+    // URL absolut ke apex agar permintaan dari www langsung 301 sekali jalan.
+    'https://teknopulse.id/posts/ai-terbaik-2026/',
+  ],
 ]);
 
 // TEKAA-401: 301 URL gaya lama /<slug>/ -> /posts/<slug>/ untuk artikel TERBIT.
@@ -259,7 +289,20 @@ export async function onRequest(context) {
   const retiredSlug = normalizedPath.startsWith('/posts/')
     ? normalizedPath.slice('/posts'.length)
     : normalizedPath;
-  const redirect = categoryRedirect || RETIRED_ARTICLES.get(retiredSlug);
+  const tagRoute = normalizedPath.match(/^\/tags\/([^/]+)(?:\/([1-9]\d*))?$/);
+  const retiredTagRedirect = tagRoute && RETIRED_TAGS.get(tagRoute[1]);
+  const staleTagPageRedirect = STALE_TAG_PAGES.get(normalizedPath);
+  const redirect =
+    categoryRedirect ||
+    retiredTagRedirect ||
+    staleTagPageRedirect ||
+    RETIRED_ARTICLES.get(retiredSlug);
+  if (retiredTagRedirect || staleTagPageRedirect) {
+    return new Response(null, {
+      status: 301,
+      headers: { Location: `https://${CANONICAL_HOST}${redirect}${query}` },
+    });
+  }
   if (redirect) {
     return new Response(null, {
       status: 301,
