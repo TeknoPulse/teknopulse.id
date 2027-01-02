@@ -158,7 +158,8 @@ const RETIRED_ARTICLES = new Map([
   ['/tren-internal-vibe-coding-platforms', '/posts/ai-terbaik-untuk-coding/'],
   [
     '/top-9-large-language-models-as-of-october-2025-shakudowwwshakudoio-blog-top-9-large-langua',
-    '/posts/ai-terbaik-2026/',
+    // URL absolut ke apex agar permintaan dari www langsung 301 sekali jalan.
+    'https://teknopulse.id/posts/ai-terbaik-2026/',
   ],
 ]);
 
@@ -306,12 +307,6 @@ export async function onRequest(context) {
     return new Response(null, {
       status: 301,
       headers: { Location: `${redirect}${query}` },
-    });
-  }
-  if (normalizedPath === '/cdn-cgi/l/email-protection') {
-    return new Response(null, {
-      status: 301,
-      headers: { Location: `https://${CANONICAL_HOST}/contact/${query}` },
     });
   }
   if (DEAD_LEGACY_SLUGS.has(normalizedPath)) {
